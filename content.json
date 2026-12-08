@@ -1,0 +1,1239 @@
+{
+  "version": "2026.12.4",
+  "publishedAt": "2026-12-08",
+  "changelog": [
+    "Classe 3 (ATCO) complétée ; diabète sous insuline corrigé en inapte (MED.B.025(b)(1)) ; sources datées et vérifiées.",
+    "Part-MED en anglais : intitulés et règles par classe ; recherche en anglais ou en français.",
+    "Ajout de la classe 3 (ATCO) dans les fiches diagnostic (à compléter).",
+    "Première version du contenu : validité, limitations, audiométrie, vision des couleurs, 9 fiches diagnostic (brouillon), 9 fiches médicaments, vaccins OFSP 2026."
+  ],
+  "regulations": [
+    {
+      "id": "MED.A.045",
+      "title": "Validité des certificats médicaux",
+      "kind": "IR",
+      "summaryFr": "Classe 1 : 12 mois, 6 mois dès 60 ans et dès 40 ans en CAT monopilote avec passagers. Classe 2 : 60 mois avant 40 ans (fin à 42 ans), 24 mois de 40 à 50 ans (fin à 51 ans), 12 mois après 50 ans. LAPL : 60 mois avant 40 ans (fin à 42 ans), 24 mois après.",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=52",
+        "reference": "MED.A.045"
+      }
+    },
+    {
+      "id": "ATCO.MED.A.045",
+      "title": "Validité du certificat médical classe 3 (ATCO)",
+      "kind": "IR",
+      "summaryFr": "Classe 3 : 24 mois ; 12 mois dès 40 ans. Un certificat délivré avant 40 ans cesse d'être valide à 41 ans. Revalidation possible dans les 45 jours précédant l'échéance.",
+      "source": {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED) ; EASA Easy Access Rules for ATCOs",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=28",
+        "reference": "ATCO.MED.A.045"
+      }
+    },
+    {
+      "id": "MED.B.001",
+      "title": "Limitations des certificats médicaux",
+      "kind": "IR",
+      "summaryFr": "Classe 1 hors normes : renvoi au medical assessor. Seul le medical assessor impose ou lève une OML. Codes de limitation dans AMC2 MED.B.001.",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=53",
+        "reference": "MED.B.001"
+      }
+    },
+    {
+      "id": "MED.B.010",
+      "title": "Système cardiovasculaire",
+      "kind": "IR",
+      "summaryFr": "ECG selon classe et âge ; lipides en classe 1 à l'examen initial et au premier examen après 40 ans ; évaluation CV si cumul de facteurs de risque (AMC1/AMC2).",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.010"
+      }
+    },
+    {
+      "id": "MED.B.075",
+      "title": "Vision des couleurs",
+      "kind": "IR/AMC",
+      "summaryFr": "Ishihara 24 planches : 15 premières sans erreur. Échec : anomaloscope (point milieu 38–42, plage ≤ 4) ou CAD (< 6 SU deutan, < 12 SU protan). Classe 1 : renvoi si échec ; classe 2 : VCL.",
+      "source": {
+        "title": "UK CAA, Colour vision GM",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/visual/colour-vision-guidance-material-gm/",
+        "reference": "MED.B.075"
+      }
+    },
+    {
+      "id": "MED.B.080",
+      "title": "Oto-rhino-laryngologie (audition)",
+      "kind": "IR/AMC",
+      "summaryFr": "Audiométrie tonale en classe 1 et en classe 2 avec IR : initial, tous les 5 ans jusqu'à 40 ans, puis tous les 2 ans. Initial : ≤ 35 dB à 500/1000/2000 Hz, ≤ 50 dB à 3000 Hz, chaque oreille.",
+      "source": {
+        "title": "UK CAA, ORL GM",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/otorhinolaryngology/otorhinolaryngology-guidance-material-gm/",
+        "reference": "MED.B.080"
+      }
+    },
+    {
+      "id": "MED.B.095",
+      "title": "Certificat LAPL",
+      "kind": "IR/AMC",
+      "summaryFr": "Évaluation par l'AME. Audition : conversation à 2 m dos tourné. Couleurs pour la qualification de nuit : 9 des 15 premières planches Ishihara, ou colour safe.",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=55",
+        "reference": "MED.B.095"
+      }
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "hta",
+      "title": "Hypertension artérielle",
+      "system": "Cardiovasculaire",
+      "partMedSection": "MED.B.010",
+      "keywords": [
+        "hypertension",
+        "tension",
+        "pression arterielle",
+        "HTA",
+        "antihypertenseur",
+        "blood pressure",
+        "antihypertensive"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "assess",
+          "summary": "Inapte si TA constamment > 160 mmHg systolique ou > 95 mmHg diastolique, avec ou sans traitement. Début d'un traitement : inapte jusqu'à l'absence d'effets secondaires significatifs (classes listées en AMC1 MED.B.010). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit if BP consistently exceeds 160 mmHg systolic or 95 mmHg diastolic, with or without treatment. On starting medication: unfit until absence of significant side effects is established (acceptable drug classes in AMC1 MED.B.010). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes seuils qu'en classe 1 (MED.B.010(c)) ; début de traitement : inapte jusqu'à l'absence d'effets secondaires significatifs. Résumé : se référer au texte officiel.",
+          "summaryEn": "Same thresholds as Class 1 (MED.B.010(c)); on starting medication: unfit until absence of significant side effects. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Inapte si TA constamment > 160/95 mmHg avec ou sans traitement. Début d'un traitement : inapte temporairement jusqu'à l'absence d'effets secondaires significatifs. Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit if BP consistently > 160/95 mmHg with or without treatment. On starting medication: temporarily unfit until absence of significant side effects. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation de l'AME selon MED.B.095. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "AME assessment (MED.B.095). Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "Mesures répétées",
+        "Recherche d'atteinte d'organe",
+        "Évaluation du risque CV (bouton AGLA)"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.010"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Hypertension"
+    },
+    {
+      "id": "coronaropathie",
+      "title": "Coronaropathie / infarctus",
+      "system": "Cardiovasculaire",
+      "partMedSection": "MED.B.010",
+      "keywords": [
+        "infarctus",
+        "coronaire",
+        "angor",
+        "stent",
+        "pontage",
+        "cardiopathie ischemique",
+        "myocardial infarction",
+        "MI",
+        "coronary",
+        "angina",
+        "CABG",
+        "ischaemic heart disease"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Examen initial avec ischémie, infarctus ou revascularisation : inapte. Coronaropathie symptomatique ou contrôlée par médicaments : inapte. Renouvellement : renvoi à l'évaluateur ; après ≥ 6 mois, ECG d'effort et écho (FEVG ≥ 50 %) satisfaisants : apte avec OML possible. Résumé : se référer au texte officiel.",
+          "summaryEn": "Initial applicants with myocardial ischaemia, MI or revascularisation: unfit. Symptomatic CAD or CAD controlled by medication: unfit. Revalidation: referral to the medical assessor; after ≥ 6 months with satisfactory exercise ECG and echo (LVEF ≥ 50 %), fit with OML may be considered. Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Asymptomatique après infarctus ou chirurgie : évaluation cardiologique satisfaisante requise, en consultation avec l'évaluateur. Apte avec ORL/OSL possible après ECG d'effort (AMC2 MED.B.010). Résumé : se référer au texte officiel.",
+          "summaryEn": "Asymptomatic after MI or surgery: satisfactory cardiological evaluation required, in consultation with the medical assessor. Fit with ORL/OSL may be considered after exercise ECG (AMC2 MED.B.010). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "ORL",
+            "OSL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Angor ou coronaropathie symptomatique : inapte. Après un événement ischémique : renvoi à l'autorité ; aptitude envisageable au plus tôt 6 mois après, sur évaluation cardiologique satisfaisante. Résumé : se référer au texte officiel.",
+          "summaryEn": "Angina or symptomatic CAD: unfit. After an ischaemic event: referral to the licensing authority; fitness may be considered no earlier than 6 months after, following satisfactory cardiological evaluation. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation cardiologique. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "Cardiological evaluation. Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "Rapport cardiologique",
+        "ECG d'effort",
+        "Échocardiographie",
+        "Bilan lipidique"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.010"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Coronary artery disease / myocardial infarction"
+    },
+    {
+      "id": "fa",
+      "title": "Fibrillation auriculaire",
+      "system": "Cardiovasculaire",
+      "partMedSection": "MED.B.010",
+      "keywords": [
+        "fibrillation",
+        "FA",
+        "arythmie",
+        "anticoagulation",
+        "flutter",
+        "atrial fibrillation",
+        "AF",
+        "arrhythmia"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Renvoi à l'évaluateur. Examen initial : apte seulement pour un épisode unique jugé peu susceptible de récidiver. Renouvellement : apte si évaluation cardiologique satisfaisante et risque d'AVC faible, avec OML après une période d'anticoagulation stable. Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the medical assessor. Initial: fit only for a single episode considered unlikely to recur. Revalidation: fit if cardiological evaluation is satisfactory and stroke risk low, with OML after a period of stable anticoagulation. Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Évaluation cardiologique satisfaisante requise, en consultation avec l'évaluateur. Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory cardiological evaluation required, in consultation with the medical assessor. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité et évaluation cardiologique. Examen initial : apte seulement pour un épisode unique peu susceptible de récidiver. Renouvellement : apte si risque d'AVC faible et anticoagulation stable. Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority and cardiological evaluation. Initial: fit only for a single episode unlikely to recur. Revalidation: fit if stroke risk is low and anticoagulation stable. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation cardiologique. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "Cardiological evaluation. Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "ECG, Holter",
+        "Échocardiographie",
+        "Fonction thyroïdienne",
+        "Stabilité de l'anticoagulation (INR ou AOD)"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.010"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Atrial fibrillation"
+    },
+    {
+      "id": "diabete_insuline",
+      "title": "Diabète traité par insuline",
+      "system": "Métabolisme et endocrinologie",
+      "partMedSection": "MED.B.025",
+      "keywords": [
+        "diabete",
+        "insuline",
+        "glycemie",
+        "HbA1c",
+        "hypoglycemie",
+        "diabetes",
+        "insulin",
+        "glucose",
+        "hypoglycaemia"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "unfit",
+          "summary": "MED.B.025(b)(1) : diabète nécessitant de l'insuline = inapte. Attention : l'AMC2 MED.B.025 est plus souple et ne mentionne pas l'insuline ; c'est le texte de la règle (MED.B) qui prime. Résumé : se référer au texte officiel.",
+          "summaryEn": "MED.B.025(b)(1): diabetes mellitus requiring insulin shall be assessed as unfit. Note: AMC2 MED.B.025 is looser and does not mention insulin; the implementing rule (MED.B) prevails. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "unfit",
+          "summary": "MED.B.025(b)(1) : diabète nécessitant de l'insuline = inapte (même règle qu'en classe 1). Résumé : se référer au texte officiel.",
+          "summaryEn": "MED.B.025(b)(1): diabetes mellitus requiring insulin: unfit (same rule as Class 1). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "unfit",
+          "summary": "Diabète sous insuline : inapte. Diabète non insulinodépendant : renvoi à l'autorité ; certains antidiabétiques sont acceptables. Résumé : se référer au texte officiel.",
+          "summaryEn": "Insulin-requiring diabetes: unfit. Non-insulin diabetes: referral to the licensing authority; certain antidiabetic drugs are acceptable. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Voir GM1/GM2 MED.B.095 (diabète de type 2 traité par insuline). Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "See GM1/GM2 MED.B.095 (type 2 diabetes treated with insulin). Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "HbA1c",
+        "Journal glycémique / CGM",
+        "Bilan des complications"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.025"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Insulin-treated diabetes"
+    },
+    {
+      "id": "epilepsie",
+      "title": "Épilepsie / crise convulsive",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "epilepsie",
+        "crise",
+        "convulsion",
+        "syncope",
+        "EEG",
+        "epilepsy",
+        "seizure"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Épilepsie : inapte, sauf épilepsie sans récidive après 5 ans, ou sans récidive et sans traitement depuis > 10 ans (renvoi à l'évaluateur). Crise unique non fébrile : OML possible après ≥ 10 ans sans récidive ni traitement. Anomalies EEG épileptiformes : inapte. Résumé : se référer au texte officiel.",
+          "summaryEn": "Epilepsy: unfit, except no recurrence after age 5, or no recurrence and off all treatment for > 10 years (referral to the medical assessor). Single afebrile seizure: OML possible after ≥ 10 years without recurrence and off treatment. Epileptiform EEG abnormalities: unfit. Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes critères qu'en classe 1, évaluation en consultation avec l'évaluateur. Crise unique non fébrile : apte possible après ≥ 10 ans sans récidive ni traitement (AMC2). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same criteria as Class 1, assessed in consultation with the medical assessor. Single afebrile seizure: fit possible after ≥ 10 years without recurrence and off treatment (AMC2). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "unfit",
+          "summary": "Un ou plusieurs épisodes convulsifs après 5 ans : inapte. Aptitude envisageable si sans crise et sans traitement depuis ≥ 10 ans, ou cause non récidivante. Résumé : se référer au texte officiel.",
+          "summaryEn": "One or more convulsive episodes after age 5: unfit. Fitness may be considered if seizure-free and off medication for ≥ 10 years, or for a non-recurrent cause. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation neurologique. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "Neurological evaluation. Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "Rapport neurologique",
+        "EEG",
+        "Imagerie cérébrale"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Epilepsy / seizure"
+    },
+    {
+      "id": "depression",
+      "title": "Dépression / traitement antidépresseur",
+      "system": "Santé mentale",
+      "partMedSection": "MED.B.055",
+      "keywords": [
+        "depression",
+        "antidepresseur",
+        "ISRS",
+        "SSRI",
+        "trouble de l'humeur",
+        "antidepressant",
+        "mood disorder"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Trouble de l'humeur établi : inapte. Après rémission complète, évaluation psychiatrique et renvoi à l'évaluateur. Sous traitement d'entretien stable : apte avec OML envisageable ; tout changement de dose ou de molécule relance une période d'inaptitude. Le détail des conditions ISRS n'a pas pu être vérifié. Résumé : se référer au texte officiel.",
+          "summaryEn": "Established mood disorder: unfit. After full recovery, psychiatric evaluation and referral to the medical assessor. Stable on maintenance medication: fit with OML may be considered; any dose or drug change restarts a period of unfitness. SSRI-specific conditions could not be verified. Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Inapte pendant la maladie. Sous traitement d'entretien stable : apte avec OSL ou OPL envisageable, en consultation avec l'évaluateur ; un changement de traitement relance une période d'inaptitude. Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit while ill. Stable on maintenance medication: fit with OSL or OPL may be considered, in consultation with the medical assessor; a treatment change restarts a period of unfitness. Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OSL",
+            "OPL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "unfit",
+          "summary": "Trouble de l'humeur : inapte. Apte avec limitation envisageable une fois stable sous traitement d'entretien. Résumé : se référer au texte officiel.",
+          "summaryEn": "Mood disorder: unfit. Fit with limitation may be considered once stable on maintenance medication. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation de l'AME, avis spécialisé. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "AME assessment with specialist opinion. Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "Rapport psychiatrique",
+        "Durée et stabilité du traitement",
+        "PHQ-9"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.055"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Depression / antidepressant treatment"
+    },
+    {
+      "id": "alcool",
+      "title": "Trouble lié à l'usage d'alcool",
+      "system": "Santé mentale",
+      "partMedSection": "MED.B.055",
+      "keywords": [
+        "alcool",
+        "AUDIT",
+        "dependance",
+        "abus",
+        "CDT",
+        "PEth",
+        "alcohol",
+        "dependence",
+        "misuse"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "unfit",
+          "summary": "Inapte jusqu'à guérison et abstinence, puis évaluation psychiatrique satisfaisante (MED.B.055(c)). Apte envisageable après 2 ans d'abstinence documentée ; au renouvellement, apte plus tôt avec OML possible. Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit until recovery and freedom from use, then satisfactory psychiatric evaluation (MED.B.055(c)). Fitness may be considered after two years of documented sobriety; at revalidation, earlier fit with OML possible. Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "unfit",
+          "summary": "Mêmes principes qu'en classe 1 (MED.B.055(c)), évaluation en consultation avec l'évaluateur. Résumé : se référer au texte officiel.",
+          "summaryEn": "Same principles as Class 1 (MED.B.055(c)), assessed in consultation with the medical assessor. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "unfit",
+          "summary": "Inapte jusqu'à abstinence documentée, puis renvoi à l'autorité. Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit until documented sobriety, then referral to the licensing authority. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation spécialisée. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "Specialist evaluation. Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "AUDIT",
+        "Marqueurs biologiques (CDT, PEth)",
+        "Rapport spécialisé"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.055"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Alcohol use disorder"
+    },
+    {
+      "id": "grossesse",
+      "title": "Grossesse",
+      "system": "Obstétrique et gynécologie",
+      "partMedSection": "MED.B.045",
+      "keywords": [
+        "grossesse",
+        "enceinte",
+        "obstetrique",
+        "pregnancy",
+        "pregnant",
+        "obstetrics"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "fitWithLimitation",
+          "summary": "Apte avec OML pendant les 26 premières semaines après revue obstétricale (AMC1 MED.B.045). Reprise après récupération de la fin de grossesse. Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit with OML during the first 26 weeks after obstetric review (AMC1 MED.B.045). Resume after recovery from the end of pregnancy. Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Peut voler jusqu'à la fin de la 26e semaine si l'AeMC ou l'AME la juge apte (MED.B.045). Résumé : se référer au texte officiel.",
+          "summaryEn": "May fly until the end of the 26th week only if the AeMC or AME considers her fit (MED.B.045). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "fitWithLimitation",
+          "summary": "Validité limitée à la fin de la 34e semaine de grossesse. Résumé : se référer au texte officiel.",
+          "summaryEn": "Validity limited to the end of the 34th week of pregnancy. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "fit",
+          "summary": "Évaluation de l'AME. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "AME assessment. Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "Rapport obstétrical"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.045"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Pregnancy"
+    },
+    {
+      "id": "saos",
+      "title": "Syndrome d'apnées obstructives du sommeil",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "apnee",
+        "sommeil",
+        "SAOS",
+        "CPAP",
+        "Epworth",
+        "STOP-Bang",
+        "sleep apnoea",
+        "sleep apnea",
+        "OSA"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Évaluation respiratoire satisfaisante (et cardiologique) avant aptitude ; renvoi à l'évaluateur. SAOS insuffisamment traité : inapte. Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory (and cardiological) evaluation before fit; referral to the medical assessor. Unsatisfactorily treated sleep apnoea: unfit. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Évaluation respiratoire satisfaisante, en consultation avec l'évaluateur. SAOS insuffisamment traité : inapte. Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation, in consultation with the medical assessor. Unsatisfactorily treated sleep apnoea: unfit. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité et évaluation respiratoire. Inapte si traitement insuffisant avec somnolence diurne excessive. Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority and respiratory evaluation. Unfit if unsatisfactorily treated with excessive daytime sleepiness. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation de l'AME. Brouillon à valider par un AME contre le texte officiel.",
+          "possibleLimitations": [],
+          "summaryEn": "AME assessment. Draft — to be checked by an AME against the official text."
+        }
+      ],
+      "workup": [
+        "Epworth, STOP-Bang",
+        "Polygraphie / polysomnographie",
+        "Observance CPAP"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "titleEn": "Obstructive sleep apnoea"
+    }
+  ],
+  "schedule": [
+    {
+      "id": "audio",
+      "exam": "Audiométrie tonale",
+      "classes": [
+        "class1",
+        "class2"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "untilAge": 40,
+          "everyYears": 5
+        },
+        {
+          "everyYears": 2
+        }
+      ],
+      "firstExamAfterAges": [],
+      "requiresActivity": "instrumentRating",
+      "source": {
+        "title": "UK CAA, ORL GM (MED.B.080)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/otorhinolaryngology/otorhinolaryngology-guidance-material-gm/",
+        "reference": "MED.B.080(a)(1)"
+      }
+    },
+    {
+      "id": "lipides",
+      "exam": "Lipides sériques (cholestérol)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [],
+      "firstExamAfterAges": [
+        40
+      ],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.010(a)(4)"
+      }
+    },
+    {
+      "id": "ecg",
+      "exam": "ECG de repos",
+      "classes": [
+        "class1",
+        "class2"
+      ],
+      "atInitial": true,
+      "intervals": [],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew",
+        "asOf": "2026-12-08",
+        "verified": false,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.010(a)(1) — intervalles à saisir après relecture"
+      }
+    }
+  ],
+  "medications": [
+    {
+      "id": "antihist_sedatifs",
+      "activeIngredient": "Antihistaminiques sédatifs (ex. diphenhydramine)",
+      "classLabel": "Antihistaminique",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "Non acceptable",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        },
+        {
+          "authority": "CASA",
+          "status": "Interdit en aviation",
+          "source": {
+            "title": "CASA, medication",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.casa.gov.au/licences-and-certificates/medical-professionals/dames-clinical-practice-guidelines/medication"
+          }
+        },
+        {
+          "authority": "FAA",
+          "status": "Do Not Fly (délai selon tableaux DNI/DNF)",
+          "source": {
+            "title": "FAA, DNI/DNF",
+            "asOf": "2026-12-08",
+            "verified": false,
+            "url": "https://www.faa.gov/ame_guide/pharm/dni_dnf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "antihist_non_sedatifs",
+      "activeIngredient": "Loratadine, cétirizine",
+      "atcCode": "R06AX13 / R06AE07",
+      "classLabel": "Antihistaminique non sédatif",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "Acceptable",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mefloquine",
+      "activeIngredient": "Méfloquine",
+      "atcCode": "P01BC02",
+      "classLabel": "Antipaludique",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "Non compatible avec le vol",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "opioides",
+      "activeIngredient": "Antalgiques opioïdes (ex. codéine)",
+      "classLabel": "Antalgique",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "Non acceptable",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "varenicline",
+      "activeIngredient": "Varénicline",
+      "atcCode": "N07BA03",
+      "classLabel": "Sevrage tabagique",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "Non acceptable",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        },
+        {
+          "authority": "CASA",
+          "status": "Interdit en aviation",
+          "source": {
+            "title": "CASA, medication",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.casa.gov.au/licences-and-certificates/medical-professionals/dames-clinical-practice-guidelines/medication"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nicotine",
+      "activeIngredient": "Substituts nicotiniques",
+      "classLabel": "Sevrage tabagique",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "Acceptable",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pregabaline",
+      "activeIngredient": "Prégabaline",
+      "atcCode": "N02BF02",
+      "classLabel": "Antiépileptique / antalgique",
+      "authorities": [
+        {
+          "authority": "CASA",
+          "status": "Dangereux : accord CASA ou DAME requis",
+          "source": {
+            "title": "CASA, medication",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.casa.gov.au/licences-and-certificates/medical-professionals/dames-clinical-practice-guidelines/medication"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anesthesie",
+      "activeIngredient": "Anesthésie locale / générale",
+      "classLabel": "Anesthésie",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "12 h après anesthésie locale, 48 h après générale, rachidienne ou péridurale",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cbd",
+      "activeIngredient": "Cannabidiol (CBD)",
+      "classLabel": "Cannabinoïde",
+      "authorities": [
+        {
+          "authority": "UK CAA",
+          "status": "Non compatible avec la certification",
+          "source": {
+            "title": "UK CAA, medication v2.0",
+            "asOf": "2026-12-08",
+            "verified": true,
+            "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf"
+          }
+        }
+      ]
+    }
+  ],
+  "vaccines": [
+    {
+      "id": "dtpa",
+      "name": "Diphtérie, tétanos (coqueluche)",
+      "category": "base",
+      "adultRecommendation": "dTpa à 25 ans, puis dT à 45 et 65 ans, puis tous les 10 ans dès 65 ans.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "ror",
+      "name": "Rougeole, oreillons, rubéole",
+      "category": "base",
+      "adultRecommendation": "Deux doses documentées pour les personnes nées après 1963.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "varicelle",
+      "name": "Varicelle",
+      "category": "base",
+      "adultRecommendation": "Rattrapage avant 40 ans sans antécédent : 2 doses (≥ 4 semaines) ou 1 dose si déjà 1 reçue.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "hpv",
+      "name": "Papillomavirus (HPV)",
+      "category": "complémentaire",
+      "adultRecommendation": "De 20 à 26 ans : 3 doses (0, 2, 6 mois), vaccin 9-valent.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "hepb",
+      "name": "Hépatite B",
+      "category": "groupes à risque",
+      "adultRecommendation": "Adultes exposés : 3 doses.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "grippe",
+      "name": "Grippe",
+      "category": "base dès 65 ans",
+      "adultRecommendation": "Annuelle dès 65 ans (haute dose dès 75 ans) et groupes à risque.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "pneumo",
+      "name": "Pneumocoques",
+      "category": "base dès 65 ans",
+      "adultRecommendation": "Dès 65 ans : 1 dose PCV20 ou PCV21 ; 18–64 ans à risque.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "zona",
+      "name": "Zona (Shingrix)",
+      "category": "base dès 65 ans",
+      "adultRecommendation": "2 doses à 0 et 2 mois.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    },
+    {
+      "id": "covid",
+      "name": "COVID-19",
+      "category": "dès 65 ans",
+      "adultRecommendation": "1 dose annuelle, idéalement mi-octobre à décembre.",
+      "source": {
+        "title": "OFSP, Plan de vaccination suisse 2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "id": "agla_score2",
+      "title": "Calculer SCORE2 (AGLA)",
+      "description": "Calculateur ESC SCORE2 / SCORE2-OP du groupe AGLA, option Suisse. Saisie manuelle sur le site, rien n'est transmis par l'app.",
+      "url": "https://agla.ch/fr/calculateurs-outils/calculateur-esc-score2",
+      "shortTitle": "SCORE2 (AGLA)",
+      "icon": "heart.text.square"
+    },
+    {
+      "id": "compendium",
+      "title": "Compendium.ch",
+      "description": "Information suisse sur les médicaments (HCI Solutions).",
+      "url": "https://compendium.ch",
+      "shortTitle": "Compendium",
+      "icon": "pills"
+    },
+    {
+      "id": "ofac_ame",
+      "title": "OFAC — médecins-conseils (AME)",
+      "description": "Liste des AME, contacts de la section médicale.",
+      "url": "https://www.bazl.admin.ch/en/aeromedical-examiners-ame",
+      "shortTitle": "OFAC · AME",
+      "icon": "building.columns"
+    },
+    {
+      "id": "easa_ear",
+      "title": "EASA — Easy Access Rules Aircrew",
+      "description": "Texte officiel Part-MED, AMC et GM.",
+      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=52",
+      "shortTitle": "EASA Part-MED",
+      "icon": "book"
+    },
+    {
+      "id": "faa_dni",
+      "title": "FAA — Do Not Issue / Do Not Fly",
+      "description": "Médicaments, délais sans voler.",
+      "url": "https://www.faa.gov/ame_guide/pharm/dni_dnf",
+      "shortTitle": "FAA DNI/DNF",
+      "icon": "airplane"
+    },
+    {
+      "id": "ukcaa_med",
+      "title": "UK CAA — Médicaments et pilotes (v2.0)",
+      "description": "Guide par classe de médicaments.",
+      "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf",
+      "shortTitle": "UK CAA médic.",
+      "icon": "cross.case"
+    },
+    {
+      "id": "casa_med",
+      "title": "CASA — Medication",
+      "description": "Médicaments approuvés, dangereux, interdits.",
+      "url": "https://www.casa.gov.au/licences-and-certificates/medical-professionals/dames-clinical-practice-guidelines/medication",
+      "shortTitle": "CASA médic.",
+      "icon": "globe.asia.australia"
+    },
+    {
+      "id": "tc_guide",
+      "title": "Transports Canada — TP 13312",
+      "description": "Guide pour les médecins examinateurs (français).",
+      "url": "https://tc.canada.ca/fr/aviation/publications/guide-medecins-examinateurs-aviation-civile-tp-13312",
+      "shortTitle": "Transports Canada",
+      "icon": "leaf"
+    },
+    {
+      "id": "ofsp_vacc",
+      "title": "OFSP — Plan de vaccination suisse 2026",
+      "description": "Recommandations officielles.",
+      "url": "https://www.bag.admin.ch/dam/fr/sd-web/Oj0BSN-w-Ggs/Plan%20de%20vaccination%20suisse_2026_FR_Web_final.pdf",
+      "shortTitle": "Vaccins OFSP",
+      "icon": "syringe"
+    }
+  ]
+}
