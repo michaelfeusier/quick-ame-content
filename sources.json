@@ -16,7 +16,7 @@
     {
       "id": "ear-atco",
       "title": "EASA Easy Access Rules for Air Traffic Controllers (ATCO.MED)",
-      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers",
+      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
       "kind": "easa-ear",
       "lastSeen": null,
       "affects": [
@@ -35,7 +35,9 @@
       "affects": [
         "ATCO.MED",
         "classe 3"
-      ]
+      ],
+      "manual": true,
+      "note": "EUR-Lex bloque la lecture automatique ; les modifications sont reprises dans les Easy Access Rules de l'EASA, contrôlées chaque mois."
     },
     {
       "id": "eurlex-1178-2011",
@@ -47,7 +49,9 @@
       "affects": [
         "Part-MED",
         "classes 1, 2, LAPL"
-      ]
+      ],
+      "manual": true,
+      "note": "EUR-Lex bloque la lecture automatique ; les modifications sont reprises dans les Easy Access Rules de l'EASA, contrôlées chaque mois."
     }
   ]
 }
