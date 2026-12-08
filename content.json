@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.8",
+  "version": "2026.12.9",
   "publishedAt": "2026-12-08",
   "changelog": [
     "Codes CIM-10 ajoutés aux fiches diagnostic.",
@@ -1062,13 +1062,13 @@
       "intervals": [],
       "firstExamAfterAges": [],
       "source": {
-        "title": "Pratique du médecin responsable (8.12.2026). EASA : seulement sur indication clinique",
+        "title": "Pratique du cabinet (8.12.2026), reprise de l'ancien JAR-FCL 3.300(b) : « Haemoglobin shall be tested at the initial examination ». Part-MED actuel : seulement sur indication clinique",
         "asOf": "2026-12-08",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
-        "reference": "AMC2 MED.B.030(a) : « Haemoglobin should be tested when clinically indicated »"
+        "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/haematology/haematology-guidance-material-gm/",
+        "reference": "AMC2 MED.B.030(a) : « Haemoglobin should be tested when clinically indicated » ; JAR-FCL 3.300(b), amendement 5 (2006)"
       },
-      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie. En classe 2, l'EASA ne l'impose pas : c'est une pratique du cabinet."
+      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie au premier examen. Exigence de l'ancien JAR-FCL 3 (classe 2, examen initial), que Part-MED a remplacée en 2012 par un test sur indication clinique."
     },
     {
       "id": "urine",
