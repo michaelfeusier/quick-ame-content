@@ -26,6 +26,8 @@ def main(path="sources.json", report="report.md"):
     data = json.load(open(path, encoding="utf-8"))
     changed, errors = [], []
     for src in data["sources"]:
+        if src.get("manual"):
+            continue
         try:
             m = marker(src, fetch(src["url"]))
         except Exception as e:  # réseau, blocage, etc.

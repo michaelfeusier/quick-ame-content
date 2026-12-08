@@ -12,7 +12,7 @@ TITLES = {
     "aircrew": ("EASA Easy Access Rules for Aircrew — Part-MED",
                 "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew"),
     "atco": ("EASA Easy Access Rules for ATCOs — ATCO.MED",
-             "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers"),
+             "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification"),
 }
 KEEP = ("code", "title", "kind", "parent", "regulatorySource", "applicabilityDate", "text")
 
