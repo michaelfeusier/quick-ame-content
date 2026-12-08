@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.7",
+  "version": "2026.12.8",
   "publishedAt": "2026-12-08",
   "changelog": [
     "Codes CIM-10 ajoutés aux fiches diagnostic.",
@@ -1006,68 +1006,6 @@
       }
     },
     {
-      "id": "hb_c1",
-      "exam": "Hémoglobine",
-      "classes": [
-        "class1"
-      ],
-      "atInitial": true,
-      "intervals": [
-        {
-          "everyYears": 0
-        }
-      ],
-      "firstExamAfterAges": [],
-      "source": {
-        "title": "Pratique fixée par le médecin responsable (8.12.2026), à rapprocher de Part-MED",
-        "asOf": "2026-12-08",
-        "verified": false,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
-        "reference": "MED.B.030"
-      }
-    },
-    {
-      "id": "hb_c2",
-      "exam": "Hémoglobine",
-      "classes": [
-        "class2"
-      ],
-      "atInitial": true,
-      "intervals": [],
-      "firstExamAfterAges": [],
-      "source": {
-        "title": "Pratique fixée par le médecin responsable (8.12.2026), à rapprocher de Part-MED",
-        "asOf": "2026-12-08",
-        "verified": false,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
-        "reference": "MED.B.030"
-      }
-    },
-    {
-      "id": "urine",
-      "exam": "Bandelette urinaire",
-      "classes": [
-        "class1",
-        "class2",
-        "class3",
-        "lapl"
-      ],
-      "atInitial": true,
-      "intervals": [
-        {
-          "everyYears": 0
-        }
-      ],
-      "firstExamAfterAges": [],
-      "source": {
-        "title": "Pratique fixée par le médecin responsable (8.12.2026), à rapprocher de Part-MED",
-        "asOf": "2026-12-08",
-        "verified": false,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
-        "reference": "MED.B.035"
-      }
-    },
-    {
       "id": "audio_c3",
       "exam": "Audiométrie tonale",
       "classes": [
@@ -1091,6 +1029,144 @@
         "reference": "ATCO.MED.B.080(a)(3)",
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers"
       }
+    },
+    {
+      "id": "hb_c1",
+      "exam": "Hémoglobine",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": 0
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew, XML du 19.11.2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.030(a) : « an haemoglobin test at each aero-medical examination »"
+      },
+      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie. Classe 1 : Hb anormale = renvoi à l'évaluateur (MED.B.030(c)) ; hématocrite < 32 % = inapte (AMC1 MED.B.030(b))."
+    },
+    {
+      "id": "hb_c2",
+      "exam": "Hémoglobine",
+      "classes": [
+        "class2"
+      ],
+      "atInitial": true,
+      "intervals": [],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "Pratique du médecin responsable (8.12.2026). EASA : seulement sur indication clinique",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "AMC2 MED.B.030(a) : « Haemoglobin should be tested when clinically indicated »"
+      },
+      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie. En classe 2, l'EASA ne l'impose pas : c'est une pratique du cabinet."
+    },
+    {
+      "id": "urine",
+      "exam": "Bandelette urinaire",
+      "classes": [
+        "class1",
+        "class2"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": 0
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew, XML du 19.11.2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.035(a) : « Urinalysis shall form part of each aero-medical examination »"
+      },
+      "why": "Rechercher des éléments anormaux (protéines, sang, glucose) signant une maladie rénale, des calculs ou un diabète, avec risque d'incapacité. Toute anomalie impose un bilan (AMC1 MED.B.035(a))."
+    },
+    {
+      "id": "urine_c3",
+      "exam": "Bandelette urinaire",
+      "classes": [
+        "class3"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": 0
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for ATCOs, XML du 26.11.2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
+        "reference": "ATCO.MED.B.035(a) : « Urinalysis shall form part of every aero-medical examination »"
+      },
+      "why": "Rechercher des éléments anormaux de portée pathologique ; bilan obligatoire en cas de protéinurie, hématurie ou glycosurie (AMC1 ATCO.MED.B.035(a))."
+    },
+    {
+      "id": "urine_lapl",
+      "exam": "Bandelette urinaire",
+      "classes": [
+        "lapl"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "untilAge": 49,
+          "everyYears": -1
+        },
+        {
+          "everyYears": 0
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew, XML du 19.11.2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.095(c)(3) : « urine test » à l'évaluation initiale et à chaque réévaluation dès 50 ans ; avant 50 ans, selon le jugement de l'AME (MED.B.095(d))"
+      },
+      "why": "Rechercher des éléments anormaux (protéines, sang, glucose) signant une maladie rénale, des calculs ou un diabète, avec risque d'incapacité. Toute anomalie impose un bilan."
+    },
+    {
+      "id": "contraste60",
+      "exam": "Test de sensibilité aux contrastes",
+      "classes": [
+        "class1",
+        "class2"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 60,
+          "everyYears": -1
+        },
+        {
+          "everyYears": 0
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew, XML du 19.11.2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "AMC1 MED.B.070(c)(4) et AMC2 MED.B.070(b)(4) : « contrast sensitivity assessment test for applicants above the age of 60 »"
+      },
+      "why": "La sensibilité aux contrastes baisse avec l'âge (cataracte débutante, rétine) avant l'acuité : l'EASA l'inclut dans l'examen ophtalmologique de routine après 60 ans."
     }
   ],
   "medications": [
