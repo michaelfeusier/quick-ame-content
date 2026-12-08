@@ -1,7 +1,7 @@
-name: Mise à jour mensuelle des sources officielles
+name: Mise à jour hebdomadaire des sources officielles
 on:
   schedule:
-    - cron: "0 6 1 * *"   # le 1er de chaque mois, 06:00 UTC
+    - cron: "0 5 * * 1"   # chaque lundi, 05:00 UTC (6 h en Suisse en hiver)
   workflow_dispatch:
 permissions:
   contents: write
@@ -42,10 +42,10 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add content.json sources.json manifest.json 2>/dev/null || git add content.json sources.json
-          git diff --cached --quiet || { git commit -m "Mise à jour mensuelle des sources officielles"; git push; }
+          git diff --cached --quiet || { git commit -m "Mise à jour hebdomadaire des sources officielles"; git push; }
       - name: Alerte
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           if [ -s /tmp/report.md ] && grep -q '[^[:space:]]' /tmp/report.md; then
-            gh issue create --title "Quick AME : sources officielles mises à jour ($(date +%Y-%m))" --body-file /tmp/report.md
+            gh issue create --title "Quick AME : sources officielles mises à jour ($(date +%Y-%m-%d))" --body-file /tmp/report.md
           fi
