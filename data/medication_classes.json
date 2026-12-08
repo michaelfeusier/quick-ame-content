@@ -442,5 +442,115 @@
         "reference": "MED.A.020"
       }
     }
+  ],
+  "nationalNotes": [
+    {
+      "classId": "antidepresseurs",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "ISRS acceptés en traitement d'entretien, à dose BNF usuelle : sertraline, citalopram, escitalopram, fluoxétine. IRSN : au cas par cas.",
+      "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
+      "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
+      "date": "mai 2026"
+    },
+    {
+      "classId": "antidepresseurs",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Changement de molécule ou de dose : inapte au moins 4 semaines (8 semaines pour la fluoxétine). Arrêt : retour possible au plus tôt 4 semaines après (8 semaines pour la fluoxétine).",
+      "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
+      "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
+      "date": "mai 2026"
+    },
+    {
+      "classId": "antidepresseurs",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Classe 1 (et classe 3) : renvoi à l'évaluateur, avis psychiatrique, limitation OML tant que le traitement continue, SIC si suivi ; vol de contrôle (medical flight test) pour toute personne sous antidépresseur. Classe 1 sans OML en général possible 6 mois après l'arrêt. Classe 2 : gérée par l'AME, consultation possible.",
+      "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
+      "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
+      "date": "mai 2026"
+    },
+    {
+      "classId": "antidepresseurs",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Tricycliques (ex. amitriptyline), même à faible dose : non compatibles. Millepertuis : inapte. Citalopram et escitalopram : attention à l'allongement du QT.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "antidepresseurs",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Antipsychotiques : en général non compatibles (exception : sulpiride < 400 mg/j pour un syndrome de Gilles de la Tourette, avec rapport clinique et vol de contrôle). Modafinil : inapte.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "anxiolytiques",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Témazépam : accepté à court terme pour l'insomnie liée au décalage horaire, au moins 8 h avant le vol, pas plus d'une semaine en continu. Zaleplon : mêmes conditions.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "anxiolytiques",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Zolpidem et zopiclone : incompatibles.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "anxiolytiques",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Mélatonine : acceptée à court terme pour le décalage horaire si prescrite, forme à libération immédiate seulement ; essai au sol d'au moins 3 nuits ; au moins 6 h avant le vol ; 16 cures par an au maximum.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "antihistaminiques",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Diphénhydramine et prométhazine en vente libre (utilisées comme somnifères) : incompatibles.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "antiepileptiques",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Épilepsie disqualifiante, donc antiépileptiques incompatibles. Gabapentine, prégabaline et carbamazépine prescrites pour des douleurs neuropathiques : incompatibles aussi.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "tabac",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Substituts nicotiniques : acceptés. Varénicline : incompatible. Bupropion : inapte pendant le traitement.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    },
+    {
+      "classId": "cannabis",
+      "authority": "UK CAA",
+      "country": "Royaume-Uni",
+      "text": "Cannabis, y compris tout dérivé du cannabidiol (CBD) : incompatible avec la certification.",
+      "sourceTitle": "UK CAA, Centrally acting medication (page AME)",
+      "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/mental-health/centrally-acting-medication/",
+      "date": "consulté le 2026-12-08"
+    }
   ]
 }

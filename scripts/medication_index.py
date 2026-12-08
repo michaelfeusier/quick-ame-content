@@ -45,8 +45,10 @@ def main():
                     passages.append({"source": key, "code": p["code"], "kind": p["kind"],
                                      "title": p["title"], "label": path, "text": line})
         notes = [n for n in spec.get("amsNotes", []) if n.get("classId") == c["id"]]
+        national = [{k: v for k, v in n.items() if k != "classId"}
+                    for n in spec.get("nationalNotes", []) if n.get("classId") == c["id"]]
         classes.append({"id": c["id"], "label": c["label"], "keywords": c["keywords"],
-                        "easa": passages, "faa": c.get("faa"), "ams": notes})
+                        "easa": passages, "faa": c.get("faa"), "ams": notes, "national": national})
     content["medicationIndex"] = {
         "principles": spec.get("principles", []), "faaSource": spec["faaSource"], "faaGeneralRule": spec["faaGeneralRule"],
         "easaPubTimes": {k: v.get("pubTime") for k, v in official.items()},
