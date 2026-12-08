@@ -24,7 +24,11 @@
       "faa": {
         "status": "DNI",
         "note": "Seulement les antihypertenseurs d'action centrale (type clonidine). Les autres classes ne figurent pas sur les listes."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "antiangineux",
@@ -38,7 +42,11 @@
       "faa": {
         "status": "DNI",
         "note": "Nitrates et ranolazine."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "anticoagulants",
@@ -49,7 +57,11 @@
         "anti-platelet",
         "antithrombotic"
       ],
-      "faa": null
+      "faa": null,
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "hypolipemiants",
@@ -59,7 +71,11 @@
         "lipid lowering",
         "statin"
       ],
-      "faa": null
+      "faa": null,
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "antidiabetiques",
@@ -82,7 +98,11 @@
       "faa": {
         "status": "DNI",
         "note": "Pramlintide."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "thyroide",
@@ -93,7 +113,11 @@
         "antithyroid",
         "anti-thyroid"
       ],
-      "faa": null
+      "faa": null,
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "antidepresseurs",
@@ -101,8 +125,8 @@
       "keywords": [
         "antidepressant",
         "ssri",
-        "psychoactive",
-        "psychotropic",
+        "psychoactive medication",
+        "psychotropic medication",
         "antipsychotic",
         "lithium",
         "mood stabili"
@@ -110,7 +134,11 @@
       "faa": {
         "status": "DNI",
         "note": "La plupart des médicaments psychiatriques, même prescrits pour une autre indication. Programme spécifique FAA pour certains ISRS."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "anxiolytiques",
@@ -118,14 +146,21 @@
       "keywords": [
         "benzodiazepine",
         "hypnotic",
-        "sedative",
+        "sedative medication",
+        "sedating",
         "anxiolytic",
-        "sleeping"
+        "sleeping tablet",
+        "sleeping pill",
+        "sleep medication"
       ],
       "faa": {
         "status": "DNF",
         "note": "Somnifères (sur ordonnance ou en vente libre) et certains anxiolytiques : délai d'attente."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "antiepileptiques",
@@ -138,7 +173,11 @@
       "faa": {
         "status": "DNI",
         "note": "Même pour une indication non épileptique."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "antihistaminiques",
@@ -149,7 +188,11 @@
       "faa": {
         "status": "DNF",
         "note": "Antihistaminiques sédatifs de 1re génération (ex. diphenhydramine)."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "analgesiques",
@@ -163,7 +206,11 @@
       "faa": {
         "status": "DNF",
         "note": "Usage ponctuel ou limité dans le temps possible sous conditions ; substances contrôlées = DNI."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "corticoides",
@@ -174,7 +221,13 @@
       "faa": {
         "status": "DNI",
         "note": "Au-delà de 20 mg/j d'équivalent prednisone."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "non-steroidal",
+        "nsaid",
+        "screening"
+      ]
     },
     {
       "id": "immunosuppresseurs",
@@ -185,7 +238,11 @@
         "biologic",
         "dmard"
       ],
-      "faa": null
+      "faa": null,
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "oncologie",
@@ -201,7 +258,11 @@
       "faa": {
         "status": "DNI",
         "note": "La plupart des traitements anticancéreux."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "antipaludeens",
@@ -215,7 +276,11 @@
       "faa": {
         "status": "DNI",
         "note": "Méfloquine."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "dopaminergiques",
@@ -228,7 +293,11 @@
       "faa": {
         "status": "DNI",
         "note": "Plusieurs agonistes dopaminergiques ; benztropine."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "anticholinergiques",
@@ -241,7 +310,11 @@
       "faa": {
         "status": "DNI",
         "note": "Atropine orale et certains médicaments de la vessie à effet sédatif."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "myorelaxants",
@@ -252,7 +325,11 @@
       "faa": {
         "status": "DNF",
         "note": "Certains myorelaxants : délai d'attente."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "cannabis",
@@ -267,21 +344,29 @@
       "faa": {
         "status": "DNI",
         "note": "Substances contrôlées (listes I à V), y compris le cannabis médical."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "amaigrissants",
       "label": "Médicaments de l'obésité",
       "keywords": [
-        "weight loss",
-        "weight-loss",
+        "weight loss medication",
+        "weight-loss medication",
         "anti-obesity",
-        "bariatric"
+        "weight-reducing"
       ],
       "faa": {
         "status": "DNI",
         "note": "Certains médicaments amaigrissants."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "anesthesie",
@@ -294,7 +379,11 @@
       "faa": {
         "status": "DNF",
         "note": "Médicaments pré-procédure : délai d'attente."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     },
     {
       "id": "tabac",
@@ -307,7 +396,11 @@
       "faa": {
         "status": "OK",
         "note": "Varénicline autorisée."
-      }
+      },
+      "exclude": [
+        "drug test",
+        "screening"
+      ]
     }
   ],
   "amsNotes": [],
