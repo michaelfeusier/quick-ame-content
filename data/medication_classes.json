@@ -1,0 +1,353 @@
+{
+  "faaSource": {
+    "title": "FAA Guide for Aviation Medical Examiners, Do Not Issue / Do Not Fly (mis à jour le 30.09.2026)",
+    "url": "https://www.faa.gov/ame_guide/pharm/dni_dnf",
+    "asOf": "2026-12-08",
+    "verified": true,
+    "reference": "DNI_DNF_tables.pdf"
+  },
+  "faaGeneralRule": "Délai général FAA : ne pas voler avant 5 demi-vies maximales après la dernière dose (à défaut 5 intervalles de dose). Tout médicament dont la notice met en garde contre la somnolence ou la conduite = pas de vol.",
+  "classes": [
+    {
+      "id": "antihypertenseurs",
+      "label": "Antihypertenseurs",
+      "keywords": [
+        "antihypertensive",
+        "blood pressure medication",
+        "diuretic",
+        "beta-blocker",
+        "beta blocker",
+        "ace inhibitor",
+        "angiotensin",
+        "calcium channel"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Seulement les antihypertenseurs d'action centrale (type clonidine). Les autres classes ne figurent pas sur les listes."
+      }
+    },
+    {
+      "id": "antiangineux",
+      "label": "Antiangineux (nitrates, ranolazine)",
+      "keywords": [
+        "nitrate",
+        "ranolazine",
+        "anti-anginal",
+        "antianginal"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Nitrates et ranolazine."
+      }
+    },
+    {
+      "id": "anticoagulants",
+      "label": "Anticoagulants et antiagrégants",
+      "keywords": [
+        "anticoagul",
+        "antiplatelet",
+        "anti-platelet",
+        "antithrombotic"
+      ],
+      "faa": null
+    },
+    {
+      "id": "hypolipemiants",
+      "label": "Hypolipémiants",
+      "keywords": [
+        "lipid-lowering",
+        "lipid lowering",
+        "statin"
+      ],
+      "faa": null
+    },
+    {
+      "id": "antidiabetiques",
+      "label": "Antidiabétiques et insuline",
+      "keywords": [
+        "insulin",
+        "antidiabetic",
+        "anti-diabetic",
+        "metformin",
+        "sulphonylurea",
+        "sulfonylurea",
+        "glucose-lowering",
+        "blood sugar control",
+        "glp-1",
+        "dpp-4",
+        "sglt2",
+        "glinide",
+        "acarbose"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Pramlintide."
+      }
+    },
+    {
+      "id": "thyroide",
+      "label": "Thyroïde",
+      "keywords": [
+        "thyroxine",
+        "thyroid replacement",
+        "antithyroid",
+        "anti-thyroid"
+      ],
+      "faa": null
+    },
+    {
+      "id": "antidepresseurs",
+      "label": "Antidépresseurs et psychotropes",
+      "keywords": [
+        "antidepressant",
+        "ssri",
+        "psychoactive",
+        "psychotropic",
+        "antipsychotic",
+        "lithium",
+        "mood stabili"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "La plupart des médicaments psychiatriques, même prescrits pour une autre indication. Programme spécifique FAA pour certains ISRS."
+      }
+    },
+    {
+      "id": "anxiolytiques",
+      "label": "Anxiolytiques, hypnotiques, benzodiazépines",
+      "keywords": [
+        "benzodiazepine",
+        "hypnotic",
+        "sedative",
+        "anxiolytic",
+        "sleeping"
+      ],
+      "faa": {
+        "status": "DNF",
+        "note": "Somnifères (sur ordonnance ou en vente libre) et certains anxiolytiques : délai d'attente."
+      }
+    },
+    {
+      "id": "antiepileptiques",
+      "label": "Antiépileptiques",
+      "keywords": [
+        "anticonvulsant",
+        "antiepileptic",
+        "anti-epileptic"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Même pour une indication non épileptique."
+      }
+    },
+    {
+      "id": "antihistaminiques",
+      "label": "Antihistaminiques",
+      "keywords": [
+        "antihistamine"
+      ],
+      "faa": {
+        "status": "DNF",
+        "note": "Antihistaminiques sédatifs de 1re génération (ex. diphenhydramine)."
+      }
+    },
+    {
+      "id": "analgesiques",
+      "label": "Analgésiques et opioïdes",
+      "keywords": [
+        "opioid",
+        "opiate",
+        "analgesic",
+        "painkiller"
+      ],
+      "faa": {
+        "status": "DNF",
+        "note": "Usage ponctuel ou limité dans le temps possible sous conditions ; substances contrôlées = DNI."
+      }
+    },
+    {
+      "id": "corticoides",
+      "label": "Corticoïdes",
+      "keywords": [
+        "steroid"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Au-delà de 20 mg/j d'équivalent prednisone."
+      }
+    },
+    {
+      "id": "immunosuppresseurs",
+      "label": "Immunosuppresseurs et biothérapies",
+      "keywords": [
+        "immunosuppress",
+        "immunomodulat",
+        "biologic",
+        "dmard"
+      ],
+      "faa": null
+    },
+    {
+      "id": "oncologie",
+      "label": "Traitements oncologiques",
+      "keywords": [
+        "chemotherapy",
+        "anticancer",
+        "anti-cancer",
+        "immunotherapy",
+        "hormone therapy",
+        "radiotherapy"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "La plupart des traitements anticancéreux."
+      }
+    },
+    {
+      "id": "antipaludeens",
+      "label": "Antipaludéens",
+      "keywords": [
+        "mefloquine",
+        "antimalarial",
+        "anti-malarial",
+        "malaria prophylaxis"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Méfloquine."
+      }
+    },
+    {
+      "id": "dopaminergiques",
+      "label": "Antiparkinsoniens et agonistes dopaminergiques",
+      "keywords": [
+        "dopamine agonist",
+        "parkinson",
+        "levodopa"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Plusieurs agonistes dopaminergiques ; benztropine."
+      }
+    },
+    {
+      "id": "anticholinergiques",
+      "label": "Anticholinergiques (vessie, atropine)",
+      "keywords": [
+        "anticholinergic",
+        "atropine",
+        "antimuscarinic"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Atropine orale et certains médicaments de la vessie à effet sédatif."
+      }
+    },
+    {
+      "id": "myorelaxants",
+      "label": "Myorelaxants",
+      "keywords": [
+        "muscle relaxant"
+      ],
+      "faa": {
+        "status": "DNF",
+        "note": "Certains myorelaxants : délai d'attente."
+      }
+    },
+    {
+      "id": "cannabis",
+      "label": "Cannabis et substances contrôlées",
+      "keywords": [
+        "cannabis",
+        "cannabinoid",
+        "marijuana",
+        "controlled substance",
+        "illicit"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Substances contrôlées (listes I à V), y compris le cannabis médical."
+      }
+    },
+    {
+      "id": "amaigrissants",
+      "label": "Médicaments de l'obésité",
+      "keywords": [
+        "weight loss",
+        "weight-loss",
+        "anti-obesity",
+        "bariatric"
+      ],
+      "faa": {
+        "status": "DNI",
+        "note": "Certains médicaments amaigrissants."
+      }
+    },
+    {
+      "id": "anesthesie",
+      "label": "Anesthésie et prémédication",
+      "keywords": [
+        "anaesthe",
+        "anesthe",
+        "sedation"
+      ],
+      "faa": {
+        "status": "DNF",
+        "note": "Médicaments pré-procédure : délai d'attente."
+      }
+    },
+    {
+      "id": "tabac",
+      "label": "Sevrage tabagique",
+      "keywords": [
+        "varenicline",
+        "nicotine replacement",
+        "smoking cessation"
+      ],
+      "faa": {
+        "status": "OK",
+        "note": "Varénicline autorisée."
+      }
+    }
+  ],
+  "amsNotes": [],
+  "principles": [
+    {
+      "text": "Toujours envisager une période d'interdiction de vol au début d'un nouveau traitement, le temps d'en évaluer l'effet.",
+      "source": {
+        "title": "EASA/ESAM, Medication use in aviation (dépliant AME)",
+        "url": "https://www.easa.europa.eu/sites/default/files/dfu/219060_EASA_LEAFLET_1_MEDICATION_USE_IN_AVIATION.pdf",
+        "asOf": "2026-12-08",
+        "verified": true
+      }
+    },
+    {
+      "text": "Ne pas exercer les privilèges de la licence si un médicament est nécessaire, sauf accord de l'AME.",
+      "source": {
+        "title": "EASA, Use of Medication in Aviation – Advice for AMEs",
+        "url": "https://www.easa.europa.eu/en/use-medication-aviation-advice-aeromedical-examiners",
+        "asOf": "2026-12-08",
+        "verified": true
+      }
+    },
+    {
+      "text": "Suisse : tout médicament est en principe interdit en service de vol, sauf s'il a été clarifié avec le médecin-conseil (AME).",
+      "source": {
+        "title": "OFAC, FOCA SAND-2007-002 « Nahrungsaufnahme und Medikamente im Cockpit »",
+        "url": "https://www.bazl.admin.ch/de/foca-sand-2007-002-de",
+        "asOf": "2026-12-08",
+        "verified": true
+      }
+    },
+    {
+      "text": "Baisse de l'aptitude médicale : ne pas exercer les privilèges en cas de prise de médicament prescrit ou en vente libre susceptible d'affecter la sécurité.",
+      "source": {
+        "title": "Part-MED MED.A.020 (texte officiel dans l'app)",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "asOf": "2026-12-08",
+        "verified": false,
+        "reference": "MED.A.020"
+      }
+    }
+  ]
+}
