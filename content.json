@@ -1,7 +1,8 @@
 {
-  "version": "2026.12.5",
+  "version": "2026.12.6",
   "publishedAt": "2026-12-08",
   "changelog": [
+    "Codes CIM-10 ajoutés aux fiches diagnostic.",
     "Audiométrie classe 3 : initiale, tous les 4 ans jusqu'à 40 ans, puis tous les 2 ans.",
     "Planning : hémoglobine (classe 1 à chaque examen, classe 2 à l'initial), bandelette urinaire à chaque examen, audiométrie annuelle dès 60 ans.",
     "Texte officiel EASA mis à jour automatiquement le 2026-12-08.",
@@ -176,7 +177,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Hypertension"
+      "titleEn": "Hypertension",
+      "icd10": "I10"
     },
     {
       "id": "coronaropathie",
@@ -261,7 +263,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Coronary artery disease / myocardial infarction"
+      "titleEn": "Coronary artery disease / myocardial infarction",
+      "icd10": "I25"
     },
     {
       "id": "fa",
@@ -339,7 +342,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Atrial fibrillation"
+      "titleEn": "Atrial fibrillation",
+      "icd10": "I48"
     },
     {
       "id": "diabete_insuline",
@@ -415,7 +419,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Insulin-treated diabetes"
+      "titleEn": "Insulin-treated diabetes",
+      "icd10": "E10 / E11"
     },
     {
       "id": "epilepsie",
@@ -491,7 +496,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Epilepsy / seizure"
+      "titleEn": "Epilepsy / seizure",
+      "icd10": "G40"
     },
     {
       "id": "depression",
@@ -570,7 +576,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Depression / antidepressant treatment"
+      "titleEn": "Depression / antidepressant treatment",
+      "icd10": "F32 / F33"
     },
     {
       "id": "alcool",
@@ -648,7 +655,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Alcohol use disorder"
+      "titleEn": "Alcohol use disorder",
+      "icd10": "F10"
     },
     {
       "id": "grossesse",
@@ -721,7 +729,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Pregnancy"
+      "titleEn": "Pregnancy",
+      "icd10": "Z33"
     },
     {
       "id": "saos",
@@ -797,7 +806,8 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Obstructive sleep apnoea"
+      "titleEn": "Obstructive sleep apnoea",
+      "icd10": "G47.3"
     }
   ],
   "schedule": [
