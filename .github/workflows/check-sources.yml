@@ -24,7 +24,9 @@ jobs:
           python scripts/easa_xml.py /tmp/easa/aircrew.zip /tmp/easa/med.json MED.
           python scripts/easa_xml.py /tmp/easa/atco.zip /tmp/easa/atco.json ATCO.MED.
       - name: Intégrer dans content.json
-        run: python scripts/update_content.py aircrew=/tmp/easa/med.json atco=/tmp/easa/atco.json
+        run: |
+          python scripts/update_content.py aircrew=/tmp/easa/med.json atco=/tmp/easa/atco.json
+          python scripts/medication_index.py
       - name: Contrôler les révisions (EASA, EUR-Lex)
         run: |
           mv report.md /tmp/report-content.md
