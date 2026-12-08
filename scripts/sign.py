@@ -3,10 +3,15 @@
 Message signé : "<version>|<sha256 hex>", Ed25519.
 La clé privée (32 octets, base64) vient du secret CONTENT_SIGNING_KEY.
 """
-import base64, hashlib, json, os
-from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+import base64, hashlib, json, os, sys
+
+if not os.environ.get("CONTENT_SIGNING_KEY"):
+    print("Clé CONTENT_SIGNING_KEY absente : signature ignorée (à créer dans les secrets du dépôt).")
+    sys.exit(0)
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "michaelfeusier/quick-ame-content")
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+
 data = open("content.json", "rb").read()
 version = json.loads(data)["version"]
 digest = hashlib.sha256(data).hexdigest()
