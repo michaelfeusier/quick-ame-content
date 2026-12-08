@@ -1,7 +1,9 @@
 {
-  "version": "2026.12.9",
+  "version": "2026.12.11",
   "publishedAt": "2026-12-08",
   "changelog": [
+    "2026.12.11 : ajout ECG classe 3, bilan cardiovasculaire étendu dès 65 ans (classes 1 et 3), évaluation du risque cardiovasculaire dès 40 ans (classes 1 et 2), spirométrie, ophtalmologie et ORL complets à l'initial classe 1, ophtalmologie initiale, lipides et tonométrie en classe 3.",
+    "2026.12.10 : ECG de repos avec les intervalles officiels MED.B.010(a)(1) (classe 1 et classe 2 séparées).",
     "Codes CIM-10 ajoutés aux fiches diagnostic.",
     "Audiométrie classe 3 : initiale, tous les 4 ans jusqu'à 40 ans, puis tous les 2 ans.",
     "Planning : hémoglobine (classe 1 à chaque examen, classe 2 à l'initial), bandelette urinaire à chaque examen, audiométrie annuelle dès 60 ans.",
@@ -988,22 +990,67 @@
       }
     },
     {
-      "id": "ecg",
-      "exam": "ECG de repos",
+      "id": "ecg_c1",
+      "exam": "ECG de repos (12 dérivations)",
       "classes": [
-        "class1",
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "untilAge": 29,
+          "everyYears": 5
+        },
+        {
+          "untilAge": 39,
+          "everyYears": 2
+        },
+        {
+          "untilAge": 49,
+          "everyYears": 1
+        },
+        {
+          "everyYears": 0
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.010(a)(1)(i)"
+      },
+      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 1 : à l'initial, puis tous les 5 ans jusqu'à 30 ans, tous les 2 ans jusqu'à 40 ans, chaque année jusqu'à 50 ans, puis à chaque revalidation ou renouvellement ; et chaque fois que c'est cliniquement indiqué."
+    },
+    {
+      "id": "ecg_c2",
+      "exam": "ECG de repos (12 dérivations)",
+      "classes": [
         "class2"
       ],
       "atInitial": true,
-      "intervals": [],
-      "firstExamAfterAges": [],
+      "intervals": [
+        {
+          "untilAge": 50,
+          "everyYears": -1
+        },
+        {
+          "everyYears": 2
+        }
+      ],
+      "firstExamAfterAges": [
+        40,
+        50
+      ],
       "source": {
-        "title": "EASA Easy Access Rules for Aircrew",
-        "asOf": "2026-12-08",
-        "verified": false,
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-        "reference": "MED.B.010(a)(1) — intervalles à saisir après relecture"
-      }
+        "reference": "MED.B.010(a)(1)(ii)"
+      },
+      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 2 : à l'initial, au premier examen après 40 ans, au premier examen après 50 ans, puis tous les 2 ans ; et chaque fois que c'est cliniquement indiqué."
     },
     {
       "id": "audio_c3",
@@ -1167,6 +1214,284 @@
         "reference": "AMC1 MED.B.070(c)(4) et AMC2 MED.B.070(b)(4) : « contrast sensitivity assessment test for applicants above the age of 60 »"
       },
       "why": "La sensibilité aux contrastes baisse avec l'âge (cataracte débutante, rétine) avant l'acuité : l'EASA l'inclut dans l'examen ophtalmologique de routine après 60 ans."
+    },
+    {
+      "id": "ecg_c3",
+      "exam": "ECG de repos (12 dérivations)",
+      "classes": [
+        "class3"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "untilAge": 29,
+          "everyYears": 4
+        },
+        {
+          "everyYears": 0
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for ATCOs (XML 26.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
+        "reference": "ATCO.MED.B.010(a)(1)"
+      },
+      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 3 : à l'initial, tous les 4 ans jusqu'à 30 ans, puis à chaque revalidation ou renouvellement ; et sur indication clinique."
+    },
+    {
+      "id": "cv_etendu_c1",
+      "exam": "Bilan cardiovasculaire étendu",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 64,
+          "everyYears": -1
+        },
+        {
+          "everyYears": 4
+        }
+      ],
+      "firstExamAfterAges": [
+        65
+      ],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.010(a)(3)"
+      },
+      "why": "Classe 1 : au premier examen de revalidation ou de renouvellement après 65 ans, puis tous les 4 ans (monopilote HEMS : dès 60 ans). Réalisé en AeMC ou délégué à un cardiologue (AMC1 MED.B.010(b)(2)(ii))."
+    },
+    {
+      "id": "cv_etendu_c3",
+      "exam": "Bilan cardiovasculaire étendu",
+      "classes": [
+        "class3"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 64,
+          "everyYears": -1
+        },
+        {
+          "everyYears": 4
+        }
+      ],
+      "firstExamAfterAges": [
+        65
+      ],
+      "source": {
+        "title": "EASA Easy Access Rules for ATCOs (XML 26.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
+        "reference": "ATCO.MED.B.010(a)(2)"
+      },
+      "why": "Classe 3 : au premier examen de revalidation ou de renouvellement après 65 ans, puis tous les 4 ans, et sur indication clinique."
+    },
+    {
+      "id": "risque_cv_c1",
+      "exam": "Évaluation du risque cardiovasculaire (SCORE2)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 39,
+          "everyYears": -1
+        },
+        {
+          "untilAge": 49,
+          "everyYears": 5
+        },
+        {
+          "untilAge": 59,
+          "everyYears": 3
+        },
+        {
+          "everyYears": 2
+        }
+      ],
+      "firstExamAfterAges": [
+        40
+      ],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.010(b)(5) ; AMC1 MED.B.010(b)(1)(iv)"
+      },
+      "why": "Classes 1 et 2 : au premier examen après 40 ans, puis à intervalles réguliers. Classe 1 (AMC1) : au moins tous les 5 ans de 40 à 49 ans, tous les 3 ans de 50 à 59 ans, puis tous les 2 ans ; plus souvent si des facteurs de risque sont présents. Calculateur adapté à la population (SCORE2 AGLA en Suisse)."
+    },
+    {
+      "id": "risque_cv_c2",
+      "exam": "Évaluation du risque cardiovasculaire (SCORE2)",
+      "classes": [
+        "class2"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 39,
+          "everyYears": -1
+        },
+        {
+          "untilAge": 59,
+          "everyYears": 5
+        },
+        {
+          "everyYears": 2
+        }
+      ],
+      "firstExamAfterAges": [
+        40
+      ],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.010(b)(5) ; AMC2 MED.B.010(b)(1)"
+      },
+      "why": "Classes 1 et 2 : au premier examen après 40 ans, puis à intervalles réguliers. Classe 2 (AMC2) : au moins tous les 5 ans de 40 à 59 ans, puis tous les 2 ans ; plus souvent si des facteurs de risque sont présents."
+    },
+    {
+      "id": "spiro_c1",
+      "exam": "Spirométrie (épreuves fonctionnelles respiratoires)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.015(b)"
+      },
+      "why": "Classe 1 : épreuves fonctionnelles respiratoires à l'examen initial, puis sur indication clinique (monopilote HEMS : à la première revalidation après 60 ans, avec dépistage du SAOS)."
+    },
+    {
+      "id": "ophtalmo_c1",
+      "exam": "Examen ophtalmologique complet",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.070(a)(1)(i)"
+      },
+      "why": "Classe 1 : examen ophtalmologique complet à l'initial, puis sur indication clinique et périodiquement selon la réfraction et la fonction visuelle (monopilote HEMS : chaque année dès 60 ans). Aux revalidations : examen ophtalmologique de routine."
+    },
+    {
+      "id": "ophtalmo_c3",
+      "exam": "Examen ophtalmologique complet",
+      "classes": [
+        "class3"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for ATCOs (XML 26.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
+        "reference": "ATCO.MED.B.070(a)(1)"
+      },
+      "why": "Classe 3 : examen ophtalmologique complet à l'initial, puis périodiquement selon la réfraction et la fonction visuelle. Aux revalidations : examen de routine."
+    },
+    {
+      "id": "orl_c1",
+      "exam": "Examen ORL complet",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.080(a)(2)"
+      },
+      "why": "Classe 1 : examen ORL complet à l'initial, puis sur indication clinique (monopilote HEMS : à la première revalidation après 60 ans)."
+    },
+    {
+      "id": "lipides_c3",
+      "exam": "Lipides sériques (cholestérol)",
+      "classes": [
+        "class3"
+      ],
+      "atInitial": true,
+      "intervals": [],
+      "firstExamAfterAges": [
+        40
+      ],
+      "source": {
+        "title": "EASA Easy Access Rules for ATCOs (XML 26.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
+        "reference": "ATCO.MED.B.010(a)(3)"
+      },
+      "why": "Classe 3 : à l'initial, au premier examen après 40 ans, et sur indication clinique."
+    },
+    {
+      "id": "tonometrie_c3",
+      "exam": "Tonométrie",
+      "classes": [
+        "class3"
+      ],
+      "atInitial": false,
+      "intervals": [],
+      "firstExamAfterAges": [
+        40
+      ],
+      "source": {
+        "title": "EASA Easy Access Rules for ATCOs (XML 26.11.2026)",
+        "asOf": "2026-12-09",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
+        "reference": "ATCO.MED.B.070(a)(3)"
+      },
+      "why": "Classe 3 : à la première revalidation après 40 ans, sur indication clinique et selon les antécédents familiaux (glaucome)."
     }
   ],
   "medications": [
