@@ -17,11 +17,10 @@ version = json.loads(data)["version"]
 digest = hashlib.sha256(data).hexdigest()
 key = Ed25519PrivateKey.from_private_bytes(base64.b64decode(os.environ["CONTENT_SIGNING_KEY"]))
 sig = base64.b64encode(key.sign(f"{version}|{digest}".encode())).decode()
-sha = os.environ.get("GITHUB_SHA", "main")
 manifest = {
     "version": version,
-    # URL figée sur le commit : le hash correspond toujours au fichier téléchargé.
-    "packageURL": f"https://raw.githubusercontent.com/{REPO}/{sha}/content.json",
+    # Le paquet est vérifié par son empreinte : si le cache n'est pas encore à jour, l'app réessaie plus tard.
+    "packageURL": f"https://raw.githubusercontent.com/{REPO}/main/content.json",
     "sha256": digest,
     "signature": sig,
 }

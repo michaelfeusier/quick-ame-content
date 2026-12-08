@@ -1,4 +1,4 @@
-name: Contrôle des sources officielles
+name: Mise à jour mensuelle des sources officielles
 on:
   schedule:
     - cron: "0 6 1 * *"   # le 1er de chaque mois, 06:00 UTC
@@ -7,24 +7,43 @@ permissions:
   contents: write
   issues: write
 jobs:
-  check:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python scripts/check_sources.py
-      - name: Enregistrer les révisions vues
+      - run: pip install cryptography
+      - name: Télécharger les XML EASA
         run: |
-          if ! git diff --quiet sources.json; then
-            git config user.name "github-actions"
-            git config user.email "github-actions@users.noreply.github.com"
-            git commit -am "Sources : nouvelle révision détectée"
-            git push
-          fi
-      - name: Ouvrir une issue de relecture
+          mkdir -p /tmp/easa
+          python scripts/fetch_easa.py ear-aircrew /tmp/easa/aircrew.zip
+          python scripts/fetch_easa.py ear-atco /tmp/easa/atco.zip
+      - name: Extraire Part-MED et ATCO.MED
+        run: |
+          python scripts/easa_xml.py /tmp/easa/aircrew.zip /tmp/easa/med.json MED.
+          python scripts/easa_xml.py /tmp/easa/atco.zip /tmp/easa/atco.json ATCO.MED.
+      - name: Intégrer dans content.json
+        run: python scripts/update_content.py aircrew=/tmp/easa/med.json atco=/tmp/easa/atco.json
+      - name: Contrôler les révisions (EASA, EUR-Lex)
+        run: |
+          mv report.md /tmp/report-content.md
+          python scripts/check_sources.py
+          cat /tmp/report-content.md report.md > /tmp/report.md
+      - name: Signer
+        if: ${{ hashFiles('content.json') != '' }}
+        env:
+          CONTENT_SIGNING_KEY: ${{ secrets.CONTENT_SIGNING_KEY }}
+        run: git diff --quiet content.json || python scripts/sign.py
+      - name: Publier
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add content.json sources.json manifest.json 2>/dev/null || git add content.json sources.json
+          git diff --cached --quiet || { git commit -m "Mise à jour mensuelle des sources officielles"; git push; }
+      - name: Alerte
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          if [ -s report.md ]; then
-            gh issue create --title "Relecture : sources officielles ($(date +%Y-%m))" --body-file report.md
+          if [ -s /tmp/report.md ] && grep -q '[^[:space:]]' /tmp/report.md; then
+            gh issue create --title "Quick AME : sources officielles mises à jour ($(date +%Y-%m))" --body-file /tmp/report.md
           fi

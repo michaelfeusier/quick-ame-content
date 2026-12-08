@@ -6,7 +6,12 @@
       "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
       "kind": "easa-ear",
       "lastSeen": "October 2026",
-      "affects": ["MED.A", "MED.B", "AMC/GM Part-MED"]
+      "affects": [
+        "MED.A",
+        "MED.B",
+        "AMC/GM Part-MED"
+      ],
+      "xmlUrl": "https://www.easa.europa.eu/en/downloads/136679/en"
     },
     {
       "id": "ear-atco",
@@ -14,7 +19,11 @@
       "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers",
       "kind": "easa-ear",
       "lastSeen": null,
-      "affects": ["ATCO.MED", "classe 3"]
+      "affects": [
+        "ATCO.MED",
+        "classe 3"
+      ],
+      "xmlUrl": "https://www.easa.europa.eu/en/downloads/136675/en"
     },
     {
       "id": "eurlex-2015-340",
@@ -23,7 +32,10 @@
       "kind": "eurlex-consolidated",
       "celex": "02015R0340",
       "lastSeen": null,
-      "affects": ["ATCO.MED", "classe 3"]
+      "affects": [
+        "ATCO.MED",
+        "classe 3"
+      ]
     },
     {
       "id": "eurlex-1178-2011",
@@ -32,7 +44,10 @@
       "kind": "eurlex-consolidated",
       "celex": "02011R1178",
       "lastSeen": null,
-      "affects": ["Part-MED", "classes 1, 2, LAPL"]
+      "affects": [
+        "Part-MED",
+        "classes 1, 2, LAPL"
+      ]
     }
   ]
 }
