@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.13",
+  "version": "2026.12.14",
   "packageURL": "https://raw.githubusercontent.com/michaelfeusier/quick-ame-content/main/content.json",
-  "sha256": "7160074e61bd3bdbb901a94f49cf127ef8ce1d5373542437d7d683b88b6842b3",
-  "signature": "f6gu+7M+otK6CPd6LfmIKw7xiRDX3Yao+p74nOmi8f6gK8byZKSMcFbS5sZhrbGh88Vj/uE+lCWmyWYxG0c7BA=="
+  "sha256": "80b39d0eb84e81e9d048a7731ceb68698cfe55fcc7cc6b51cab1e63a69163bfc",
+  "signature": "MeTDqDdKuVOgh6PxQsVyDIVUVw5oe7wnVAqPJApLBbznE84Imaf91Nb+wGRpL9RbXXs5eXPHkQ8q2LrS986pAg=="
 }
