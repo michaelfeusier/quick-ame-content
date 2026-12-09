@@ -1,7 +1,8 @@
 {
-  "version": "2026.12.11",
-  "publishedAt": "2026-12-08",
+  "version": "2026.12.12",
+  "publishedAt": "2026-12-09",
   "changelog": [
+    "2026.12.12 : versions anglaises des rappels d'examens (interface EN et DE).",
     "2026.12.11 : ajout ECG classe 3, bilan cardiovasculaire étendu dès 65 ans (classes 1 et 3), évaluation du risque cardiovasculaire dès 40 ans (classes 1 et 2), spirométrie, ophtalmologie et ORL complets à l'initial classe 1, ophtalmologie initiale, lipides et tonométrie en classe 3.",
     "2026.12.10 : ECG de repos avec les intervalles officiels MED.B.010(a)(1) (classe 1 et classe 2 séparées).",
     "Codes CIM-10 ajoutés aux fiches diagnostic.",
@@ -968,7 +969,8 @@
         "verified": true,
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.080(a)(1)(i)"
-      }
+      },
+      "examEn": "Pure-tone audiometry"
     },
     {
       "id": "lipides",
@@ -987,7 +989,8 @@
         "verified": true,
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
         "reference": "MED.B.010(a)(4)"
-      }
+      },
+      "examEn": "Serum lipids (cholesterol)"
     },
     {
       "id": "ecg_c1",
@@ -1021,7 +1024,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
         "reference": "MED.B.010(a)(1)(i)"
       },
-      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 1 : à l'initial, puis tous les 5 ans jusqu'à 30 ans, tous les 2 ans jusqu'à 40 ans, chaque année jusqu'à 50 ans, puis à chaque revalidation ou renouvellement ; et chaque fois que c'est cliniquement indiqué."
+      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 1 : à l'initial, puis tous les 5 ans jusqu'à 30 ans, tous les 2 ans jusqu'à 40 ans, chaque année jusqu'à 50 ans, puis à chaque revalidation ou renouvellement ; et chaque fois que c'est cliniquement indiqué.",
+      "examEn": "Resting ECG (12-lead)",
+      "whyEn": "Screening for rhythm and conduction disorders and signs of silent ischaemia. Class 1: at the initial examination, then every 5 years until age 30, every 2 years until 40, annually until 50, then at every revalidation or renewal; and whenever clinically indicated."
     },
     {
       "id": "ecg_c2",
@@ -1050,7 +1055,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
         "reference": "MED.B.010(a)(1)(ii)"
       },
-      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 2 : à l'initial, au premier examen après 40 ans, au premier examen après 50 ans, puis tous les 2 ans ; et chaque fois que c'est cliniquement indiqué."
+      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 2 : à l'initial, au premier examen après 40 ans, au premier examen après 50 ans, puis tous les 2 ans ; et chaque fois que c'est cliniquement indiqué.",
+      "examEn": "Resting ECG (12-lead)",
+      "whyEn": "Screening for rhythm and conduction disorders and signs of silent ischaemia. Class 2: at the initial examination, at the first examination after age 40, at the first examination after age 50, then every 2 years; and whenever clinically indicated."
     },
     {
       "id": "audio_c3",
@@ -1075,7 +1082,8 @@
         "verified": true,
         "reference": "ATCO.MED.B.080(a)(3)",
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers"
-      }
+      },
+      "examEn": "Pure-tone audiometry"
     },
     {
       "id": "hb_c1",
@@ -1097,7 +1105,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.030(a) : « an haemoglobin test at each aero-medical examination »"
       },
-      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie. Classe 1 : Hb anormale = renvoi à l'évaluateur (MED.B.030(c)) ; hématocrite < 32 % = inapte (AMC1 MED.B.030(b))."
+      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie. Classe 1 : Hb anormale = renvoi à l'évaluateur (MED.B.030(c)) ; hématocrite < 32 % = inapte (AMC1 MED.B.030(b)).",
+      "examEn": "Haemoglobin",
+      "whyEn": "Screening for anaemia, polycythaemia or haemoglobinopathy. Class 1: abnormal Hb = referral to the medical assessor (MED.B.030(c)); haematocrit < 32 % = unfit (AMC1 MED.B.030(b))."
     },
     {
       "id": "hb_c2",
@@ -1115,7 +1125,9 @@
         "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/haematology/haematology-guidance-material-gm/",
         "reference": "AMC2 MED.B.030(a) : « Haemoglobin should be tested when clinically indicated » ; JAR-FCL 3.300(b), amendement 5 (2006)"
       },
-      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie au premier examen. Exigence de l'ancien JAR-FCL 3 (classe 2, examen initial), que Part-MED a remplacée en 2012 par un test sur indication clinique."
+      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie au premier examen. Exigence de l'ancien JAR-FCL 3 (classe 2, examen initial), que Part-MED a remplacée en 2012 par un test sur indication clinique.",
+      "examEn": "Haemoglobin",
+      "whyEn": "Screening for anaemia, polycythaemia or haemoglobinopathy at the first examination. Requirement of the former JAR-FCL 3 (class 2, initial examination), replaced in 2012 by Part-MED with testing when clinically indicated."
     },
     {
       "id": "urine",
@@ -1138,7 +1150,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.035(a) : « Urinalysis shall form part of each aero-medical examination »"
       },
-      "why": "Rechercher des éléments anormaux (protéines, sang, glucose) signant une maladie rénale, des calculs ou un diabète, avec risque d'incapacité. Toute anomalie impose un bilan (AMC1 MED.B.035(a))."
+      "why": "Rechercher des éléments anormaux (protéines, sang, glucose) signant une maladie rénale, des calculs ou un diabète, avec risque d'incapacité. Toute anomalie impose un bilan (AMC1 MED.B.035(a)).",
+      "examEn": "Urine dipstick",
+      "whyEn": "Look for abnormal findings (protein, blood, glucose) indicating renal disease, stones or diabetes with a risk of incapacitation. Any abnormality requires investigation (AMC1 MED.B.035(a))."
     },
     {
       "id": "urine_c3",
@@ -1160,7 +1174,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
         "reference": "ATCO.MED.B.035(a) : « Urinalysis shall form part of every aero-medical examination »"
       },
-      "why": "Rechercher des éléments anormaux de portée pathologique ; bilan obligatoire en cas de protéinurie, hématurie ou glycosurie (AMC1 ATCO.MED.B.035(a))."
+      "why": "Rechercher des éléments anormaux de portée pathologique ; bilan obligatoire en cas de protéinurie, hématurie ou glycosurie (AMC1 ATCO.MED.B.035(a)).",
+      "examEn": "Urine dipstick",
+      "whyEn": "Look for abnormal findings of pathological significance; investigation required in case of proteinuria, haematuria or glycosuria (AMC1 ATCO.MED.B.035(a))."
     },
     {
       "id": "urine_lapl",
@@ -1186,7 +1202,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.095(c)(3) : « urine test » à l'évaluation initiale et à chaque réévaluation dès 50 ans ; avant 50 ans, selon le jugement de l'AME (MED.B.095(d))"
       },
-      "why": "Rechercher des éléments anormaux (protéines, sang, glucose) signant une maladie rénale, des calculs ou un diabète, avec risque d'incapacité. Toute anomalie impose un bilan."
+      "why": "Rechercher des éléments anormaux (protéines, sang, glucose) signant une maladie rénale, des calculs ou un diabète, avec risque d'incapacité. Toute anomalie impose un bilan.",
+      "examEn": "Urine dipstick",
+      "whyEn": "Look for abnormal findings (protein, blood, glucose) indicating renal disease, stones or diabetes with a risk of incapacitation. Any abnormality requires investigation."
     },
     {
       "id": "contraste60",
@@ -1213,7 +1231,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "AMC1 MED.B.070(c)(4) et AMC2 MED.B.070(b)(4) : « contrast sensitivity assessment test for applicants above the age of 60 »"
       },
-      "why": "La sensibilité aux contrastes baisse avec l'âge (cataracte débutante, rétine) avant l'acuité : l'EASA l'inclut dans l'examen ophtalmologique de routine après 60 ans."
+      "why": "La sensibilité aux contrastes baisse avec l'âge (cataracte débutante, rétine) avant l'acuité : l'EASA l'inclut dans l'examen ophtalmologique de routine après 60 ans.",
+      "examEn": "Contrast sensitivity test",
+      "whyEn": "Contrast sensitivity declines with age (early cataract, retina) before visual acuity: EASA includes it in the routine eye examination after age 60."
     },
     {
       "id": "ecg_c3",
@@ -1239,7 +1259,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
         "reference": "ATCO.MED.B.010(a)(1)"
       },
-      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 3 : à l'initial, tous les 4 ans jusqu'à 30 ans, puis à chaque revalidation ou renouvellement ; et sur indication clinique."
+      "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 3 : à l'initial, tous les 4 ans jusqu'à 30 ans, puis à chaque revalidation ou renouvellement ; et sur indication clinique.",
+      "examEn": "Resting ECG (12-lead)",
+      "whyEn": "Screening for rhythm and conduction disorders and signs of silent ischaemia. Class 3: at the initial examination, every 4 years until age 30, then at every revalidation or renewal; and when clinically indicated."
     },
     {
       "id": "cv_etendu_c1",
@@ -1267,7 +1289,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.010(a)(3)"
       },
-      "why": "Classe 1 : au premier examen de revalidation ou de renouvellement après 65 ans, puis tous les 4 ans (monopilote HEMS : dès 60 ans). Réalisé en AeMC ou délégué à un cardiologue (AMC1 MED.B.010(b)(2)(ii))."
+      "why": "Classe 1 : au premier examen de revalidation ou de renouvellement après 65 ans, puis tous les 4 ans (monopilote HEMS : dès 60 ans). Réalisé en AeMC ou délégué à un cardiologue (AMC1 MED.B.010(b)(2)(ii)).",
+      "examEn": "Extended cardiovascular assessment",
+      "whyEn": "Class 1: at the first revalidation or renewal examination after age 65, then every 4 years (single-pilot HEMS: from age 60). Performed at an AeMC or delegated to a cardiologist (AMC1 MED.B.010(b)(2)(ii))."
     },
     {
       "id": "cv_etendu_c3",
@@ -1295,7 +1319,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
         "reference": "ATCO.MED.B.010(a)(2)"
       },
-      "why": "Classe 3 : au premier examen de revalidation ou de renouvellement après 65 ans, puis tous les 4 ans, et sur indication clinique."
+      "why": "Classe 3 : au premier examen de revalidation ou de renouvellement après 65 ans, puis tous les 4 ans, et sur indication clinique.",
+      "examEn": "Extended cardiovascular assessment",
+      "whyEn": "Class 3: at the first revalidation or renewal examination after age 65, then every 4 years, and when clinically indicated."
     },
     {
       "id": "risque_cv_c1",
@@ -1331,7 +1357,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.010(b)(5) ; AMC1 MED.B.010(b)(1)(iv)"
       },
-      "why": "Classes 1 et 2 : au premier examen après 40 ans, puis à intervalles réguliers. Classe 1 (AMC1) : au moins tous les 5 ans de 40 à 49 ans, tous les 3 ans de 50 à 59 ans, puis tous les 2 ans ; plus souvent si des facteurs de risque sont présents. Calculateur adapté à la population (SCORE2 AGLA en Suisse)."
+      "why": "Classes 1 et 2 : au premier examen après 40 ans, puis à intervalles réguliers. Classe 1 (AMC1) : au moins tous les 5 ans de 40 à 49 ans, tous les 3 ans de 50 à 59 ans, puis tous les 2 ans ; plus souvent si des facteurs de risque sont présents. Calculateur adapté à la population (SCORE2 AGLA en Suisse).",
+      "examEn": "Cardiovascular risk assessment (SCORE2)",
+      "whyEn": "Classes 1 and 2: at the first examination after age 40, then at regular intervals. Class 1 (AMC1): at least every 5 years from 40 to 49, every 3 years from 50 to 59, then every 2 years; more often if risk factors are present. Use a population-adapted calculator (SCORE2 AGLA in Switzerland)."
     },
     {
       "id": "risque_cv_c2",
@@ -1363,7 +1391,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.010(b)(5) ; AMC2 MED.B.010(b)(1)"
       },
-      "why": "Classes 1 et 2 : au premier examen après 40 ans, puis à intervalles réguliers. Classe 2 (AMC2) : au moins tous les 5 ans de 40 à 59 ans, puis tous les 2 ans ; plus souvent si des facteurs de risque sont présents."
+      "why": "Classes 1 et 2 : au premier examen après 40 ans, puis à intervalles réguliers. Classe 2 (AMC2) : au moins tous les 5 ans de 40 à 59 ans, puis tous les 2 ans ; plus souvent si des facteurs de risque sont présents.",
+      "examEn": "Cardiovascular risk assessment (SCORE2)",
+      "whyEn": "Classes 1 and 2: at the first examination after age 40, then at regular intervals. Class 2 (AMC2): at least every 5 years from 40 to 59, then every 2 years; more often if risk factors are present."
     },
     {
       "id": "spiro_c1",
@@ -1385,7 +1415,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.015(b)"
       },
-      "why": "Classe 1 : épreuves fonctionnelles respiratoires à l'examen initial, puis sur indication clinique (monopilote HEMS : à la première revalidation après 60 ans, avec dépistage du SAOS)."
+      "why": "Classe 1 : épreuves fonctionnelles respiratoires à l'examen initial, puis sur indication clinique (monopilote HEMS : à la première revalidation après 60 ans, avec dépistage du SAOS).",
+      "examEn": "Spirometry (pulmonary function tests)",
+      "whyEn": "Class 1: pulmonary function tests at the initial examination, then when clinically indicated (single-pilot HEMS: at the first revalidation after age 60, with OSA screening)."
     },
     {
       "id": "ophtalmo_c1",
@@ -1407,7 +1439,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.070(a)(1)(i)"
       },
-      "why": "Classe 1 : examen ophtalmologique complet à l'initial, puis sur indication clinique et périodiquement selon la réfraction et la fonction visuelle (monopilote HEMS : chaque année dès 60 ans). Aux revalidations : examen ophtalmologique de routine."
+      "why": "Classe 1 : examen ophtalmologique complet à l'initial, puis sur indication clinique et périodiquement selon la réfraction et la fonction visuelle (monopilote HEMS : chaque année dès 60 ans). Aux revalidations : examen ophtalmologique de routine.",
+      "examEn": "Comprehensive eye examination",
+      "whyEn": "Class 1: comprehensive eye examination at the initial examination, then when clinically indicated and periodically depending on refraction and visual function (single-pilot HEMS: annually from age 60). At revalidations: routine eye examination."
     },
     {
       "id": "ophtalmo_c3",
@@ -1429,7 +1463,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
         "reference": "ATCO.MED.B.070(a)(1)"
       },
-      "why": "Classe 3 : examen ophtalmologique complet à l'initial, puis périodiquement selon la réfraction et la fonction visuelle. Aux revalidations : examen de routine."
+      "why": "Classe 3 : examen ophtalmologique complet à l'initial, puis périodiquement selon la réfraction et la fonction visuelle. Aux revalidations : examen de routine.",
+      "examEn": "Comprehensive eye examination",
+      "whyEn": "Class 3: comprehensive eye examination at the initial examination, then periodically depending on refraction and visual function. At revalidations: routine examination."
     },
     {
       "id": "orl_c1",
@@ -1451,7 +1487,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.080(a)(2)"
       },
-      "why": "Classe 1 : examen ORL complet à l'initial, puis sur indication clinique (monopilote HEMS : à la première revalidation après 60 ans)."
+      "why": "Classe 1 : examen ORL complet à l'initial, puis sur indication clinique (monopilote HEMS : à la première revalidation après 60 ans).",
+      "examEn": "Comprehensive ENT examination",
+      "whyEn": "Class 1: comprehensive ENT examination at the initial examination, then when clinically indicated (single-pilot HEMS: at the first revalidation after age 60)."
     },
     {
       "id": "lipides_c3",
@@ -1471,7 +1509,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
         "reference": "ATCO.MED.B.010(a)(3)"
       },
-      "why": "Classe 3 : à l'initial, au premier examen après 40 ans, et sur indication clinique."
+      "why": "Classe 3 : à l'initial, au premier examen après 40 ans, et sur indication clinique.",
+      "examEn": "Serum lipids (cholesterol)",
+      "whyEn": "Class 3: at the initial examination, at the first examination after age 40, and when clinically indicated."
     },
     {
       "id": "tonometrie_c3",
@@ -1491,7 +1531,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
         "reference": "ATCO.MED.B.070(a)(3)"
       },
-      "why": "Classe 3 : à la première revalidation après 40 ans, sur indication clinique et selon les antécédents familiaux (glaucome)."
+      "why": "Classe 3 : à la première revalidation après 40 ans, sur indication clinique et selon les antécédents familiaux (glaucome).",
+      "examEn": "Tonometry",
+      "whyEn": "Class 3: at the first revalidation after age 40, when clinically indicated and depending on family history (glaucoma)."
     }
   ],
   "medications": [
