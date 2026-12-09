@@ -1,19 +1,13 @@
 {
-  "version": "2026.12.13",
+  "version": "2026.12.14",
   "publishedAt": "2026-12-09",
   "changelog": [
+    "Respiratoire complet : 11 fiches (asthme, BPCO, inflammation, sarcoïdose, pneumothorax spontané et traumatique, chirurgie thoracique, pneumonectomie, transplantation, fonction pulmonaire, SAOS), classes 1, 2, 3, LAPL et PNC. Autres systèmes retirés en attendant leur rédaction.",
     "2026.12.13 : personnel de cabine (MED.C) : ECG, urine, yeux, audiométrie, tympanométrie et vision des couleurs.",
     "2026.12.12 : versions anglaises des rappels d'examens (interface EN et DE).",
     "2026.12.11 : ajout ECG classe 3, bilan cardiovasculaire étendu dès 65 ans (classes 1 et 3), évaluation du risque cardiovasculaire dès 40 ans (classes 1 et 2), spirométrie, ophtalmologie et ORL complets à l'initial classe 1, ophtalmologie initiale, lipides et tonométrie en classe 3.",
     "2026.12.10 : ECG de repos avec les intervalles officiels MED.B.010(a)(1) (classe 1 et classe 2 séparées).",
-    "Codes CIM-10 ajoutés aux fiches diagnostic.",
-    "Audiométrie classe 3 : initiale, tous les 4 ans jusqu'à 40 ans, puis tous les 2 ans.",
-    "Planning : hémoglobine (classe 1 à chaque examen, classe 2 à l'initial), bandelette urinaire à chaque examen, audiométrie annuelle dès 60 ans.",
-    "Texte officiel EASA mis à jour automatiquement le 2026-12-08.",
-    "Classe 3 (ATCO) complétée ; diabète sous insuline corrigé en inapte (MED.B.025(b)(1)) ; sources datées et vérifiées.",
-    "Part-MED en anglais : intitulés et règles par classe ; recherche en anglais ou en français.",
-    "Ajout de la classe 3 (ATCO) dans les fiches diagnostic (à compléter).",
-    "Première version du contenu : validité, limitations, audiométrie, vision des couleurs, 9 fiches diagnostic (brouillon), 9 fiches médicaments, vaccins OFSP 2026."
+    "Codes CIM-10 ajoutés aux fiches diagnostic."
   ],
   "regulations": [
     {
@@ -110,53 +104,61 @@
   ],
   "diagnoses": [
     {
-      "id": "hta",
-      "title": "Hypertension artérielle",
-      "system": "Cardiovasculaire",
-      "partMedSection": "MED.B.010",
+      "id": "asthme",
+      "title": "Asthme",
+      "titleEn": "Asthma",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
       "keywords": [
-        "hypertension",
-        "tension",
-        "pression arterielle",
-        "HTA",
-        "antihypertenseur",
-        "blood pressure",
-        "antihypertensive"
+        "asthme",
+        "asthma",
+        "bronchospasme",
+        "inhalateur",
+        "corticoides",
+        "Asthma (de)",
+        "Asthma bronchiale"
       ],
       "guidance": [
         {
           "medicalClass": "class1",
-          "disposition": "assess",
-          "summary": "Inapte si TA constamment > 160 mmHg systolique ou > 95 mmHg diastolique, avec ou sans traitement. Début d'un traitement : inapte jusqu'à l'absence d'effets secondaires significatifs (classes listées en AMC1 MED.B.010). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit if BP consistently exceeds 160 mmHg systolic or 95 mmHg diastolic, with or without treatment. On starting medication: unfit until absence of significant side effects is established (acceptable drug classes in AMC1 MED.B.010). Summary: refer to the official text.",
+          "disposition": "referral",
+          "summary": "Asthme sous traitement ou crises récidivantes : évaluation respiratoire satisfaisante et renvoi à l'évaluateur. Apte possible si asthme stable, EFR satisfaisantes et médicaments compatibles avec la sécurité. Corticoïdes systémiques : inapte (AMC1 MED.B.015(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Asthma requiring medication or recurrent attacks: satisfactory respiratory evaluation and referral to the medical assessor. Fit possible if stable, satisfactory PFTs and medication compatible with flight safety. Systemic steroids: unfit (AMC1 MED.B.015(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Mêmes seuils qu'en classe 1 (MED.B.010(c)) ; début de traitement : inapte jusqu'à l'absence d'effets secondaires significatifs. Résumé : se référer au texte officiel.",
-          "summaryEn": "Same thresholds as Class 1 (MED.B.010(c)); on starting medication: unfit until absence of significant side effects. Summary: refer to the official text.",
+          "summary": "Asthme sous traitement : évaluation respiratoire, en consultation avec l'évaluateur. Apte possible si stable, EFR satisfaisantes et médicaments compatibles. Corticoïdes systémiques : inapte (AMC2 MED.B.015(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Asthma requiring medication: respiratory evaluation, in consultation with the medical assessor. Fit possible if stable, satisfactory PFTs and compatible medication. Systemic steroids: unfit (AMC2 MED.B.015(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class3",
           "disposition": "assess",
-          "summary": "Inapte si TA constamment > 160/95 mmHg avec ou sans traitement. Début d'un traitement : inapte temporairement jusqu'à l'absence d'effets secondaires significatifs. Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit if BP consistently > 160/95 mmHg with or without treatment. On starting medication: temporarily unfit until absence of significant side effects. Summary: refer to the official text.",
+          "summary": "Asthme sous traitement : évaluation respiratoire satisfaisante ; apte possible si asymptomatique et traitement sans effet sur la sécurité. Corticoïdes systémiques à faible dose : peuvent être acceptables (AMC1 ATCO.MED.B.015(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Asthma requiring medication: satisfactory respiratory evaluation; fit possible if asymptomatic and treatment does not affect safety. Low-dose systemic steroids may be acceptable (AMC1 ATCO.MED.B.015(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "lapl",
           "disposition": "assess",
-          "summary": "Évaluation de l'AME selon MED.B.095. Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "AME assessment (MED.B.095). Draft — to be checked by an AME against the official text."
+          "summary": "Apte possible si stable, fonction pulmonaire satisfaisante et médicaments compatibles. Corticoïdes systémiques possibles si dose acceptable et sans effets indésirables (AMC3 MED.B.095(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible if stable, satisfactory pulmonary function and compatible medication. Systemic steroids may be acceptable if the dose is acceptable without side effects (AMC3 MED.B.095(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Antécédent ou diagnostic d'asthme : évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(1)). Résumé : se référer au texte officiel.",
+          "summaryEn": "History or diagnosis of asthma: satisfactory respiratory evaluation before a fit assessment (AMC3 MED.C.025(c)(1)). Summary: refer to the official text.",
+          "possibleLimitations": []
         }
       ],
       "workup": [
-        "Mesures répétées",
-        "Recherche d'atteinte d'organe",
-        "Évaluation du risque CV (bouton AGLA)"
+        "Spirométrie (VEMS/CVF), réversibilité",
+        "Traitement et observance, contrôle (ACT)",
+        "Médicaments : compatibilité avec le vol (fiche Médicaments)"
       ],
       "sources": [
         {
@@ -164,14 +166,14 @@
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.010"
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
           "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
+          "reference": "ATCO.MED.B.015"
         },
         {
           "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
@@ -181,34 +183,269 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Hypertension",
-      "icd10": "I10"
+      "icd10": "J45"
     },
     {
-      "id": "coronaropathie",
-      "title": "Coronaropathie / infarctus",
-      "system": "Cardiovasculaire",
-      "partMedSection": "MED.B.010",
+      "id": "bpco",
+      "title": "BPCO, emphysème",
+      "titleEn": "COPD, emphysema",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
       "keywords": [
-        "infarctus",
-        "coronaire",
-        "angor",
-        "stent",
-        "pontage",
-        "cardiopathie ischemique",
-        "myocardial infarction",
-        "MI",
-        "coronary",
-        "angina",
-        "CABG",
-        "ischaemic heart disease"
+        "bpco",
+        "copd",
+        "emphyseme",
+        "emphysema",
+        "bronchite chronique",
+        "chronic bronchitis",
+        "COPD (de)",
+        "Lungenemphysem"
       ],
       "guidance": [
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Examen initial avec ischémie, infarctus ou revascularisation : inapte. Coronaropathie symptomatique ou contrôlée par médicaments : inapte. Renouvellement : renvoi à l'évaluateur ; après ≥ 6 mois, ECG d'effort et écho (FEVG ≥ 50 %) satisfaisants : apte avec OML possible. Résumé : se référer au texte officiel.",
-          "summaryEn": "Initial applicants with myocardial ischaemia, MI or revascularisation: unfit. Symptomatic CAD or CAD controlled by medication: unfit. Revalidation: referral to the medical assessor; after ≥ 6 months with satisfactory exercise ECG and echo (LVEF ≥ 50 %), fit with OML may be considered. Summary: refer to the official text.",
+          "summary": "BPCO : inapte ; apte possible seulement si atteinte minime de la fonction pulmonaire. Évaluation respiratoire et renvoi à l'évaluateur (MED.B.015(d)(8), (e)(1) ; AMC1 MED.B.015(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "COPD: unfit; fit possible only with minor impairment of pulmonary function. Respiratory evaluation and referral to the medical assessor (MED.B.015(d)(8), (e)(1); AMC1 MED.B.015(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Atteinte minime de la fonction pulmonaire : apte possible, en consultation avec l'évaluateur (AMC2 MED.B.015(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Only minor impairment of pulmonary function: fit possible, in consultation with the medical assessor (AMC2 MED.B.015(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité. Inapte ; apte possible si atteinte minime après évaluation spécialisée. Emphysème : apte possible si stable et sans symptômes significatifs (AMC1 ATCO.MED.B.015(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority. Unfit; fit possible with minor impairment after specialist evaluation. Emphysema: fit possible if stable without significant symptoms (AMC1 ATCO.MED.B.015(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Apte possible si stable, fonction pulmonaire satisfaisante et médicaments compatibles (AMC3 MED.B.095(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible if stable with satisfactory pulmonary function and compatible medication (AMC3 MED.B.095(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Atteinte significative de la fonction pulmonaire : inapte ; apte possible une fois la fonction récupérée et satisfaisante (AMC3 MED.C.025(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Significant impairment of pulmonary function: unfit; fit possible once function has recovered and is satisfactory (AMC3 MED.C.025(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Spirométrie : VEMS/CVF < 70 % → pneumologue (AMC1 MED.B.015(a)(1))",
+        "Gazométrie ou SpO2 selon la gravité",
+        "Tabagisme"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.015"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "J44"
+    },
+    {
+      "id": "infl_resp",
+      "title": "Maladie inflammatoire active des voies respiratoires",
+      "titleEn": "Active inflammatory disease of the respiratory system",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "pneumonie",
+        "pneumopathie",
+        "bronchite",
+        "infection respiratoire",
+        "pneumonia",
+        "inflammatory",
+        "Lungenentzündung",
+        "Bronchitis"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Apte possible après guérison sans séquelles et sans traitement. Évaluation respiratoire et renvoi à l'évaluateur (MED.B.015(d)(2) ; AMC1 MED.B.015(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible once resolved without sequelae and no medication required. Respiratory evaluation and referral to the medical assessor (MED.B.015(d)(2); AMC1 MED.B.015(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "unfit",
+          "summary": "Inapte jusqu'à la guérison (AMC2 MED.B.015(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit pending resolution (AMC2 MED.B.015(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité. Apte possible après guérison sans séquelles et sans traitement. Maladie inflammatoire chronique : apte possible si légère, EFR acceptables et traitement compatible (AMC1 ATCO.MED.B.015(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority. Fit possible once resolved without sequelae and without medication. Chronic inflammatory disease: fit possible if mild, acceptable PFTs and compatible medication (AMC1 ATCO.MED.B.015(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation de l'AME ; examens fonctionnels si indiqués (AMC3 MED.B.095(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "AME assessment; functional tests when clinically indicated (AMC3 MED.B.095(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(2)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation before a fit assessment (AMC3 MED.C.025(c)(2)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Radiographie du thorax si indiquée",
+        "Contrôle de guérison, absence de traitement"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.015"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "J18"
+    },
+    {
+      "id": "sarcoidose",
+      "title": "Sarcoïdose",
+      "titleEn": "Sarcoidosis",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "sarcoidose",
+        "sarcoidosis",
+        "Besnier-Boeck",
+        "Sarkoidose"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Active : inapte ; rechercher une atteinte systémique, surtout cardiaque. Apte possible si sans traitement, limitée aux adénopathies hilaires et inactive. Sarcoïdose cardiaque ou neurologique : inapte. Évaluation cardiologique et renvoi à l'évaluateur (MED.B.015(d) ; AMC1 MED.B.015(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Active: unfit; investigate systemic, particularly cardiac, involvement. Fit possible if no medication, limited to hilar lymphadenopathy and inactive. Cardiac or neurological sarcoid: unfit. Cardiological evaluation and referral to the medical assessor (MED.B.015(d); AMC1 MED.B.015(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Active : inapte ; apte possible une fois inactive. Sarcoïdose cardiaque : inapte. Évaluation cardiologique, en consultation avec l'évaluateur (AMC2 MED.B.015(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Active: unfit; fit possible once inactive. Cardiac sarcoid: unfit. Cardiological evaluation, in consultation with the medical assessor (AMC2 MED.B.015(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité. Active : inapte ; apte possible si sans traitement, limitée aux adénopathies hilaires et inactive ; corticoïdes systémiques à faible dose possibles. Cardiaque ou neurologique : inapte (AMC1 ATCO.MED.B.015(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority. Active: unfit; fit possible if no medication, hilar only and inactive; low-dose systemic steroids may be acceptable. Cardiac or neurological: unfit (AMC1 ATCO.MED.B.015(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Active : inapte ; apte possible une fois inactive. Sarcoïdose cardiaque : inapte (AMC3 MED.B.095(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Active: unfit; fit possible once inactive. Cardiac sarcoidosis: unfit (AMC3 MED.B.095(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Sarcoïdose active : évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Active sarcoidosis: satisfactory respiratory evaluation before a fit assessment (AMC3 MED.C.025(c)(3)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Bilan d'extension : cœur (ECG, Holter, échocardiographie, IRM selon le cas), système nerveux",
+        "EFR, imagerie thoracique"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.015"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "D86"
+    },
+    {
+      "id": "pneumothorax",
+      "title": "Pneumothorax spontané",
+      "titleEn": "Spontaneous pneumothorax",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "pneumothorax",
+        "pneumothorax spontane",
+        "spontaneous pneumothorax",
+        "Pneumothorax (de)"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Inapte. Apte possible si évaluation respiratoire satisfaisante : 1 an après guérison complète d'un épisode unique ; en revalidation, 6 semaines après guérison avec OML pendant au moins 1 an ; après chirurgie d'un pneumothorax récidivant. Récidive non opérée : inapte. Renvoi à l'évaluateur (AMC1 MED.B.015(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit. Fit possible after satisfactory respiratory evaluation: 1 year after full recovery from a single episode; at revalidation, 6 weeks after full recovery with an OML for at least 1 year; after surgery for recurrent pneumothorax. Recurrent, not operated: unfit. Referral to the medical assessor (AMC1 MED.B.015(f)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
           ]
@@ -216,112 +453,36 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Asymptomatique après infarctus ou chirurgie : évaluation cardiologique satisfaisante requise, en consultation avec l'évaluateur. Apte avec ORL/OSL possible après ECG d'effort (AMC2 MED.B.010). Résumé : se référer au texte officiel.",
-          "summaryEn": "Asymptomatic after MI or surgery: satisfactory cardiological evaluation required, in consultation with the medical assessor. Fit with ORL/OSL may be considered after exercise ECG (AMC2 MED.B.010). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "ORL",
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Angor ou coronaropathie symptomatique : inapte. Après un événement ischémique : renvoi à l'autorité ; aptitude envisageable au plus tôt 6 mois après, sur évaluation cardiologique satisfaisante. Résumé : se référer au texte officiel.",
-          "summaryEn": "Angina or symptomatic CAD: unfit. After an ischaemic event: referral to the licensing authority; fitness may be considered no earlier than 6 months after, following satisfactory cardiological evaluation. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Évaluation cardiologique. Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "Cardiological evaluation. Draft — to be checked by an AME against the official text."
-        }
-      ],
-      "workup": [
-        "Rapport cardiologique",
-        "ECG d'effort",
-        "Échocardiographie",
-        "Bilan lipidique"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.010"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "titleEn": "Coronary artery disease / myocardial infarction",
-      "icd10": "I25"
-    },
-    {
-      "id": "fa",
-      "title": "Fibrillation auriculaire",
-      "system": "Cardiovasculaire",
-      "partMedSection": "MED.B.010",
-      "keywords": [
-        "fibrillation",
-        "FA",
-        "arythmie",
-        "anticoagulation",
-        "flutter",
-        "atrial fibrillation",
-        "AF",
-        "arrhythmia"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Renvoi à l'évaluateur. Examen initial : apte seulement pour un épisode unique jugé peu susceptible de récidiver. Renouvellement : apte si évaluation cardiologique satisfaisante et risque d'AVC faible, avec OML après une période d'anticoagulation stable. Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral to the medical assessor. Initial: fit only for a single episode considered unlikely to recur. Revalidation: fit if cardiological evaluation is satisfactory and stroke risk low, with OML after a period of stable anticoagulation. Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OML"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Évaluation cardiologique satisfaisante requise, en consultation avec l'évaluateur. Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory cardiological evaluation required, in consultation with the medical assessor. Summary: refer to the official text.",
+          "summary": "Inapte. Apte possible si évaluation respiratoire satisfaisante : 6 semaines après guérison complète d'un épisode unique, ou après chirurgie d'un pneumothorax récidivant (AMC2 MED.B.015(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit. Fit possible after satisfactory respiratory evaluation: 6 weeks after full recovery from a single episode, or after surgery for recurrent pneumothorax (AMC2 MED.B.015(f)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class3",
           "disposition": "referral",
-          "summary": "Renvoi à l'autorité et évaluation cardiologique. Examen initial : apte seulement pour un épisode unique peu susceptible de récidiver. Renouvellement : apte si risque d'AVC faible et anticoagulation stable. Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral to the licensing authority and cardiological evaluation. Initial: fit only for a single episode unlikely to recur. Revalidation: fit if stroke risk is low and anticoagulation stable. Summary: refer to the official text.",
+          "summary": "Renvoi à l'autorité. Inapte. Apte possible 6 semaines après l'épisode si guérison confirmée par une évaluation respiratoire complète avec scanner ou équivalent, ou après chirurgie d'un récidivant (AMC1 ATCO.MED.B.015(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority. Unfit. Fit possible 6 weeks after the event if full recovery is confirmed by a full respiratory evaluation including CT or equivalent, or after surgery for a recurrence (AMC1 ATCO.MED.B.015(f)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "lapl",
           "disposition": "assess",
-          "summary": "Évaluation cardiologique. Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "Cardiological evaluation. Draft — to be checked by an AME against the official text."
+          "summary": "Apte possible après évaluation respiratoire satisfaisante, après guérison d'un épisode unique ou d'une chirurgie pour récidive (AMC3 MED.B.095(d)(1)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible after satisfactory respiratory evaluation, following recovery from a single episode or from surgery for recurrence (AMC3 MED.B.095(d)(1)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(4)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation before a fit assessment (AMC3 MED.C.025(c)(4)). Summary: refer to the official text.",
+          "possibleLimitations": []
         }
       ],
       "workup": [
-        "ECG, Holter",
-        "Échocardiographie",
-        "Fonction thyroïdienne",
-        "Stabilité de l'anticoagulation (INR ou AOD)"
+        "Imagerie de contrôle (scanner ou équivalent pour l'ATCO)",
+        "Recherche de bulles / blebs",
+        "Date de guérison complète"
       ],
       "sources": [
         {
@@ -329,14 +490,14 @@
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.010"
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
           "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
+          "reference": "ATCO.MED.B.015"
         },
         {
           "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
@@ -346,395 +507,59 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Atrial fibrillation",
-      "icd10": "I48"
+      "icd10": "J93"
     },
     {
-      "id": "diabete_insuline",
-      "title": "Diabète traité par insuline",
-      "system": "Métabolisme et endocrinologie",
-      "partMedSection": "MED.B.025",
+      "id": "pneumothorax_trauma",
+      "title": "Pneumothorax traumatique",
+      "titleEn": "Traumatic pneumothorax",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
       "keywords": [
-        "diabete",
-        "insuline",
-        "glycemie",
-        "HbA1c",
-        "hypoglycemie",
-        "diabetes",
-        "insulin",
-        "glucose",
-        "hypoglycaemia"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "unfit",
-          "summary": "MED.B.025(b)(1) : diabète nécessitant de l'insuline = inapte. Attention : l'AMC2 MED.B.025 est plus souple et ne mentionne pas l'insuline ; c'est le texte de la règle (MED.B) qui prime. Résumé : se référer au texte officiel.",
-          "summaryEn": "MED.B.025(b)(1): diabetes mellitus requiring insulin shall be assessed as unfit. Note: AMC2 MED.B.025 is looser and does not mention insulin; the implementing rule (MED.B) prevails. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "unfit",
-          "summary": "MED.B.025(b)(1) : diabète nécessitant de l'insuline = inapte (même règle qu'en classe 1). Résumé : se référer au texte officiel.",
-          "summaryEn": "MED.B.025(b)(1): diabetes mellitus requiring insulin: unfit (same rule as Class 1). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "unfit",
-          "summary": "Diabète sous insuline : inapte. Diabète non insulinodépendant : renvoi à l'autorité ; certains antidiabétiques sont acceptables. Résumé : se référer au texte officiel.",
-          "summaryEn": "Insulin-requiring diabetes: unfit. Non-insulin diabetes: referral to the licensing authority; certain antidiabetic drugs are acceptable. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Voir GM1/GM2 MED.B.095 (diabète de type 2 traité par insuline). Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "See GM1/GM2 MED.B.095 (type 2 diabetes treated with insulin). Draft — to be checked by an AME against the official text."
-        }
-      ],
-      "workup": [
-        "HbA1c",
-        "Journal glycémique / CGM",
-        "Bilan des complications"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.025"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "titleEn": "Insulin-treated diabetes",
-      "icd10": "E10 / E11"
-    },
-    {
-      "id": "epilepsie",
-      "title": "Épilepsie / crise convulsive",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "epilepsie",
-        "crise",
-        "convulsion",
-        "syncope",
-        "EEG",
-        "epilepsy",
-        "seizure"
+        "pneumothorax traumatique",
+        "traumatic pneumothorax",
+        "traumatischer Pneumothorax"
       ],
       "guidance": [
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Épilepsie : inapte, sauf épilepsie sans récidive après 5 ans, ou sans récidive et sans traitement depuis > 10 ans (renvoi à l'évaluateur). Crise unique non fébrile : OML possible après ≥ 10 ans sans récidive ni traitement. Anomalies EEG épileptiformes : inapte. Résumé : se référer au texte officiel.",
-          "summaryEn": "Epilepsy: unfit, except no recurrence after age 5, or no recurrence and off all treatment for > 10 years (referral to the medical assessor). Single afebrile seizure: OML possible after ≥ 10 years without recurrence and off treatment. Epileptiform EEG abnormalities: unfit. Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OML"
-          ]
+          "summary": "Apte possible après guérison complète, une fois la résorption complète démontrée. Évaluation respiratoire et renvoi à l'évaluateur (MED.B.015(d)(4) ; AMC1 MED.B.015(f)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible after full recovery once full absorption is demonstrated. Respiratory evaluation and referral to the medical assessor (MED.B.015(d)(4); AMC1 MED.B.015(f)(3)). Summary: refer to the official text.",
+          "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Mêmes critères qu'en classe 1, évaluation en consultation avec l'évaluateur. Crise unique non fébrile : apte possible après ≥ 10 ans sans récidive ni traitement (AMC2). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same criteria as Class 1, assessed in consultation with the medical assessor. Single afebrile seizure: fit possible after ≥ 10 years without recurrence and off treatment (AMC2). Summary: refer to the official text.",
+          "summary": "Apte possible après guérison complète, une fois la résorption complète démontrée (AMC2 MED.B.015(f)(2)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible after full recovery once full absorption is demonstrated (AMC2 MED.B.015(f)(2)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class3",
-          "disposition": "unfit",
-          "summary": "Un ou plusieurs épisodes convulsifs après 5 ans : inapte. Aptitude envisageable si sans crise et sans traitement depuis ≥ 10 ans, ou cause non récidivante. Résumé : se référer au texte officiel.",
-          "summaryEn": "One or more convulsive episodes after age 5: unfit. Fitness may be considered if seizure-free and off medication for ≥ 10 years, or for a non-recurrent cause. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Évaluation neurologique. Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "Neurological evaluation. Draft — to be checked by an AME against the official text."
-        }
-      ],
-      "workup": [
-        "Rapport neurologique",
-        "EEG",
-        "Imagerie cérébrale"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "titleEn": "Epilepsy / seizure",
-      "icd10": "G40"
-    },
-    {
-      "id": "depression",
-      "title": "Dépression / traitement antidépresseur",
-      "system": "Santé mentale",
-      "partMedSection": "MED.B.055",
-      "keywords": [
-        "depression",
-        "antidepresseur",
-        "ISRS",
-        "SSRI",
-        "trouble de l'humeur",
-        "antidepressant",
-        "mood disorder"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Trouble de l'humeur établi : inapte. Après rémission complète, évaluation psychiatrique et renvoi à l'évaluateur. Sous traitement d'entretien stable : apte avec OML envisageable ; tout changement de dose ou de molécule relance une période d'inaptitude. Le détail des conditions ISRS n'a pas pu être vérifié. Résumé : se référer au texte officiel.",
-          "summaryEn": "Established mood disorder: unfit. After full recovery, psychiatric evaluation and referral to the medical assessor. Stable on maintenance medication: fit with OML may be considered; any dose or drug change restarts a period of unfitness. SSRI-specific conditions could not be verified. Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OML"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Inapte pendant la maladie. Sous traitement d'entretien stable : apte avec OSL ou OPL envisageable, en consultation avec l'évaluateur ; un changement de traitement relance une période d'inaptitude. Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit while ill. Stable on maintenance medication: fit with OSL or OPL may be considered, in consultation with the medical assessor; a treatment change restarts a period of unfitness. Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL",
-            "OPL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "unfit",
-          "summary": "Trouble de l'humeur : inapte. Apte avec limitation envisageable une fois stable sous traitement d'entretien. Résumé : se référer au texte officiel.",
-          "summaryEn": "Mood disorder: unfit. Fit with limitation may be considered once stable on maintenance medication. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Évaluation de l'AME, avis spécialisé. Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "AME assessment with specialist opinion. Draft — to be checked by an AME against the official text."
-        }
-      ],
-      "workup": [
-        "Rapport psychiatrique",
-        "Durée et stabilité du traitement",
-        "PHQ-9"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.055"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "titleEn": "Depression / antidepressant treatment",
-      "icd10": "F32 / F33",
-      "national": [
-        {
-          "authority": "UK CAA",
-          "country": "Royaume-Uni",
-          "text": "ISRS acceptés en traitement d'entretien, à dose BNF usuelle : sertraline, citalopram, escitalopram, fluoxétine. IRSN : au cas par cas.",
-          "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
-          "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
-          "date": "mai 2026"
-        },
-        {
-          "authority": "UK CAA",
-          "country": "Royaume-Uni",
-          "text": "Changement de molécule ou de dose : inapte au moins 4 semaines (8 semaines pour la fluoxétine). Arrêt : retour possible au plus tôt 4 semaines après (8 semaines pour la fluoxétine).",
-          "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
-          "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
-          "date": "mai 2026"
-        },
-        {
-          "authority": "UK CAA",
-          "country": "Royaume-Uni",
-          "text": "Classe 1 (et classe 3) : renvoi à l'évaluateur, avis psychiatrique, limitation OML tant que le traitement continue, SIC si suivi ; vol de contrôle (medical flight test) pour toute personne sous antidépresseur. Classe 1 sans OML en général possible 6 mois après l'arrêt. Classe 2 : gérée par l'AME, consultation possible.",
-          "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
-          "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
-          "date": "mai 2026"
-        }
-      ]
-    },
-    {
-      "id": "alcool",
-      "title": "Trouble lié à l'usage d'alcool",
-      "system": "Santé mentale",
-      "partMedSection": "MED.B.055",
-      "keywords": [
-        "alcool",
-        "AUDIT",
-        "dependance",
-        "abus",
-        "CDT",
-        "PEth",
-        "alcohol",
-        "dependence",
-        "misuse"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "unfit",
-          "summary": "Inapte jusqu'à guérison et abstinence, puis évaluation psychiatrique satisfaisante (MED.B.055(c)). Apte envisageable après 2 ans d'abstinence documentée ; au renouvellement, apte plus tôt avec OML possible. Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit until recovery and freedom from use, then satisfactory psychiatric evaluation (MED.B.055(c)). Fitness may be considered after two years of documented sobriety; at revalidation, earlier fit with OML possible. Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OML"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "unfit",
-          "summary": "Mêmes principes qu'en classe 1 (MED.B.055(c)), évaluation en consultation avec l'évaluateur. Résumé : se référer au texte officiel.",
-          "summaryEn": "Same principles as Class 1 (MED.B.055(c)), assessed in consultation with the medical assessor. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "unfit",
-          "summary": "Inapte jusqu'à abstinence documentée, puis renvoi à l'autorité. Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit until documented sobriety, then referral to the licensing authority. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Évaluation spécialisée. Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "Specialist evaluation. Draft — to be checked by an AME against the official text."
-        }
-      ],
-      "workup": [
-        "AUDIT",
-        "Marqueurs biologiques (CDT, PEth)",
-        "Rapport spécialisé"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.055"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "titleEn": "Alcohol use disorder",
-      "icd10": "F10"
-    },
-    {
-      "id": "grossesse",
-      "title": "Grossesse",
-      "system": "Obstétrique et gynécologie",
-      "partMedSection": "MED.B.045",
-      "keywords": [
-        "grossesse",
-        "enceinte",
-        "obstetrique",
-        "pregnancy",
-        "pregnant",
-        "obstetrics"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "fitWithLimitation",
-          "summary": "Apte avec OML pendant les 26 premières semaines après revue obstétricale (AMC1 MED.B.045). Reprise après récupération de la fin de grossesse. Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit with OML during the first 26 weeks after obstetric review (AMC1 MED.B.045). Resume after recovery from the end of pregnancy. Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OML"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Peut voler jusqu'à la fin de la 26e semaine si l'AeMC ou l'AME la juge apte (MED.B.045). Résumé : se référer au texte officiel.",
-          "summaryEn": "May fly until the end of the 26th week only if the AeMC or AME considers her fit (MED.B.045). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "fitWithLimitation",
-          "summary": "Validité limitée à la fin de la 34e semaine de grossesse. Résumé : se référer au texte officiel.",
-          "summaryEn": "Validity limited to the end of the 34th week of pregnancy. Summary: refer to the official text.",
+          "summary": "Renvoi à l'autorité et évaluation respiratoire satisfaisante avant aptitude (ATCO.MED.B.015(d)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority and satisfactory respiratory evaluation before a fit assessment (ATCO.MED.B.015(d)(3)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "lapl",
           "disposition": "fit",
-          "summary": "Évaluation de l'AME. Brouillon à valider par un AME contre le texte officiel.",
-          "possibleLimitations": [],
-          "summaryEn": "AME assessment. Draft — to be checked by an AME against the official text."
+          "summary": "Apte possible après guérison (AMC3 MED.B.095(d)(2)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible following recovery (AMC3 MED.B.095(d)(2)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(4)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation before a fit assessment (AMC3 MED.C.025(c)(4)). Summary: refer to the official text.",
+          "possibleLimitations": []
         }
       ],
       "workup": [
-        "Rapport obstétrical"
+        "Imagerie montrant la résorption complète",
+        "Lésions associées du traumatisme"
       ],
       "sources": [
         {
@@ -742,14 +567,14 @@
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.045"
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
           "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
+          "reference": "ATCO.MED.B.015"
         },
         {
           "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
@@ -759,8 +584,329 @@
           "reference": "ATCO.MED"
         }
       ],
-      "titleEn": "Pregnancy",
-      "icd10": "Z33"
+      "icd10": "S27.0"
+    },
+    {
+      "id": "chir_thorax",
+      "title": "Chirurgie thoracique",
+      "titleEn": "Thoracic surgery",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "chirurgie thoracique",
+        "thoracotomie",
+        "lobectomie",
+        "thoracoscopie",
+        "thoracic surgery",
+        "lobectomy",
+        "Thoraxchirurgie"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Chirurgie majeure : inapte jusqu'à guérison complète, absence de symptômes et risque de complication minime ; renvoi à l'évaluateur. Chirurgie mineure : apte possible après récupération et évaluation respiratoire complète (MED.B.015(d)(6) ; AMC1 MED.B.015(g)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Major surgery: unfit until recovery is complete, asymptomatic and minimal risk of complication; referral to the medical assessor. Lesser chest surgery: fit possible after recovery and full respiratory evaluation (MED.B.015(d)(6); AMC1 MED.B.015(g)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Chirurgie majeure : inapte jusqu'à guérison complète, absence de symptômes et risque de complication minime ; en consultation avec l'évaluateur (AMC2 MED.B.015(g)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Major surgery: unfit until recovery is complete, asymptomatic and minimal risk of complication; in consultation with the medical assessor (AMC2 MED.B.015(g)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité. Inapte tant que l'opération peut gêner l'exercice des privilèges ; apte possible après récupération et évaluation respiratoire complète avec scanner ou équivalent. Tenir compte de la pathologie sous-jacente (AMC1 ATCO.MED.B.015(g)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority. Unfit while the operation may interfere with the privileges; fit possible after recovery and full respiratory evaluation including CT or equivalent. Consider the underlying pathology (AMC1 ATCO.MED.B.015(g)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "fit",
+          "summary": "Apte possible après récupération (AMC3 MED.B.095(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible following recovery (AMC3 MED.B.095(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Chirurgie thoracique majeure : évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(6)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Major thoracic surgery: satisfactory respiratory evaluation before a fit assessment (AMC3 MED.C.025(c)(6)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Compte rendu opératoire, indication (pathologie sous-jacente)",
+        "EFR et imagerie après récupération"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.015"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "Z98.8"
+    },
+    {
+      "id": "pneumonectomie",
+      "title": "Pneumonectomie",
+      "titleEn": "Pneumonectomy",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "pneumonectomie",
+        "pneumonectomy",
+        "Pneumonektomie"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "unfit",
+          "summary": "Inapte (MED.B.015(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit (MED.B.015(f)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Évaluation respiratoire satisfaisante avant aptitude, en consultation avec l'évaluateur (MED.B.015(d)(7), (e)(2)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation before fit, in consultation with the medical assessor (MED.B.015(d)(7), (e)(2)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Chirurgie thoracique majeure : renvoi à l'autorité et évaluation respiratoire satisfaisante avant aptitude (ATCO.MED.B.015(d)(5)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Major thoracic surgery: referral to the licensing authority and satisfactory respiratory evaluation before fit (ATCO.MED.B.015(d)(5)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Chirurgie thoracique : apte possible après récupération ; fonction pulmonaire à évaluer (AMC3 MED.B.095(a), (e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Thoracic surgery: fit possible following recovery; assess pulmonary function (AMC3 MED.B.095(a), (e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "unfit",
+          "summary": "Inapte (AMC3 MED.C.025(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit (AMC3 MED.C.025(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "EFR, tolérance à l'effort",
+        "Pathologie sous-jacente"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.015"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "Z90.2"
+    },
+    {
+      "id": "transplant_poumon",
+      "title": "Transplantation pulmonaire",
+      "titleEn": "Lung transplantation",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "transplantation pulmonaire",
+        "greffe pulmonaire",
+        "lung transplant",
+        "Lungentransplantation"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Atteinte significative de la fonction pulmonaire et chirurgie thoracique majeure : inapte ; évaluation et renvoi à l'évaluateur (MED.B.015(a), (d)(6), (e)(1)). Pas de règle spécifique dans Part-MED. Résumé : se référer au texte officiel.",
+          "summaryEn": "Significant pulmonary impairment and major thoracic surgery: unfit; evaluation and referral to the medical assessor (MED.B.015(a), (d)(6), (e)(1)). No specific Part-MED rule. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Évaluation respiratoire satisfaisante, en consultation avec l'évaluateur (MED.B.015(a), (d)(6), (e)(2)). Pas de règle spécifique dans Part-MED. Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation, in consultation with the medical assessor (MED.B.015(a), (d)(6), (e)(2)). No specific Part-MED rule. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité et évaluation respiratoire satisfaisante avant aptitude (ATCO.MED.B.015(d)(7)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority and satisfactory respiratory evaluation before fit (ATCO.MED.B.015(d)(7)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation de l'AME ; chirurgie thoracique : apte possible après récupération (AMC3 MED.B.095(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "AME assessment; thoracic surgery: fit possible following recovery (AMC3 MED.B.095(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Chirurgie thoracique majeure : évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(6)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Major thoracic surgery: satisfactory respiratory evaluation before fit (AMC3 MED.C.025(c)(6)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Immunosuppresseurs : compatibilité",
+        "EFR, rejet, infections"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.015"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "Z94.2"
+    },
+    {
+      "id": "trouble_ventilatoire",
+      "title": "Altération de la fonction pulmonaire (VEMS/CVF < 70 %)",
+      "titleEn": "Impaired pulmonary function (FEV1/FVC < 70 %)",
+      "system": "Respiratoire",
+      "partMedSection": "MED.B.015",
+      "keywords": [
+        "spirometrie",
+        "vems",
+        "cvf",
+        "fev1",
+        "fvc",
+        "trouble ventilatoire",
+        "obstruction",
+        "restriction",
+        "efr",
+        "pulmonary function",
+        "Spirometrie",
+        "Lungenfunktion"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "assess",
+          "summary": "Altération significative : inapte, apte possible une fois la fonction récupérée. Spirométrie à l'examen initial et sur indication ; VEMS/CVF < 70 % : avis d'un pneumologue (MED.B.015(a), (b) ; AMC1 MED.B.015(a)(1)). HEMS monopilote dès 60 ans : EFR et dépistage du SAOS (MED.B.015(ba)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Significant impairment: unfit, fit possible once function has recovered. Spirometry at initial and when indicated; FEV1/FVC < 70 %: respiratory specialist (MED.B.015(a), (b); AMC1 MED.B.015(a)(1)). Single-pilot HEMS from 60: PFTs and OSA screening (MED.B.015(ba)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Examens sur indication clinique ou épidémiologique ; VEMS/CVF < 70 % : avis d'un pneumologue (MED.B.015(c) ; AMC2 MED.B.015(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Tests when clinically or epidemiologically indicated; FEV1/FVC < 70 %: respiratory specialist (MED.B.015(c); AMC2 MED.B.015(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Altération significative : renvoi à l'autorité. Spirométrie à l'examen initial ; VEMS/CVF < 70 % : évaluation par un pneumologue avant aptitude (ATCO.MED.B.015(a), (b) ; AMC1 ATCO.MED.B.015(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Significant impairment: referral to the licensing authority. Spirometry at initial; FEV1/FVC < 70 %: respiratory specialist before fit (ATCO.MED.B.015(a), (b); AMC1 ATCO.MED.B.015(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Examens sur indication ; apte possible si stable avec fonction pulmonaire satisfaisante (AMC3 MED.B.095(a), (b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Tests when indicated; fit possible if stable with satisfactory pulmonary function (AMC3 MED.B.095(a), (b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Altération significative : inapte ; apte possible une fois la fonction récupérée (AMC3 MED.C.025(a), (b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Significant impairment: unfit; fit possible once function has recovered (AMC3 MED.C.025(a), (b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Spirométrie avec réversibilité",
+        "Radiographie du thorax si indiquée (AMC1 MED.B.015(a)(2))"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.015"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "R94.2"
     },
     {
       "id": "saos",
@@ -768,22 +914,26 @@
       "system": "Respiratoire",
       "partMedSection": "MED.B.015",
       "keywords": [
-        "apnee",
-        "sommeil",
-        "SAOS",
         "CPAP",
         "Epworth",
+        "MWT",
+        "OSA",
+        "SAOS",
         "STOP-Bang",
-        "sleep apnoea",
+        "Schlafapnoe",
+        "apnee",
+        "ronflement",
         "sleep apnea",
-        "OSA"
+        "sleep apnoea",
+        "sommeil",
+        "somnolence"
       ],
       "guidance": [
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Évaluation respiratoire satisfaisante (et cardiologique) avant aptitude ; renvoi à l'évaluateur. SAOS insuffisamment traité : inapte. Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory respiratory (and cardiological) evaluation before fit; referral to the medical assessor. Unsatisfactorily treated sleep apnoea: unfit. Summary: refer to the official text.",
+          "summary": "Évaluation respiratoire et cardiologique satisfaisantes avant aptitude ; renvoi à l'évaluateur. SAOS insuffisamment traité : inapte. Dépistage : anamnèse et facteurs de risque (IMC, cardio, cérébro, métabolique, ORL). HEMS monopilote dès 60 ans : dépistage obligatoire (MED.B.015(ba), (d), (e) ; AMC1 MED.B.015(h) ; GM1 MED.B.015). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory and cardiological evaluation before fit; referral to the medical assessor. Unsatisfactorily treated: unfit. Screening: history and risk factors (BMI, cardio, cerebro, metabolic, ENT). Single-pilot HEMS from 60: screening required (MED.B.015(ba), (d), (e); AMC1 MED.B.015(h); GM1 MED.B.015). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -796,21 +946,30 @@
         {
           "medicalClass": "class3",
           "disposition": "referral",
-          "summary": "Renvoi à l'autorité et évaluation respiratoire. Inapte si traitement insuffisant avec somnolence diurne excessive. Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral to the licensing authority and respiratory evaluation. Unfit if unsatisfactorily treated with excessive daytime sleepiness. Summary: refer to the official text.",
+          "summary": "Renvoi à l'autorité et évaluation respiratoire. Insuffisamment traité avec somnolence diurne excessive : inapte. Apte possible selon les symptômes, la vigilance et le traitement ; expérience, éducation et poste de travail à prendre en compte (AMC1 ATCO.MED.B.015(h)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the licensing authority and respiratory evaluation. Unsatisfactorily treated with excessive daytime sleepiness: unfit. Fit possible depending on symptoms, vigilance and treatment; experience, education and workplace to be considered (AMC1 ATCO.MED.B.015(h)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "lapl",
           "disposition": "assess",
-          "summary": "Évaluation de l'AME. Brouillon à valider par un AME contre le texte officiel.",
+          "summary": "SAOS insuffisamment traité : inapte (AMC3 MED.B.095(f)). Résumé : se référer au texte officiel.",
           "possibleLimitations": [],
-          "summaryEn": "AME assessment. Draft — to be checked by an AME against the official text."
+          "summaryEn": "Unsatisfactorily treated sleep apnoea: unfit (AMC3 MED.B.095(f)). Summary: refer to the official text."
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "SAOS ou trouble du sommeil : évaluation respiratoire satisfaisante avant aptitude (AMC3 MED.C.025(c)(5)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Sleep apnoea syndrome or sleep disorder: satisfactory respiratory evaluation before fit (AMC3 MED.C.025(c)(5)). Summary: refer to the official text.",
+          "possibleLimitations": []
         }
       ],
       "workup": [
-        "Epworth, STOP-Bang",
-        "Polygraphie / polysomnographie",
+        "Epworth, STOP-Bang (GM1 MED.B.015)",
+        "Tour de cou ≥ 40 cm, IMC > 30, Mallampati",
+        "Oxymétrie nocturne, polygraphie ou polysomnographie",
+        "Vigilance si indiqué : MWT, MSLT",
         "Observance CPAP"
       ],
       "sources": [
@@ -819,14 +978,14 @@
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.015"
+          "reference": "MED.B.015, AMC1 MED.B.015(h), GM1 MED.B.015"
         },
         {
           "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
           "asOf": "2026-12-08",
           "verified": true,
           "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B"
+          "reference": "ATCO.MED.B.015"
         },
         {
           "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
@@ -838,106 +997,6 @@
       ],
       "titleEn": "Obstructive sleep apnoea",
       "icd10": "G47.3"
-    },
-    {
-      "id": "chirurgie_oculaire",
-      "title": "Chirurgie oculaire (réfractive, cataracte, rétine, glaucome)",
-      "titleEn": "Eye surgery",
-      "system": "Système visuel",
-      "partMedSection": "MED.B.070",
-      "keywords": [
-        "chirurgie oculaire",
-        "chirurgie refractive",
-        "LASIK",
-        "PRK",
-        "SMILE",
-        "cataracte",
-        "implant",
-        "rétine",
-        "retine",
-        "glaucome",
-        "eye surgery",
-        "refractive surgery",
-        "cataract",
-        "glaucoma"
-      ],
-      "icd10": "Z96.1 (implant) / Z98.8",
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "assess",
-          "summary": "Réfractive : aptitude envisageable si réfraction stable (variation diurne < 0,75 D), pas de complication, sensibilité à l'éblouissement normale, sensibilité aux contrastes mésopique non altérée, évaluation par un ophtalmologue. Cataracte (implant) : aptitude une fois la récupération complète et les exigences visuelles remplies ; implants monofocaux, sans atteinte de la vision des couleurs ni nocturne. Rétine et glaucome : inapte ; aptitude envisageable 6 mois après, ou plus tôt si récupération complète ; suivi ophtalmologique. Résumé : se référer au texte officiel.",
-          "summaryEn": "See AMC1 MED.B.070(i).",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Examen ophtalmologique après toute chirurgie. Réfractive : aptitude envisageable si réfraction stable, pas de complication et pas d'augmentation de la sensibilité à l'éblouissement. Cataracte, rétine, glaucome : aptitude une fois la récupération complète et les exigences visuelles remplies. Résumé : se référer au texte officiel.",
-          "summaryEn": "See AMC2 MED.B.070(e).",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Chirurgie oculaire : examen ophtalmologique ; cas douteux renvoyés à un ophtalmologue. Réfractive : sensibilité aux contrastes mésopique non altérée parmi les conditions (AMC1 ATCO.MED.B.070). Résumé : se référer au texte officiel.",
-          "summaryEn": "See AMC1 ATCO.MED.B.070.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Évaluation de l'AME. Brouillon à valider par un AME contre le texte officiel.",
-          "summaryEn": "AME assessment. Draft — to be checked by an AME against the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Rapport du chirurgien ophtalmologue",
-        "Réfraction (stabilité), acuités",
-        "Éblouissement et sensibilité aux contrastes mésopique (réfractive)"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew (AMC1 et AMC2 MED.B.070), XML du 19.11.2026",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "reference": "AMC1 MED.B.070(i), AMC2 MED.B.070(e)",
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs (AMC1 ATCO.MED.B.070), XML du 26.11.2026",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "reference": "AMC1 ATCO.MED.B.070"
-        }
-      ],
-      "national": [
-        {
-          "authority": "UK CAA",
-          "country": "Royaume-Uni",
-          "text": "Laser de surface (PRK, LASEK…) : en général pas avant 8 semaines si simple ; classes 1 et 3 : bilan par un ophtalmologue aéronautique au moins 1 semaine après le contrôle du chirurgien. LASIK / SMILE : pas de délai minimal, rapport du chirurgien en général pas avant 3 à 4 semaines.",
-          "sourceTitle": "UK CAA, Guidance following eye surgery (page AME)",
-          "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/visual/guidance-following-eye-surgery/",
-          "date": "consulté le 2026-12-08"
-        },
-        {
-          "authority": "UK CAA",
-          "country": "Royaume-Uni",
-          "text": "Cataracte : inapte au moins 6 semaines ; classes 1 et 3 : mesure de la sensibilité aux contrastes de l'œil opéré en lumière normale et faible, avec test d'éblouissement ; classe 2 : plus de collyre.",
-          "sourceTitle": "UK CAA, Guidance following eye surgery (page AME)",
-          "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/visual/guidance-following-eye-surgery/",
-          "date": "consulté le 2026-12-08"
-        },
-        {
-          "authority": "UK CAA",
-          "country": "Royaume-Uni",
-          "text": "Glaucome : trabéculectomie ou dispositif externe environ 3 mois ; stent 6 semaines ; trabéculoplastie laser 1 semaine. Rétine : rapport du chirurgien à 3 mois. Cross-linking : rapport à 2 mois, réévaluation à 3 mois. Kératoplastie conductive : 3 mois.",
-          "sourceTitle": "UK CAA, Guidance following eye surgery (page AME)",
-          "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/visual/guidance-following-eye-surgery/",
-          "date": "consulté le 2026-12-08"
-        }
-      ]
     }
   ],
   "schedule": [
