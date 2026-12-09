@@ -2,7 +2,7 @@
   "version": "2026.12.16",
   "publishedAt": "2026-12-09T21:05:00Z",
   "changelog": [
-    "2026.12.16 : fiches de tous les systèmes Part-MED. Ajout de génito-urinaire (5), maladies infectieuses (5), obstétrique et gynécologie (3), appareil locomoteur (6), santé mentale et psychologie (8), neurologie (8), système visuel (8), vision des couleurs (1), ORL (5), dermatologie (3) et oncologie (4), classes 1, 2, 3, LAPL et PNC. 115 fiches au total.",
+    "2026.12.16 : fiches de tous les systèmes Part-MED. Ajout de génito-urinaire (5), maladies infectieuses (5), obstétrique et gynécologie (3), appareil locomoteur (6), santé mentale et psychologie (8), neurologie (8), système visuel (8), vision des couleurs (1), ORL (5), dermatologie (3) et oncologie (4), classes 1, 2, 3, LAPL et PNC. 115 fiches au total. Codes de limitation contrôlés selon AMC2 MED.B.001 (OSL, OPL, ORL : classe 2 et LAPL ; OML, OCL : classe 1).",
     "2026.12.15 : fiches cardiovasculaires (26), digestives (7), métaboliques et endocriniennes (8), hématologiques (7), classes 1, 2, 3, LAPL et PNC.",
     "Respiratoire complet : 11 fiches (asthme, BPCO, inflammation, sarcoïdose, pneumothorax spontané et traumatique, chirurgie thoracique, pneumonectomie, transplantation, fonction pulmonaire, SAOS), classes 1, 2, 3, LAPL et PNC. Autres systèmes retirés en attendant leur rédaction.",
     "2026.12.13 : personnel de cabine (MED.C) : ECG, urine, yeux, audiométrie, tympanométrie et vision des couleurs.",
@@ -6059,511 +6059,6 @@
       "icd10": "N94"
     },
     {
-      "id": "morphologie",
-      "title": "Taille, longueur des membres, force musculaire insuffisantes",
-      "titleEn": "Insufficient sitting height, limb length or muscular strength",
-      "system": "Appareil locomoteur",
-      "partMedSection": "MED.B.050",
-      "keywords": [
-        "taille",
-        "petite taille",
-        "anthropometrie",
-        "force musculaire",
-        "sitting height",
-        "limb length",
-        "Körpergrösse",
-        "Sitzhöhe"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Inapte si taille assise, longueur des bras et jambes ou force insuffisantes ; apte possible pour un type d'aéronef donné, démontré si besoin par un vol ou un test au simulateur, avec limitation. En cas de doute : renvoi à l'évaluateur (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit if sitting height, arm and leg length or strength insufficient; fit possible for a given aircraft type, demonstrated if needed by a medical flight or simulator test, with limitation. If in doubt: referral (MED.B.050(a), (c)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Mêmes règles ; limitation au type d'aéronef ; en cas de doute, en consultation avec l'évaluateur (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules; limitation to aircraft type; if in doubt, in consultation with the medical assessor (MED.B.050(a), (c)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant ; physique anormal ou faiblesse : évaluation, si besoin au poste de travail (ATCO.MED.B.050(a) ; AMC1 ATCO.MED.B.050(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use; abnormal physique or weakness: assessment, if needed in the working environment (ATCO.MED.B.050(a); AMC1 ATCO.MED.B.050(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Taille debout, longueur des membres et force suffisantes ; attention aux procédures d'urgence et d'évacuation (AMC10 MED.C.025(a), (b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Sufficient standing height, limb length and strength; attention to emergency and evacuation procedures (AMC10 MED.C.025(a), (b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Mesures, accès aux commandes",
-        "Vol ou test au simulateur si doute"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.050"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ]
-    },
-    {
-      "id": "obesite_fonction",
-      "title": "Obésité : aptitude fonctionnelle et évacuation",
-      "titleEn": "Obesity: functional fitness and evacuation",
-      "system": "Appareil locomoteur",
-      "partMedSection": "MED.B.050",
-      "keywords": [
-        "obesite",
-        "surpoids",
-        "IMC",
-        "BMI",
-        "obesity",
-        "Adipositas",
-        "Übergewicht"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "assess",
-          "summary": "En vol ou test au simulateur, toutes les tâches du vol prévu doivent être accomplies, y compris procédures d'urgence et d'évacuation (AMC1 MED.B.050(c)). Rechercher SAOS et risque cardiovasculaire. Résumé : se référer au texte officiel.",
-          "summaryEn": "On medical flight or simulator test, all tasks of the intended flight must be performed, including emergency and evacuation procedures (AMC1 MED.B.050(c)). Screen for OSA and cardiovascular risk. Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Même exigence lors du vol de contrôle médical (AMC2 MED.B.050(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same requirement on the medical flight test (AMC2 MED.B.050(c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Physique anormal, y compris obésité : évaluation, si besoin au poste de travail (AMC1 ATCO.MED.B.050(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Abnormal physique, including obesity: assessment, if needed in the working environment (AMC1 ATCO.MED.B.050(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant ; attention aux procédures d'urgence et d'évacuation (AMC10 MED.C.025(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use; attention to emergency and evacuation procedures (AMC10 MED.C.025(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "IMC, tour de taille",
-        "SAOS (STOP-BANG), glycémie, lipides, SCORE2"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.050"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "E66"
-    },
-    {
-      "id": "rhumatisme",
-      "title": "Maladie rhumatismale ou dégénérative (arthrose, polyarthrite, spondylarthrite)",
-      "titleEn": "Rheumatic or degenerative disease (osteoarthritis, rheumatoid arthritis, spondyloarthritis)",
-      "system": "Appareil locomoteur",
-      "partMedSection": "MED.B.050",
-      "keywords": [
-        "arthrose",
-        "polyarthrite",
-        "spondylarthrite",
-        "Bechterew",
-        "rhumatisme",
-        "osteoarthritis",
-        "rheumatoid arthritis",
-        "Arthrose",
-        "Rheuma"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "assess",
-          "summary": "Apte si rémission ou état stable, sans médicament disqualifiant et après vol ou test au simulateur satisfaisant ; limitations appropriées (AMC1 MED.B.050(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if in remission or stable, no disqualifying medication and satisfactory medical flight or simulator test; appropriate limitations (AMC1 MED.B.050(b)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Apte si rémission ou stable, sans médicament disqualifiant, après vol de contrôle médical ; limitations possibles (AMC2 MED.B.050(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if in remission or stable, no disqualifying medication, after medical flight test; limitations may apply (AMC2 MED.B.050(b)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Apte si rémission et médication acceptable ; arthrose évolutive : évaluation individuelle avec un expert opérationnel (AMC1 ATCO.MED.B.050(c), (d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if in remission and medication acceptable; progressive osteoarthritis: individual assessment with an operational expert (AMC1 ATCO.MED.B.050(c), (d)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Apte si rémission ou stable et sans médicament pouvant rendre inapte (AMC10 MED.C.025(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if in remission or stable and no medication that may lead to unfitness (AMC10 MED.C.025(d)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Traitement : AINS, corticoïdes, biothérapies (compatibilité)",
-        "Mobilité cervicale et rachidienne"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.050"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "M06"
-    },
-    {
-      "id": "sequelles_trauma",
-      "title": "Séquelles de traumatisme ou de chirurgie orthopédique, prothèse",
-      "titleEn": "Sequelae of injury or orthopaedic surgery, joint replacement",
-      "system": "Appareil locomoteur",
-      "partMedSection": "MED.B.050",
-      "keywords": [
-        "fracture",
-        "prothese",
-        "PTH",
-        "PTG",
-        "ligament",
-        "chirurgie orthopedique",
-        "joint replacement",
-        "Prothese",
-        "Fraktur"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "assess",
-          "summary": "Séquelles significatives : évaluation complète avant aptitude ; vol ou test au simulateur si doute ; limitation au type possible (AMC1 MED.B.050(a) ; MED.B.050(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Significant sequelae: full evaluation before a fit assessment; medical flight or simulator test if in doubt; type limitation possible (AMC1 MED.B.050(a); MED.B.050(b)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Évaluation complète avant aptitude ; vol de contrôle médical si besoin (AMC2 MED.B.050(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Full evaluation before a fit assessment; medical flight test if needed (AMC2 MED.B.050(a)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Évaluation complète avant aptitude (AMC1 ATCO.MED.B.050(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Full evaluation before a fit assessment (AMC1 ATCO.MED.B.050(a)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Évaluation complète avant aptitude ; capacité aux évacuations (AMC10 MED.C.025(b), (c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Full evaluation before a fit assessment; ability for evacuations (AMC10 MED.C.025(b), (c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Bilan fonctionnel, force, amplitude",
-        "Antalgiques : compatibilité"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.050"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "T93"
-    },
-    {
-      "id": "amputation",
-      "title": "Amputation, malformation, perte fonctionnelle d'un membre",
-      "titleEn": "Amputation, malformation, loss of limb function",
-      "system": "Appareil locomoteur",
-      "partMedSection": "MED.B.050",
-      "keywords": [
-        "amputation",
-        "prothese de membre",
-        "malformation",
-        "handicap",
-        "limb loss",
-        "Amputation"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Inapte si usage fonctionnel insuffisant ; apte pour un type d'aéronef donné si démontré par vol ou test au simulateur, avec limitation. Renvoi à l'évaluateur en cas de doute (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit if functional use insufficient; fit for a given aircraft type if demonstrated by medical flight or simulator test, with limitation. Referral if in doubt (MED.B.050(b), (c)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Mêmes règles, en consultation avec l'évaluateur en cas de doute ; limitation au type, adaptations possibles (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules, in consultation with the medical assessor if in doubt; type limitation, adaptations possible (MED.B.050(b), (c)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Évaluation individuelle avec un expert opérationnel connaissant les tâches (AMC1 ATCO.MED.B.050(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Individual assessment with an operational expert familiar with the tasks (AMC1 ATCO.MED.B.050(c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant ; procédures d'urgence et d'évacuation (AMC10 MED.C.025(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use; emergency and evacuation procedures (AMC10 MED.C.025(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Vol ou test au simulateur",
-        "Adaptations de l'aéronef"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.050"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "Z89"
-    },
-    {
-      "id": "lombalgie",
-      "title": "Lombalgie, hernie discale, cervicalgie",
-      "titleEn": "Back pain, disc herniation, neck pain",
-      "system": "Appareil locomoteur",
-      "partMedSection": "MED.B.050",
-      "keywords": [
-        "lombalgie",
-        "hernie discale",
-        "sciatique",
-        "cervicalgie",
-        "dos",
-        "back pain",
-        "disc herniation",
-        "Rückenschmerzen",
-        "Bandscheibe"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "assess",
-          "summary": "Évaluer la fonction et le traitement ; atteinte neurologique : voir Neurologie (lésion nerveuse). Apte si stable, sans médicament disqualifiant (MED.B.050(b) ; AMC1 MED.B.050(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Assess function and treatment; neurological deficit: see Neurology (nerve injury). Fit if stable, no disqualifying medication (MED.B.050(b); AMC1 MED.B.050(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Apte si stable, sans médicament disqualifiant (AMC2 MED.B.050(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if stable, no disqualifying medication (AMC2 MED.B.050(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Apte si usage fonctionnel satisfaisant et médication acceptable (ATCO.MED.B.050 ; AMC1 ATCO.MED.B.050(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if satisfactory functional use and acceptable medication (ATCO.MED.B.050; AMC1 ATCO.MED.B.050(d)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Apte si stable et sans médicament pouvant rendre inapte ; capacité aux évacuations (AMC10 MED.C.025(b), (d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if stable and no medication that may lead to unfitness; ability for evacuations (AMC10 MED.C.025(b), (d)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Examen neurologique",
-        "Antalgiques, myorelaxants, opioïdes : en principe incompatibles pendant le traitement"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.050"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "M54"
-    },
-    {
       "id": "depression",
       "title": "Trouble de l'humeur (dépression, trouble bipolaire)",
       "titleEn": "Mood disorder (depression, bipolar disorder)",
@@ -7245,675 +6740,6 @@
           "reference": "ATCO.MED"
         }
       ]
-    },
-    {
-      "id": "epilepsie",
-      "title": "Épilepsie, crise épileptique",
-      "titleEn": "Epilepsy, seizure",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "epilepsie",
-        "crise",
-        "convulsion",
-        "crise unique",
-        "antiepileptique",
-        "epilepsy",
-        "seizure",
-        "Epilepsie",
-        "Krampfanfall"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Épilepsie : inapte, sauf épilepsie bénigne de l'enfance à très faible risque et plus de 10 ans sans récidive ni traitement. Toute crise convulsive après 5 ans : inapte. Crise symptomatique aiguë à très faible risque : aptitude possible après bilan neurologique. Crise unique non fébrile, 10 ans sans récidive hors traitement, sans prédisposition : apte avec OML. Renvoi à l'évaluateur (MED.B.065 ; AMC1 MED.B.065(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Epilepsy: unfit, except benign childhood epilepsy at very low risk and over 10 years without recurrence or treatment. Any convulsive episode after age 5: unfit. Acute symptomatic seizure at very low risk: fit possible after neurological evaluation. Single afebrile seizure, 10 years without recurrence off treatment, no predisposition: fit with OML. Referral (MED.B.065; AMC1 MED.B.065(a)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OML"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Apte si crise unique non fébrile à très faible risque, 10 ans sans récidive hors traitement et sans prédisposition ; en consultation avec l'évaluateur (MED.B.065 ; AMC2 MED.B.065(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if single afebrile seizure at very low risk, 10 years without recurrence off treatment and no predisposition; in consultation with the medical assessor (MED.B.065; AMC2 MED.B.065(a)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Crise convulsive après 5 ans : inapte. Aptitude possible si 10 ans sans crise ni traitement, ou cause spécifique non récurrente (trauma, toxique). Épilepsie rolandique bénigne : apte après 10 ans sans symptôme ni traitement (ATCO.MED.B.065 ; AMC1 ATCO.MED.B.065(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Convulsive episode after age 5: unfit. Fit possible if 10 years seizure-free and off medication, or specific non-recurrent cause (trauma, toxin). Benign Rolandic seizure: fit after 10 years symptom-free and off treatment (ATCO.MED.B.065; AMC1 ATCO.MED.B.065(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Épilepsie traitée : inapte ; réévaluation 5 ans après l'arrêt du traitement. Apte si crise unique à très faible risque, 5 ans sans récidive hors traitement, ou cause identifiée et traitée (AMC12 MED.B.095(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Treated epilepsy: unfit; reassessment 5 years after stopping treatment. Fit if single seizure at very low risk, 5 years without recurrence off treatment, or cause identified and treated (AMC12 MED.B.095(a)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "unfit",
-          "summary": "Épilepsie : inapte. Épilepsie sans récidive après 5 ans et sans traitement depuis plus de 10 ans : évaluation avant aptitude (AMC12 MED.C.025(a), (b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Epilepsy: unfit. Epilepsy without recurrence after age 5 and off treatment for over 10 years: evaluation before a fit assessment (AMC12 MED.C.025(a), (b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "EEG, IRM cérébrale",
-        "Rapport neurologique"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "G40"
-    },
-    {
-      "id": "syncope_conscience",
-      "title": "Trouble de la conscience, perte de connaissance",
-      "titleEn": "Disturbance or loss of consciousness",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "perte de connaissance",
-        "malaise",
-        "syncope",
-        "trouble de la conscience",
-        "loss of consciousness",
-        "blackout",
-        "Bewusstlosigkeit",
-        "Synkope"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Épisodes récurrents de cause incertaine : inapte. Épisode unique expliqué : aptitude possible ; récidive : inapte. Renvoi à l'évaluateur. Syncope cardiaque ou vasovagale : voir Cardiovasculaire (MED.B.065(a)(2), (b)(7) ; AMC1 MED.B.065(e)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Recurrent episodes of uncertain cause: unfit. Single explained episode: fit possible; recurrence: unfit. Referral. Cardiac or vasovagal syncope: see Cardiovascular (MED.B.065(a)(2), (b)(7); AMC1 MED.B.065(e)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Mêmes règles, en consultation avec l'évaluateur (MED.B.065). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules, in consultation with the medical assessor (MED.B.065). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Épisodes récurrents de cause incertaine : inapte. Apte si cause non récurrente expliquée, après bilan neurologique complet (ATCO.MED.B.065 ; AMC1 ATCO.MED.B.065(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Recurrent episodes of uncertain cause: unfit. Fit if explained by a non-recurrent cause, after full neurological evaluation (ATCO.MED.B.065; AMC1 ATCO.MED.B.065(d)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Maladie neurologique à risque pour la sécurité : inapte ; évaluation complète (AMC12 MED.B.095(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Neurological disease hazardous to safety: unfit; full evaluation (AMC12 MED.B.095(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Épisodes récurrents de cause incertaine : inapte ; épisode unique : évaluation avant aptitude (AMC12 MED.C.025(a)(2), (b)(6)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Recurrent episodes of uncertain cause: unfit; single episode: evaluation before a fit assessment (AMC12 MED.C.025(a)(2), (b)(6)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "ECG, Holter, échocardiographie",
-        "EEG, imagerie cérébrale selon la clinique"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "R55"
-    },
-    {
-      "id": "migraine",
-      "title": "Migraine, céphalées sévères",
-      "titleEn": "Migraine, severe headaches",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "migraine",
-        "cephalee",
-        "aura",
-        "triptan",
-        "algie vasculaire",
-        "migraine",
-        "headache",
-        "Migräne",
-        "Kopfschmerzen"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Migraine ou céphalées périodiques sévères à risque : inapte ; aptitude possible après évaluation (auras, perte de champ visuel, fréquence, sévérité, traitement) ; limitations possibles. Renvoi à l'évaluateur (MED.B.065(b)(6) ; AMC1 MED.B.065(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Migraine or severe periodic headaches with risk: unfit; fit possible after evaluation (auras, visual field loss, frequency, severity, therapy); limitations may apply. Referral (MED.B.065(b)(6); AMC1 MED.B.065(d)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OML"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Mêmes critères d'évaluation, en consultation avec l'évaluateur ; limitations possibles (AMC2 MED.B.065(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same evaluation criteria, in consultation with the medical assessor; limitations may apply (AMC2 MED.B.065(c)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL",
-            "OPL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "assess",
-          "summary": "Maladie neurologique : évaluation ; aptitude si sans handicap significatif (ATCO.MED.B.065(b)(4) ; AMC1 ATCO.MED.B.065(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Neurological disease: evaluation; fit if no significant disability (ATCO.MED.B.065(b)(4); AMC1 ATCO.MED.B.065(c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Inapte si risque ; aptitude après évaluation (auras, champ visuel, fréquence, sévérité, traitement) ; limitations possibles (AMC12 MED.B.095(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit if hazardous; fit after evaluation (auras, visual field, frequency, severity, therapy); limitations may apply (AMC12 MED.B.095(c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(5)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(5)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Journal des crises",
-        "Triptans et prophylaxie : compatibilité (pas de vol après prise de triptan sans test préalable au sol)"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "G43"
-    },
-    {
-      "id": "avc",
-      "title": "AVC, AIT, hémorragie cérébrale",
-      "titleEn": "Stroke, TIA, intracranial haemorrhage",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "AVC",
-        "AIT",
-        "accident vasculaire",
-        "hemorragie cerebrale",
-        "anevrisme",
-        "stroke",
-        "TIA",
-        "Schlaganfall",
-        "Hirnblutung"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et fonction locomotrice suffisante (AMC1 MED.B.050). Déficit résiduel : bilan cardiologique et vol de contrôle médical. Renvoi à l'évaluateur (MED.B.065(b)(11) ; AMC1 MED.B.065(h)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit; fit possible if neurological evaluation satisfactory and musculoskeletal function sufficient (AMC1 MED.B.050). Residual deficit: cardiological evaluation and medical flight test. Referral (MED.B.065(b)(11); AMC1 MED.B.065(h)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Mêmes règles (AMC2 MED.B.065(f)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules (AMC2 MED.B.065(f)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Renvoi à l'autorité ; évaluation avant aptitude (ATCO.MED.B.065(b)(8)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral; evaluation before a fit assessment (ATCO.MED.B.065(b)(8)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Inapte ; aptitude si bilan neurologique satisfaisant ; déficit résiduel : bilan cardiologique et vol de contrôle (AMC12 MED.B.095(f)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit; fit if neurological evaluation satisfactory; residual deficit: cardiological evaluation and medical flight test (AMC12 MED.B.095(f)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "unfit",
-          "summary": "Inapte ; aptitude si bilans neurologique et locomoteur satisfaisants (AMC12 MED.C.025(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit; fit if neurological and musculoskeletal assessments satisfactory (AMC12 MED.C.025(c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "IRM, angio-IRM",
-        "Recherche de cause : ECG, Holter, échocardiographie, doppler",
-        "Risque cardiovasculaire (SCORE2)"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "I63"
-    },
-    {
-      "id": "trauma_cranien",
-      "title": "Traumatisme crânien",
-      "titleEn": "Head injury",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "traumatisme cranien",
-        "commotion",
-        "TCC",
-        "head injury",
-        "concussion",
-        "Schädel-Hirn-Trauma",
-        "Gehirnerschütterung"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Perte de connaissance ou lésion pénétrante : bilan par un neurologue ; aptitude si récupération complète et risque d'épilepsie suffisamment bas. Renvoi à l'évaluateur (MED.B.065(b)(8), (9) ; AMC1 MED.B.065(f)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Loss of consciousness or penetrating injury: neurologist evaluation; fit if full recovery and sufficiently low epilepsy risk. Referral (MED.B.065(b)(8), (9); AMC1 MED.B.065(f)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Apte si récupération complète et risque d'épilepsie suffisamment bas ; neurologue selon la gravité initiale (AMC2 MED.B.065(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if full recovery and sufficiently low epilepsy risk; neurologist depending on initial severity (AMC2 MED.B.065(d)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Bilan par un neurologue ; aptitude si récupération complète, risque d'épilepsie bas ; aspects comportementaux et cognitifs (AMC1 ATCO.MED.B.065(e)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Neurologist evaluation; fit if full recovery, low epilepsy risk; behavioural and cognitive aspects (AMC1 ATCO.MED.B.065(e)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Apte si récupération complète et risque d'épilepsie suffisamment bas (AMC12 MED.B.095(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if full recovery and sufficiently low epilepsy risk (AMC12 MED.B.095(d)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(7), (8)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(7), (8)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Gravité initiale (GCS, imagerie)",
-        "Bilan neuropsychologique si besoin"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "S06"
-    },
-    {
-      "id": "maladie_neuro",
-      "title": "Maladie neurologique (sclérose en plaques, Parkinson, neuropathie)",
-      "titleEn": "Neurological disease (multiple sclerosis, Parkinson's, neuropathy)",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "sclerose en plaques",
-        "SEP",
-        "Parkinson",
-        "neuropathie",
-        "myasthenie",
-        "SLA",
-        "multiple sclerosis",
-        "Parkinson's",
-        "Multiple Sklerose",
-        "Parkinson"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Maladie à risque pour la sécurité : inapte ; pertes fonctionnelles mineures d'une maladie stable : aptitude possible après bilan complet incluant un vol de contrôle médical (éventuellement au simulateur). Renvoi à l'évaluateur (MED.B.065(b)(4), (5) ; AMC1 MED.B.065(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Disease hazardous to safety: unfit; minor functional loss from stable disease: fit possible after full evaluation including a medical flight test (possibly in a simulator). Referral (MED.B.065(b)(4), (5); AMC1 MED.B.065(c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Perte fonctionnelle d'une maladie stable : aptitude possible après bilan et vol de contrôle (AMC2 MED.B.065(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Functional loss from stable disease: fit possible after evaluation and medical flight test (AMC2 MED.B.065(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Maladie stationnaire ou évolutive à handicap significatif : inapte ; pertes mineures d'une maladie stationnaire : aptitude après bilan (AMC1 ATCO.MED.B.065(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Stationary or progressive disease with significant disability: unfit; minor loss from stationary disease: fit after evaluation (AMC1 ATCO.MED.B.065(c)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Inapte si risque ; maladie stable avec perte fonctionnelle : aptitude après évaluation, vol de contrôle si besoin (AMC12 MED.B.095(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit if hazardous; stable disease with functional loss: fit after evaluation, medical flight test if needed (AMC12 MED.B.095(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(3), (4)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(3), (4)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Rapport neurologique, évolution",
-        "Traitements (dopaminergiques, immunomodulateurs) : compatibilité",
-        "Cognition"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "G35"
-    },
-    {
-      "id": "lesion_nerf",
-      "title": "Lésion médullaire ou d'un nerf périphérique",
-      "titleEn": "Spinal cord or peripheral nerve injury",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "lesion medullaire",
-        "nerf peripherique",
-        "paralysie",
-        "plexus",
-        "spinal cord injury",
-        "nerve injury",
-        "Rückenmarksverletzung",
-        "Nervenverletzung"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et conditions locomotrices remplies (AMC1 MED.B.050). Renvoi à l'évaluateur (MED.B.065(b)(10) ; AMC1 MED.B.065(g)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit; fit possible if neurological evaluation satisfactory and musculoskeletal conditions met (AMC1 MED.B.050). Referral (MED.B.065(b)(10); AMC1 MED.B.065(g)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Mêmes règles (AMC2 MED.B.065(e)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules (AMC2 MED.B.065(e)). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OSL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Renvoi à l'autorité ; évaluation avant aptitude (ATCO.MED.B.065(b)(7)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral; evaluation before a fit assessment (ATCO.MED.B.065(b)(7)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Apte si bilan neurologique satisfaisant et conditions locomotrices remplies (AMC12 MED.B.095(e)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if neurological evaluation satisfactory and musculoskeletal conditions met (AMC12 MED.B.095(e)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(9)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(9)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Bilan fonctionnel, vol ou test au simulateur"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "S14"
-    },
-    {
-      "id": "eeg_anormal",
-      "title": "Anomalies EEG épileptiformes",
-      "titleEn": "Epileptiform EEG abnormalities",
-      "system": "Neurologie",
-      "partMedSection": "MED.B.065",
-      "keywords": [
-        "EEG",
-        "electroencephalogramme",
-        "ondes lentes",
-        "EEG abnormality",
-        "EEG-Veränderung"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "EEG si l'anamnèse ou la clinique l'indique ; anomalies paroxystiques épileptiformes et ondes lentes focales : inapte. Renvoi à l'évaluateur (MED.B.065(b)(3) ; AMC1 MED.B.065(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "EEG when indicated by history or clinical grounds; epileptiform paroxysmal abnormalities and focal slow waves: unfit. Referral (MED.B.065(b)(3); AMC1 MED.B.065(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "assess",
-          "summary": "Évaluation avant aptitude, en consultation avec l'évaluateur (MED.B.065(b)(3)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Evaluation before a fit assessment, in consultation with the medical assessor (MED.B.065(b)(3)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "referral",
-          "summary": "Disqualifiant ; aptitude possible après évaluation complémentaire (AMC1 ATCO.MED.B.065(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Disqualifying; fit possible after further evaluation (AMC1 ATCO.MED.B.065(a)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Évaluation neurologique (AMC12 MED.B.095(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Neurological evaluation (AMC12 MED.B.095(b)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(2)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(2)). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Indication de l'EEG",
-        "Avis neurologique"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.065"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "R94.0"
     },
     {
       "id": "acuite_visuelle",
@@ -8601,93 +7427,6 @@
         }
       ],
       "icd10": "H18.6"
-    },
-    {
-      "id": "dyschromatopsie",
-      "title": "Trouble de la vision des couleurs (dyschromatopsie)",
-      "titleEn": "Colour vision deficiency",
-      "system": "Vision des couleurs",
-      "partMedSection": "MED.B.075",
-      "keywords": [
-        "daltonisme",
-        "dyschromatopsie",
-        "Ishihara",
-        "anomaloscope",
-        "CAD",
-        "lanterne",
-        "colour blindness",
-        "Farbenblindheit",
-        "Farbsehschwäche"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Ishihara à l'examen initial (15 premières planches sans erreur). Échec : renvoi à l'évaluateur et test complémentaire (anomaloscope, lanterne ou CAD < 6 SN deutan, < 12 SN protan). Trichromate normal ou « colour safe » requis ; échec : inapte. HEMS monopilote : test dès 60 ans puis chaque année (MED.B.075 ; AMC1 MED.B.075). Résumé : se référer au texte officiel.",
-          "summaryEn": "Ishihara at initial exam (first 15 plates without error). Failure: referral and further testing (anomaloscope, lantern or CAD < 6 SN deutan, < 12 SN protan). Normal trichromat or colour safe required; failure: unfit. Single-pilot HEMS: test from 60 then yearly (MED.B.075; AMC1 MED.B.075). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "fitWithLimitation",
-          "summary": "Échec Ishihara : tests complémentaires ; perception insuffisante : limité au vol de jour (MED.B.075(b)(3) ; AMC2 MED.B.075). Résumé : se référer au texte officiel.",
-          "summaryEn": "Ishihara failure: further tests; unsatisfactory perception: limited to daytime flying (MED.B.075(b)(3); AMC2 MED.B.075). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OCL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "unfit",
-          "summary": "Trichromate normal requis ; les planches seules ne suffisent pas (anomaloscope ou CAD) (ATCO.MED.B.075 ; AMC1 ATCO.MED.B.075). Résumé : se référer au texte officiel.",
-          "summaryEn": "Normal trichromat required; plates alone are not sufficient (anomaloscope or CAD) (ATCO.MED.B.075; AMC1 ATCO.MED.B.075). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Qualification de nuit : 9 des 15 premières planches Ishihara, ou « colour safe » (AMC14 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Night rating: 9 of the first 15 Ishihara plates, or colour safe (AMC14 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "OCL"
-          ]
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "9 des 15 premières planches Ishihara, ou perception des couleurs nécessaires au service (AMC14 MED.C.025). Résumé : se référer au texte officiel.",
-          "summaryEn": "9 of the first 15 Ishihara plates, or perception of colours needed for duties (AMC14 MED.C.025). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Module Couleurs de l'app (planches, CAD)",
-        "Tritan > 2 SN : rechercher une cause acquise"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.075, AMC1/AMC2 MED.B.075"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.075"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "H53.5"
     },
     {
       "id": "hypoacousie",
@@ -9702,6 +8441,1267 @@
         }
       ],
       "icd10": "C85"
+    },
+    {
+      "id": "morphologie",
+      "title": "Taille, longueur des membres, force musculaire insuffisantes",
+      "titleEn": "Insufficient sitting height, limb length or muscular strength",
+      "system": "Appareil locomoteur",
+      "partMedSection": "MED.B.050",
+      "keywords": [
+        "taille",
+        "petite taille",
+        "anthropometrie",
+        "force musculaire",
+        "sitting height",
+        "limb length",
+        "Körpergrösse",
+        "Sitzhöhe"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Inapte si taille assise, longueur des bras et jambes ou force insuffisantes ; apte possible pour un type d'aéronef donné, démontré si besoin par un vol ou un test au simulateur, avec limitation. En cas de doute : renvoi à l'évaluateur (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit if sitting height, arm and leg length or strength insufficient; fit possible for a given aircraft type, demonstrated if needed by a medical flight or simulator test, with limitation. If in doubt: referral (MED.B.050(a), (c)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes règles ; limitation au type d'aéronef ; en cas de doute, en consultation avec l'évaluateur (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules; limitation to aircraft type; if in doubt, in consultation with the medical assessor (MED.B.050(a), (c)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant ; physique anormal ou faiblesse : évaluation, si besoin au poste de travail (ATCO.MED.B.050(a) ; AMC1 ATCO.MED.B.050(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use; abnormal physique or weakness: assessment, if needed in the working environment (ATCO.MED.B.050(a); AMC1 ATCO.MED.B.050(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Taille debout, longueur des membres et force suffisantes ; attention aux procédures d'urgence et d'évacuation (AMC10 MED.C.025(a), (b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Sufficient standing height, limb length and strength; attention to emergency and evacuation procedures (AMC10 MED.C.025(a), (b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Mesures, accès aux commandes",
+        "Vol ou test au simulateur si doute"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.050"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ]
+    },
+    {
+      "id": "obesite_fonction",
+      "title": "Obésité : aptitude fonctionnelle et évacuation",
+      "titleEn": "Obesity: functional fitness and evacuation",
+      "system": "Appareil locomoteur",
+      "partMedSection": "MED.B.050",
+      "keywords": [
+        "obesite",
+        "surpoids",
+        "IMC",
+        "BMI",
+        "obesity",
+        "Adipositas",
+        "Übergewicht"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "assess",
+          "summary": "En vol ou test au simulateur, toutes les tâches du vol prévu doivent être accomplies, y compris procédures d'urgence et d'évacuation (AMC1 MED.B.050(c)). Rechercher SAOS et risque cardiovasculaire. Résumé : se référer au texte officiel.",
+          "summaryEn": "On medical flight or simulator test, all tasks of the intended flight must be performed, including emergency and evacuation procedures (AMC1 MED.B.050(c)). Screen for OSA and cardiovascular risk. Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Même exigence lors du vol de contrôle médical (AMC2 MED.B.050(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same requirement on the medical flight test (AMC2 MED.B.050(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Physique anormal, y compris obésité : évaluation, si besoin au poste de travail (AMC1 ATCO.MED.B.050(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Abnormal physique, including obesity: assessment, if needed in the working environment (AMC1 ATCO.MED.B.050(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant ; attention aux procédures d'urgence et d'évacuation (AMC10 MED.C.025(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use; attention to emergency and evacuation procedures (AMC10 MED.C.025(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "IMC, tour de taille",
+        "SAOS (STOP-BANG), glycémie, lipides, SCORE2"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.050"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "E66"
+    },
+    {
+      "id": "rhumatisme",
+      "title": "Maladie rhumatismale ou dégénérative (arthrose, polyarthrite, spondylarthrite)",
+      "titleEn": "Rheumatic or degenerative disease (osteoarthritis, rheumatoid arthritis, spondyloarthritis)",
+      "system": "Appareil locomoteur",
+      "partMedSection": "MED.B.050",
+      "keywords": [
+        "arthrose",
+        "polyarthrite",
+        "spondylarthrite",
+        "Bechterew",
+        "rhumatisme",
+        "osteoarthritis",
+        "rheumatoid arthritis",
+        "Arthrose",
+        "Rheuma"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "assess",
+          "summary": "Apte si rémission ou état stable, sans médicament disqualifiant et après vol ou test au simulateur satisfaisant ; limitations appropriées (AMC1 MED.B.050(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if in remission or stable, no disqualifying medication and satisfactory medical flight or simulator test; appropriate limitations (AMC1 MED.B.050(b)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Apte si rémission ou stable, sans médicament disqualifiant, après vol de contrôle médical ; limitations possibles (AMC2 MED.B.050(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if in remission or stable, no disqualifying medication, after medical flight test; limitations may apply (AMC2 MED.B.050(b)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Apte si rémission et médication acceptable ; arthrose évolutive : évaluation individuelle avec un expert opérationnel (AMC1 ATCO.MED.B.050(c), (d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if in remission and medication acceptable; progressive osteoarthritis: individual assessment with an operational expert (AMC1 ATCO.MED.B.050(c), (d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Apte si rémission ou stable et sans médicament pouvant rendre inapte (AMC10 MED.C.025(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if in remission or stable and no medication that may lead to unfitness (AMC10 MED.C.025(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Traitement : AINS, corticoïdes, biothérapies (compatibilité)",
+        "Mobilité cervicale et rachidienne"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.050"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "M06"
+    },
+    {
+      "id": "sequelles_trauma",
+      "title": "Séquelles de traumatisme ou de chirurgie orthopédique, prothèse",
+      "titleEn": "Sequelae of injury or orthopaedic surgery, joint replacement",
+      "system": "Appareil locomoteur",
+      "partMedSection": "MED.B.050",
+      "keywords": [
+        "fracture",
+        "prothese",
+        "PTH",
+        "PTG",
+        "ligament",
+        "chirurgie orthopedique",
+        "joint replacement",
+        "Prothese",
+        "Fraktur"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "assess",
+          "summary": "Séquelles significatives : évaluation complète avant aptitude ; vol ou test au simulateur si doute ; limitation au type possible (AMC1 MED.B.050(a) ; MED.B.050(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Significant sequelae: full evaluation before a fit assessment; medical flight or simulator test if in doubt; type limitation possible (AMC1 MED.B.050(a); MED.B.050(b)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Évaluation complète avant aptitude ; vol de contrôle médical si besoin (AMC2 MED.B.050(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Full evaluation before a fit assessment; medical flight test if needed (AMC2 MED.B.050(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Évaluation complète avant aptitude (AMC1 ATCO.MED.B.050(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Full evaluation before a fit assessment (AMC1 ATCO.MED.B.050(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation complète avant aptitude ; capacité aux évacuations (AMC10 MED.C.025(b), (c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Full evaluation before a fit assessment; ability for evacuations (AMC10 MED.C.025(b), (c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Bilan fonctionnel, force, amplitude",
+        "Antalgiques : compatibilité"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.050"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "T93"
+    },
+    {
+      "id": "amputation",
+      "title": "Amputation, malformation, perte fonctionnelle d'un membre",
+      "titleEn": "Amputation, malformation, loss of limb function",
+      "system": "Appareil locomoteur",
+      "partMedSection": "MED.B.050",
+      "keywords": [
+        "amputation",
+        "prothese de membre",
+        "malformation",
+        "handicap",
+        "limb loss",
+        "Amputation"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Inapte si usage fonctionnel insuffisant ; apte pour un type d'aéronef donné si démontré par vol ou test au simulateur, avec limitation. Renvoi à l'évaluateur en cas de doute (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit if functional use insufficient; fit for a given aircraft type if demonstrated by medical flight or simulator test, with limitation. Referral if in doubt (MED.B.050(b), (c)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes règles, en consultation avec l'évaluateur en cas de doute ; limitation au type, adaptations possibles (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules, in consultation with the medical assessor if in doubt; type limitation, adaptations possible (MED.B.050(b), (c)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Évaluation individuelle avec un expert opérationnel connaissant les tâches (AMC1 ATCO.MED.B.050(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Individual assessment with an operational expert familiar with the tasks (AMC1 ATCO.MED.B.050(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant ; procédures d'urgence et d'évacuation (AMC10 MED.C.025(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use; emergency and evacuation procedures (AMC10 MED.C.025(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Vol ou test au simulateur",
+        "Adaptations de l'aéronef"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.050"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "Z89"
+    },
+    {
+      "id": "lombalgie",
+      "title": "Lombalgie, hernie discale, cervicalgie",
+      "titleEn": "Back pain, disc herniation, neck pain",
+      "system": "Appareil locomoteur",
+      "partMedSection": "MED.B.050",
+      "keywords": [
+        "lombalgie",
+        "hernie discale",
+        "sciatique",
+        "cervicalgie",
+        "dos",
+        "back pain",
+        "disc herniation",
+        "Rückenschmerzen",
+        "Bandscheibe"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "assess",
+          "summary": "Évaluer la fonction et le traitement ; atteinte neurologique : voir Neurologie (lésion nerveuse). Apte si stable, sans médicament disqualifiant (MED.B.050(b) ; AMC1 MED.B.050(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Assess function and treatment; neurological deficit: see Neurology (nerve injury). Fit if stable, no disqualifying medication (MED.B.050(b); AMC1 MED.B.050(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Apte si stable, sans médicament disqualifiant (AMC2 MED.B.050(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if stable, no disqualifying medication (AMC2 MED.B.050(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Apte si usage fonctionnel satisfaisant et médication acceptable (ATCO.MED.B.050 ; AMC1 ATCO.MED.B.050(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if satisfactory functional use and acceptable medication (ATCO.MED.B.050; AMC1 ATCO.MED.B.050(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Usage fonctionnel satisfaisant de l'appareil locomoteur pour exercer les privilèges en sécurité (AMC10 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory functional use of the musculoskeletal system for the safe exercise of privileges (AMC10 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Apte si stable et sans médicament pouvant rendre inapte ; capacité aux évacuations (AMC10 MED.C.025(b), (d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if stable and no medication that may lead to unfitness; ability for evacuations (AMC10 MED.C.025(b), (d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Examen neurologique",
+        "Antalgiques, myorelaxants, opioïdes : en principe incompatibles pendant le traitement"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.050"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "M54"
+    },
+    {
+      "id": "epilepsie",
+      "title": "Épilepsie, crise épileptique",
+      "titleEn": "Epilepsy, seizure",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "epilepsie",
+        "crise",
+        "convulsion",
+        "crise unique",
+        "antiepileptique",
+        "epilepsy",
+        "seizure",
+        "Epilepsie",
+        "Krampfanfall"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Épilepsie : inapte, sauf épilepsie bénigne de l'enfance à très faible risque et plus de 10 ans sans récidive ni traitement. Toute crise convulsive après 5 ans : inapte. Crise symptomatique aiguë à très faible risque : aptitude possible après bilan neurologique. Crise unique non fébrile, 10 ans sans récidive hors traitement, sans prédisposition : apte avec OML. Renvoi à l'évaluateur (MED.B.065 ; AMC1 MED.B.065(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Epilepsy: unfit, except benign childhood epilepsy at very low risk and over 10 years without recurrence or treatment. Any convulsive episode after age 5: unfit. Acute symptomatic seizure at very low risk: fit possible after neurological evaluation. Single afebrile seizure, 10 years without recurrence off treatment, no predisposition: fit with OML. Referral (MED.B.065; AMC1 MED.B.065(a)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Apte si crise unique non fébrile à très faible risque, 10 ans sans récidive hors traitement et sans prédisposition ; en consultation avec l'évaluateur (MED.B.065 ; AMC2 MED.B.065(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if single afebrile seizure at very low risk, 10 years without recurrence off treatment and no predisposition; in consultation with the medical assessor (MED.B.065; AMC2 MED.B.065(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Crise convulsive après 5 ans : inapte. Aptitude possible si 10 ans sans crise ni traitement, ou cause spécifique non récurrente (trauma, toxique). Épilepsie rolandique bénigne : apte après 10 ans sans symptôme ni traitement (ATCO.MED.B.065 ; AMC1 ATCO.MED.B.065(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Convulsive episode after age 5: unfit. Fit possible if 10 years seizure-free and off medication, or specific non-recurrent cause (trauma, toxin). Benign Rolandic seizure: fit after 10 years symptom-free and off treatment (ATCO.MED.B.065; AMC1 ATCO.MED.B.065(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Épilepsie traitée : inapte ; réévaluation 5 ans après l'arrêt du traitement. Apte si crise unique à très faible risque, 5 ans sans récidive hors traitement, ou cause identifiée et traitée (AMC12 MED.B.095(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Treated epilepsy: unfit; reassessment 5 years after stopping treatment. Fit if single seizure at very low risk, 5 years without recurrence off treatment, or cause identified and treated (AMC12 MED.B.095(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "unfit",
+          "summary": "Épilepsie : inapte. Épilepsie sans récidive après 5 ans et sans traitement depuis plus de 10 ans : évaluation avant aptitude (AMC12 MED.C.025(a), (b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Epilepsy: unfit. Epilepsy without recurrence after age 5 and off treatment for over 10 years: evaluation before a fit assessment (AMC12 MED.C.025(a), (b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "EEG, IRM cérébrale",
+        "Rapport neurologique"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "G40"
+    },
+    {
+      "id": "syncope_conscience",
+      "title": "Trouble de la conscience, perte de connaissance",
+      "titleEn": "Disturbance or loss of consciousness",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "perte de connaissance",
+        "malaise",
+        "syncope",
+        "trouble de la conscience",
+        "loss of consciousness",
+        "blackout",
+        "Bewusstlosigkeit",
+        "Synkope"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Épisodes récurrents de cause incertaine : inapte. Épisode unique expliqué : aptitude possible ; récidive : inapte. Renvoi à l'évaluateur. Syncope cardiaque ou vasovagale : voir Cardiovasculaire (MED.B.065(a)(2), (b)(7) ; AMC1 MED.B.065(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Recurrent episodes of uncertain cause: unfit. Single explained episode: fit possible; recurrence: unfit. Referral. Cardiac or vasovagal syncope: see Cardiovascular (MED.B.065(a)(2), (b)(7); AMC1 MED.B.065(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes règles, en consultation avec l'évaluateur (MED.B.065). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules, in consultation with the medical assessor (MED.B.065). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Épisodes récurrents de cause incertaine : inapte. Apte si cause non récurrente expliquée, après bilan neurologique complet (ATCO.MED.B.065 ; AMC1 ATCO.MED.B.065(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Recurrent episodes of uncertain cause: unfit. Fit if explained by a non-recurrent cause, after full neurological evaluation (ATCO.MED.B.065; AMC1 ATCO.MED.B.065(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Maladie neurologique à risque pour la sécurité : inapte ; évaluation complète (AMC12 MED.B.095(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Neurological disease hazardous to safety: unfit; full evaluation (AMC12 MED.B.095(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Épisodes récurrents de cause incertaine : inapte ; épisode unique : évaluation avant aptitude (AMC12 MED.C.025(a)(2), (b)(6)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Recurrent episodes of uncertain cause: unfit; single episode: evaluation before a fit assessment (AMC12 MED.C.025(a)(2), (b)(6)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "ECG, Holter, échocardiographie",
+        "EEG, imagerie cérébrale selon la clinique"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "R55"
+    },
+    {
+      "id": "migraine",
+      "title": "Migraine, céphalées sévères",
+      "titleEn": "Migraine, severe headaches",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "migraine",
+        "cephalee",
+        "aura",
+        "triptan",
+        "algie vasculaire",
+        "migraine",
+        "headache",
+        "Migräne",
+        "Kopfschmerzen"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Migraine ou céphalées périodiques sévères à risque : inapte ; aptitude possible après évaluation (auras, perte de champ visuel, fréquence, sévérité, traitement) ; limitations possibles. Renvoi à l'évaluateur (MED.B.065(b)(6) ; AMC1 MED.B.065(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Migraine or severe periodic headaches with risk: unfit; fit possible after evaluation (auras, visual field loss, frequency, severity, therapy); limitations may apply. Referral (MED.B.065(b)(6); AMC1 MED.B.065(d)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OML"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes critères d'évaluation, en consultation avec l'évaluateur ; limitations possibles (AMC2 MED.B.065(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same evaluation criteria, in consultation with the medical assessor; limitations may apply (AMC2 MED.B.065(c)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OSL",
+            "OPL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "assess",
+          "summary": "Maladie neurologique : évaluation ; aptitude si sans handicap significatif (ATCO.MED.B.065(b)(4) ; AMC1 ATCO.MED.B.065(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Neurological disease: evaluation; fit if no significant disability (ATCO.MED.B.065(b)(4); AMC1 ATCO.MED.B.065(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Inapte si risque ; aptitude après évaluation (auras, champ visuel, fréquence, sévérité, traitement) ; limitations possibles (AMC12 MED.B.095(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit if hazardous; fit after evaluation (auras, visual field, frequency, severity, therapy); limitations may apply (AMC12 MED.B.095(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(5)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(5)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Journal des crises",
+        "Triptans et prophylaxie : compatibilité (pas de vol après prise de triptan sans test préalable au sol)"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "G43"
+    },
+    {
+      "id": "avc",
+      "title": "AVC, AIT, hémorragie cérébrale",
+      "titleEn": "Stroke, TIA, intracranial haemorrhage",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "AVC",
+        "AIT",
+        "accident vasculaire",
+        "hemorragie cerebrale",
+        "anevrisme",
+        "stroke",
+        "TIA",
+        "Schlaganfall",
+        "Hirnblutung"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et fonction locomotrice suffisante (AMC1 MED.B.050). Déficit résiduel : bilan cardiologique et vol de contrôle médical. Renvoi à l'évaluateur (MED.B.065(b)(11) ; AMC1 MED.B.065(h)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit; fit possible if neurological evaluation satisfactory and musculoskeletal function sufficient (AMC1 MED.B.050). Residual deficit: cardiological evaluation and medical flight test. Referral (MED.B.065(b)(11); AMC1 MED.B.065(h)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes règles (AMC2 MED.B.065(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules (AMC2 MED.B.065(f)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité ; évaluation avant aptitude (ATCO.MED.B.065(b)(8)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral; evaluation before a fit assessment (ATCO.MED.B.065(b)(8)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Inapte ; aptitude si bilan neurologique satisfaisant ; déficit résiduel : bilan cardiologique et vol de contrôle (AMC12 MED.B.095(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit; fit if neurological evaluation satisfactory; residual deficit: cardiological evaluation and medical flight test (AMC12 MED.B.095(f)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "unfit",
+          "summary": "Inapte ; aptitude si bilans neurologique et locomoteur satisfaisants (AMC12 MED.C.025(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit; fit if neurological and musculoskeletal assessments satisfactory (AMC12 MED.C.025(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "IRM, angio-IRM",
+        "Recherche de cause : ECG, Holter, échocardiographie, doppler",
+        "Risque cardiovasculaire (SCORE2)"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "I63"
+    },
+    {
+      "id": "trauma_cranien",
+      "title": "Traumatisme crânien",
+      "titleEn": "Head injury",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "traumatisme cranien",
+        "commotion",
+        "TCC",
+        "head injury",
+        "concussion",
+        "Schädel-Hirn-Trauma",
+        "Gehirnerschütterung"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Perte de connaissance ou lésion pénétrante : bilan par un neurologue ; aptitude si récupération complète et risque d'épilepsie suffisamment bas. Renvoi à l'évaluateur (MED.B.065(b)(8), (9) ; AMC1 MED.B.065(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Loss of consciousness or penetrating injury: neurologist evaluation; fit if full recovery and sufficiently low epilepsy risk. Referral (MED.B.065(b)(8), (9); AMC1 MED.B.065(f)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Apte si récupération complète et risque d'épilepsie suffisamment bas ; neurologue selon la gravité initiale (AMC2 MED.B.065(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if full recovery and sufficiently low epilepsy risk; neurologist depending on initial severity (AMC2 MED.B.065(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Bilan par un neurologue ; aptitude si récupération complète, risque d'épilepsie bas ; aspects comportementaux et cognitifs (AMC1 ATCO.MED.B.065(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Neurologist evaluation; fit if full recovery, low epilepsy risk; behavioural and cognitive aspects (AMC1 ATCO.MED.B.065(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Apte si récupération complète et risque d'épilepsie suffisamment bas (AMC12 MED.B.095(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if full recovery and sufficiently low epilepsy risk (AMC12 MED.B.095(d)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(7), (8)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(7), (8)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Gravité initiale (GCS, imagerie)",
+        "Bilan neuropsychologique si besoin"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "S06"
+    },
+    {
+      "id": "maladie_neuro",
+      "title": "Maladie neurologique (sclérose en plaques, Parkinson, neuropathie)",
+      "titleEn": "Neurological disease (multiple sclerosis, Parkinson's, neuropathy)",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "sclerose en plaques",
+        "SEP",
+        "Parkinson",
+        "neuropathie",
+        "myasthenie",
+        "SLA",
+        "multiple sclerosis",
+        "Parkinson's",
+        "Multiple Sklerose",
+        "Parkinson"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Maladie à risque pour la sécurité : inapte ; pertes fonctionnelles mineures d'une maladie stable : aptitude possible après bilan complet incluant un vol de contrôle médical (éventuellement au simulateur). Renvoi à l'évaluateur (MED.B.065(b)(4), (5) ; AMC1 MED.B.065(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Disease hazardous to safety: unfit; minor functional loss from stable disease: fit possible after full evaluation including a medical flight test (possibly in a simulator). Referral (MED.B.065(b)(4), (5); AMC1 MED.B.065(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Perte fonctionnelle d'une maladie stable : aptitude possible après bilan et vol de contrôle (AMC2 MED.B.065(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Functional loss from stable disease: fit possible after evaluation and medical flight test (AMC2 MED.B.065(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Maladie stationnaire ou évolutive à handicap significatif : inapte ; pertes mineures d'une maladie stationnaire : aptitude après bilan (AMC1 ATCO.MED.B.065(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Stationary or progressive disease with significant disability: unfit; minor loss from stationary disease: fit after evaluation (AMC1 ATCO.MED.B.065(c)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Inapte si risque ; maladie stable avec perte fonctionnelle : aptitude après évaluation, vol de contrôle si besoin (AMC12 MED.B.095(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit if hazardous; stable disease with functional loss: fit after evaluation, medical flight test if needed (AMC12 MED.B.095(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(3), (4)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(3), (4)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Rapport neurologique, évolution",
+        "Traitements (dopaminergiques, immunomodulateurs) : compatibilité",
+        "Cognition"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "G35"
+    },
+    {
+      "id": "lesion_nerf",
+      "title": "Lésion médullaire ou d'un nerf périphérique",
+      "titleEn": "Spinal cord or peripheral nerve injury",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "lesion medullaire",
+        "nerf peripherique",
+        "paralysie",
+        "plexus",
+        "spinal cord injury",
+        "nerve injury",
+        "Rückenmarksverletzung",
+        "Nervenverletzung"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et conditions locomotrices remplies (AMC1 MED.B.050). Renvoi à l'évaluateur (MED.B.065(b)(10) ; AMC1 MED.B.065(g)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit; fit possible if neurological evaluation satisfactory and musculoskeletal conditions met (AMC1 MED.B.050). Referral (MED.B.065(b)(10); AMC1 MED.B.065(g)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OSL"
+          ]
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Mêmes règles (AMC2 MED.B.065(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules (AMC2 MED.B.065(e)). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "OAL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Renvoi à l'autorité ; évaluation avant aptitude (ATCO.MED.B.065(b)(7)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral; evaluation before a fit assessment (ATCO.MED.B.065(b)(7)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Apte si bilan neurologique satisfaisant et conditions locomotrices remplies (AMC12 MED.B.095(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if neurological evaluation satisfactory and musculoskeletal conditions met (AMC12 MED.B.095(e)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(9)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(9)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Bilan fonctionnel, vol ou test au simulateur"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "S14"
+    },
+    {
+      "id": "eeg_anormal",
+      "title": "Anomalies EEG épileptiformes",
+      "titleEn": "Epileptiform EEG abnormalities",
+      "system": "Neurologie",
+      "partMedSection": "MED.B.065",
+      "keywords": [
+        "EEG",
+        "electroencephalogramme",
+        "ondes lentes",
+        "EEG abnormality",
+        "EEG-Veränderung"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "EEG si l'anamnèse ou la clinique l'indique ; anomalies paroxystiques épileptiformes et ondes lentes focales : inapte. Renvoi à l'évaluateur (MED.B.065(b)(3) ; AMC1 MED.B.065(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "EEG when indicated by history or clinical grounds; epileptiform paroxysmal abnormalities and focal slow waves: unfit. Referral (MED.B.065(b)(3); AMC1 MED.B.065(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "assess",
+          "summary": "Évaluation avant aptitude, en consultation avec l'évaluateur (MED.B.065(b)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Evaluation before a fit assessment, in consultation with the medical assessor (MED.B.065(b)(3)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "referral",
+          "summary": "Disqualifiant ; aptitude possible après évaluation complémentaire (AMC1 ATCO.MED.B.065(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Disqualifying; fit possible after further evaluation (AMC1 ATCO.MED.B.065(a)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Évaluation neurologique (AMC12 MED.B.095(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Neurological evaluation (AMC12 MED.B.095(b)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "Évaluation avant aptitude (AMC12 MED.C.025(b)(2)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Evaluation before a fit assessment (AMC12 MED.C.025(b)(2)). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Indication de l'EEG",
+        "Avis neurologique"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.065"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "R94.0"
+    },
+    {
+      "id": "dyschromatopsie",
+      "title": "Trouble de la vision des couleurs (dyschromatopsie)",
+      "titleEn": "Colour vision deficiency",
+      "system": "Vision des couleurs",
+      "partMedSection": "MED.B.075",
+      "keywords": [
+        "daltonisme",
+        "dyschromatopsie",
+        "Ishihara",
+        "anomaloscope",
+        "CAD",
+        "lanterne",
+        "colour blindness",
+        "Farbenblindheit",
+        "Farbsehschwäche"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Ishihara à l'examen initial (15 premières planches sans erreur). Échec : renvoi à l'évaluateur et test complémentaire (anomaloscope, lanterne ou CAD < 6 SN deutan, < 12 SN protan). Trichromate normal ou « colour safe » requis ; échec : inapte. HEMS monopilote : test dès 60 ans puis chaque année (MED.B.075 ; AMC1 MED.B.075). Résumé : se référer au texte officiel.",
+          "summaryEn": "Ishihara at initial exam (first 15 plates without error). Failure: referral and further testing (anomaloscope, lantern or CAD < 6 SN deutan, < 12 SN protan). Normal trichromat or colour safe required; failure: unfit. Single-pilot HEMS: test from 60 then yearly (MED.B.075; AMC1 MED.B.075). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "fitWithLimitation",
+          "summary": "Échec Ishihara : tests complémentaires ; perception insuffisante : limité au vol de jour (MED.B.075(b)(3) ; AMC2 MED.B.075). Résumé : se référer au texte officiel.",
+          "summaryEn": "Ishihara failure: further tests; unsatisfactory perception: limited to daytime flying (MED.B.075(b)(3); AMC2 MED.B.075). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "VCL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "unfit",
+          "summary": "Trichromate normal requis ; les planches seules ne suffisent pas (anomaloscope ou CAD) (ATCO.MED.B.075 ; AMC1 ATCO.MED.B.075). Résumé : se référer au texte officiel.",
+          "summaryEn": "Normal trichromat required; plates alone are not sufficient (anomaloscope or CAD) (ATCO.MED.B.075; AMC1 ATCO.MED.B.075). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Qualification de nuit : 9 des 15 premières planches Ishihara, ou « colour safe » (AMC14 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Night rating: 9 of the first 15 Ishihara plates, or colour safe (AMC14 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "VCL"
+          ]
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "9 des 15 premières planches Ishihara, ou perception des couleurs nécessaires au service (AMC14 MED.C.025). Résumé : se référer au texte officiel.",
+          "summaryEn": "9 of the first 15 Ishihara plates, or perception of colours needed for duties (AMC14 MED.C.025). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Module Couleurs de l'app (planches, CAD)",
+        "Tritan > 2 SN : rechercher une cause acquise"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.075, AMC1/AMC2 MED.B.075"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.075"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "H53.5"
     }
   ],
   "schedule": [
