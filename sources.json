@@ -52,6 +52,28 @@
       ],
       "manual": true,
       "note": "EUR-Lex bloque la lecture automatique ; les modifications sont reprises dans les Easy Access Rules de l'EASA, contrôlées chaque mois."
+    },
+    {
+      "id": "fedlex-748.222.5",
+      "title": "RS 748.222.5 — Ordonnance du DETEC sur le service médical de l'aviation civile (OMA / VFD)",
+      "url": "https://www.fedlex.admin.ch/eli/cc/1976/79_79_79/fr",
+      "kind": "fedlex",
+      "eli": "1976/79_79_79",
+      "lastSeen": "2012-05-15",
+      "affects": [
+        "Bibliothèque : bases légales suisses (PDF FR et DE)"
+      ]
+    },
+    {
+      "id": "fedlex-748.222.3",
+      "title": "RS 748.222.3 — Ordonnance du DETEC sur les licences du personnel de la navigation aérienne (OLPS / VAPF)",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2016/696/fr",
+      "kind": "fedlex",
+      "eli": "2016/696",
+      "lastSeen": "2017-01-01",
+      "affects": [
+        "Bibliothèque : bases légales suisses (PDF FR et DE)"
+      ]
     }
   ]
 }
