@@ -438,8 +438,8 @@
         "title": "Part-MED MED.A.020 (texte officiel dans l'app)",
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "asOf": "2026-12-08",
-        "verified": false,
-        "reference": "MED.A.020"
+        "verified": true,
+        "reference": "MED.A.020(a)(2)"
       }
     }
   ],

@@ -13,7 +13,7 @@ Bibliothèque standard seulement. Usage :
     python scripts/aips_driving.py [--zip export.zip] [--cache /tmp/aips-cache.json] [--limit N]
 """
 import argparse, collections, concurrent.futures, datetime, html, http.cookiejar, io, json, re, sys, threading, time
-import urllib.parse, urllib.request, zipfile
+import difflib, urllib.parse, urllib.request, zipfile
 import xml.etree.ElementTree as ET
 
 DOWNLOAD = "https://download.swissmedicinfo.ch/"
@@ -110,6 +110,8 @@ def shorten(t):
 def stem(s):
     """DCI latine → forme courte pour la recherche (« zolpidemi tartras » → « zolpidem »)."""
     w = s.split()[0]
+    if w.endswith("ium"):
+        return None
     for suf in ("um", "i", "is"):
         if w.endswith(suf) and len(w) - len(suf) >= 5:
             return w[: -len(suf)]
@@ -122,8 +124,54 @@ EXCIPIENT = re.compile(r"povidon|crospovidon|stéarate|stearat|cellulos|lactos|a
 # Formes galéniques qui suivent parfois le nom dans la notice : ce ne sont pas des principes actifs.
 FORM = re.compile(r"comprim|tablett|kapsel|capsule|libération|retard|lösung|solution|inject|sirop|sirup|gouttes|tropfen")
 
+# Phrases de notice prises à tort pour un principe actif (« chaque flacon contient », « acide cyclopropyl- »).
+NOISE = re.compile(r"contient|enthält|enthalten|\bchaque\b|\bjede[rs]?\b|-$")
+
 def actives(subs):
-    return [x for x in subs if not EXCIPIENT.search(x) and not FORM.search(x)]
+    return [x for x in subs if not EXCIPIENT.search(x) and not FORM.search(x) and not NOISE.search(x)]
+
+# Sels et formes : on les retire pour afficher le nom courant du principe actif (« tartrate de zolpidem » → « zolpidem »).
+SALT_FR = re.compile(r"^(?:(?:di|hémi|mono)?(?:chlorhydrate|bromhydrate|hydrogénotartrate|tartrate|maléate|bésilate|mésilate|"
+                     r"succinate|fumarate|citrate|sulfate|phosphate|acétate|tosilate|oxalate|lactate|gluconate|valérate|"
+                     r"propionate|dipropionate|furoate|pivalate|nitrate|benzoate|embonate|hyclate|malate|camsilate|"
+                     r"édisilate|napadisilate|hydrobromure|bromure|chlorure|iodure)\s+(?:de\s+|d['’]))+")
+SALT_TAIL = re.compile(r"\s+(?:sodique|disodique|potassique|calcique|magnésique|monosodique|monohydraté|dihydraté|trihydraté|"
+                       r"hémihydraté|sesquihydraté|anhydre|base|hydrochlorid|hydrochloridum|tartras|maleas|natricum|"
+                       r"kalicum|calcicum)$")
+
+def common_name(s):
+    """Nom courant, en minuscules, d'un principe actif tel qu'écrit dans la notice."""
+    n = s.strip().lower()
+    n = SALT_FR.sub("", n)
+    for _ in range(2):
+        n = SALT_TAIL.sub("", n)
+    n = re.sub(r"^(?:le|la|les)\s+|^l['’]", "", n.strip(" *[]"))
+    w = n.split()
+    if w and w[0].endswith("ii") and len(w[0]) >= 7:      # « rocuronii bromidum » → « rocuronium »
+        return w[0][:-1] + "um"
+    if w and w[0].endswith("ium"):                          # « rocuronium », « magnesium » : déjà le nom courant
+        return w[0] if len(w) > 1 and re.search(r"(?:um|as|is)$", w[-1]) else n
+    # DCI latine (« zolpidemi tartras », « metolazonum ») : forme courte.
+    if w and re.search(r"(?:um|i|is)$", w[0]) and (len(w) == 1 or re.search(r"(?:as|um|is|ium)$", w[-1])):
+        st = stem(n)
+        if st:
+            return st
+    return n
+
+def strip_accents(s):
+    import unicodedata
+    return "".join(ch for ch in unicodedata.normalize("NFD", s) if unicodedata.category(ch) != "Mn")
+
+def dedupe_names(names, counts):
+    """Retire les variantes d'une lettre près d'un nom plus fréquent (fautes de frappe des notices :
+    « metforminee », « melatonimum »)."""
+    keep = []
+    for n in names:
+        twin = any(m != n and counts[m] > counts[n] and abs(len(m) - len(n)) <= 1 and len(n) >= 6
+                   and difflib.SequenceMatcher(None, m, n).ratio() >= 0.9 for m in names)
+        if not twin:
+            keep.append(n)
+    return keep
 
 def product_name(desc):
     n = re.split(r"®|,|\s(?:comprimés?|gélules?|solution|sirop|capsules?|Filmtabletten|Tabletten|Kapseln)\b", desc, 1, flags=re.I)[0]
@@ -181,18 +229,37 @@ def main():
         subs_count = collections.Counter(tuple(i["subsFr"] or i["subsDe"]) for i in items if i["subsFr"] or i["subsDe"])
         main_subs = list(subs_count.most_common(1)[0][0]) if subs_count else []
         names = []
+        name_count = collections.Counter()
         for i in items:
             for s in i["subsFr"] + i["subsDe"]:
-                for n in (s, stem(s)):
-                    if n and n not in names:
-                        names.append(n)
+                for n in (s, stem(s), common_name(s)):
+                    if n:
+                        name_count[n] += 1
+                        if n not in names:
+                            names.append(n)
+        names = dedupe_names(names, name_count)
+        # Libellé affiché : DCI française courante du principe actif principal (combinaisons : « a + b »).
+        fr_subs = collections.Counter(tuple(i["subsFr"]) for i in items if i["subsFr"])
+        label_src = list(fr_subs.most_common(1)[0][0]) if fr_subs else main_subs
+        parts = list(dict.fromkeys(c for c in (common_name(x) for x in label_src)
+                                   if c and not re.search(r"flacon|poudre|agent d|^eau$|^inhibiteur de", c)))
+        # Préférer la forme française quand on n'a que la racine latine (« metformin » → « metformine »).
+        french = {}
+        for n in names:
+            c = common_name(n)
+            if c:
+                french.setdefault(strip_accents(c), c)
+        parts = [french.get(strip_accents(x) + "e", x) if " " not in x else x for x in parts]
+        label = (" + ".join(parts[:3]) + (" + …" if len(parts) > 3 else "")) or None
         fr_text = fr_count.most_common(1)[0][0] if fr_count else None
         ref = next((i for i in items if i["fr"] == fr_text), items[0])
         products = []
         for i in items:
             if i["product"] and i["product"] not in products:
                 products.append(i["product"])
-        entries.append({"id": " + ".join(main_subs) if main_subs else key, "names": names[:12],
+        if not names:
+            continue
+        entries.append({"id": " + ".join(main_subs) if main_subs else key, "label": label, "names": names[:12],
                         "atc": items[0]["atc"], "products": products[:8],
                         "fr": shorten(fr_text), "de": shorten(de_count.most_common(1)[0][0] if de_count else None),
                         "url": ref["url"]})
