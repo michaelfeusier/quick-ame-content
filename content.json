@@ -8948,6 +8948,93 @@
       "icd10": "M54"
     },
     {
+      "id": "dyschromatopsie",
+      "title": "Trouble de la vision des couleurs (dyschromatopsie)",
+      "titleEn": "Colour vision deficiency",
+      "system": "Vision des couleurs",
+      "partMedSection": "MED.B.075",
+      "keywords": [
+        "daltonisme",
+        "dyschromatopsie",
+        "Ishihara",
+        "anomaloscope",
+        "CAD",
+        "lanterne",
+        "colour blindness",
+        "Farbenblindheit",
+        "Farbsehschwäche"
+      ],
+      "guidance": [
+        {
+          "medicalClass": "class1",
+          "disposition": "referral",
+          "summary": "Ishihara à l'examen initial (15 premières planches sans erreur). Échec : renvoi à l'évaluateur et test complémentaire (anomaloscope, lanterne ou CAD < 6 SN deutan, < 12 SN protan). Trichromate normal ou « colour safe » requis ; échec : inapte. HEMS monopilote : test dès 60 ans puis chaque année (MED.B.075 ; AMC1 MED.B.075). Résumé : se référer au texte officiel.",
+          "summaryEn": "Ishihara at initial exam (first 15 plates without error). Failure: referral and further testing (anomaloscope, lantern or CAD < 6 SN deutan, < 12 SN protan). Normal trichromat or colour safe required; failure: unfit. Single-pilot HEMS: test from 60 then yearly (MED.B.075; AMC1 MED.B.075). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "class2",
+          "disposition": "fitWithLimitation",
+          "summary": "Échec Ishihara : tests complémentaires ; perception insuffisante : limité au vol de jour (MED.B.075(b)(3) ; AMC2 MED.B.075). Résumé : se référer au texte officiel.",
+          "summaryEn": "Ishihara failure: further tests; unsatisfactory perception: limited to daytime flying (MED.B.075(b)(3); AMC2 MED.B.075). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "VCL"
+          ]
+        },
+        {
+          "medicalClass": "class3",
+          "disposition": "unfit",
+          "summary": "Trichromate normal requis ; les planches seules ne suffisent pas (anomaloscope ou CAD) (ATCO.MED.B.075 ; AMC1 ATCO.MED.B.075). Résumé : se référer au texte officiel.",
+          "summaryEn": "Normal trichromat required; plates alone are not sufficient (anomaloscope or CAD) (ATCO.MED.B.075; AMC1 ATCO.MED.B.075). Summary: refer to the official text.",
+          "possibleLimitations": []
+        },
+        {
+          "medicalClass": "lapl",
+          "disposition": "assess",
+          "summary": "Qualification de nuit : 9 des 15 premières planches Ishihara, ou « colour safe » (AMC14 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Night rating: 9 of the first 15 Ishihara plates, or colour safe (AMC14 MED.B.095). Summary: refer to the official text.",
+          "possibleLimitations": [
+            "VCL"
+          ]
+        },
+        {
+          "medicalClass": "cabinCrew",
+          "disposition": "assess",
+          "summary": "9 des 15 premières planches Ishihara, ou perception des couleurs nécessaires au service (AMC14 MED.C.025). Résumé : se référer au texte officiel.",
+          "summaryEn": "9 of the first 15 Ishihara plates, or perception of colours needed for duties (AMC14 MED.C.025). Summary: refer to the official text.",
+          "possibleLimitations": []
+        }
+      ],
+      "workup": [
+        "Module Couleurs de l'app (planches, CAD)",
+        "Tritan > 2 SN : rechercher une cause acquise"
+      ],
+      "sources": [
+        {
+          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "reference": "MED.B.075, AMC1/AMC2 MED.B.075"
+        },
+        {
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "reference": "ATCO.MED.B.075"
+        },
+        {
+          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+          "asOf": "2026-12-08",
+          "verified": true,
+          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+          "reference": "ATCO.MED"
+        }
+      ],
+      "icd10": "H53.5"
+    },
+    {
       "id": "epilepsie",
       "title": "Épilepsie, crise épileptique",
       "titleEn": "Epilepsy, seizure",
@@ -9475,7 +9562,7 @@
           "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et conditions locomotrices remplies (AMC1 MED.B.050). Renvoi à l'évaluateur (MED.B.065(b)(10) ; AMC1 MED.B.065(g)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; fit possible if neurological evaluation satisfactory and musculoskeletal conditions met (AMC1 MED.B.050). Referral (MED.B.065(b)(10); AMC1 MED.B.065(g)). Summary: refer to the official text.",
           "possibleLimitations": [
-            "OSL"
+            "OAL"
           ]
         },
         {
@@ -9615,93 +9702,6 @@
         }
       ],
       "icd10": "R94.0"
-    },
-    {
-      "id": "dyschromatopsie",
-      "title": "Trouble de la vision des couleurs (dyschromatopsie)",
-      "titleEn": "Colour vision deficiency",
-      "system": "Vision des couleurs",
-      "partMedSection": "MED.B.075",
-      "keywords": [
-        "daltonisme",
-        "dyschromatopsie",
-        "Ishihara",
-        "anomaloscope",
-        "CAD",
-        "lanterne",
-        "colour blindness",
-        "Farbenblindheit",
-        "Farbsehschwäche"
-      ],
-      "guidance": [
-        {
-          "medicalClass": "class1",
-          "disposition": "referral",
-          "summary": "Ishihara à l'examen initial (15 premières planches sans erreur). Échec : renvoi à l'évaluateur et test complémentaire (anomaloscope, lanterne ou CAD < 6 SN deutan, < 12 SN protan). Trichromate normal ou « colour safe » requis ; échec : inapte. HEMS monopilote : test dès 60 ans puis chaque année (MED.B.075 ; AMC1 MED.B.075). Résumé : se référer au texte officiel.",
-          "summaryEn": "Ishihara at initial exam (first 15 plates without error). Failure: referral and further testing (anomaloscope, lantern or CAD < 6 SN deutan, < 12 SN protan). Normal trichromat or colour safe required; failure: unfit. Single-pilot HEMS: test from 60 then yearly (MED.B.075; AMC1 MED.B.075). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "class2",
-          "disposition": "fitWithLimitation",
-          "summary": "Échec Ishihara : tests complémentaires ; perception insuffisante : limité au vol de jour (MED.B.075(b)(3) ; AMC2 MED.B.075). Résumé : se référer au texte officiel.",
-          "summaryEn": "Ishihara failure: further tests; unsatisfactory perception: limited to daytime flying (MED.B.075(b)(3); AMC2 MED.B.075). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "VCL"
-          ]
-        },
-        {
-          "medicalClass": "class3",
-          "disposition": "unfit",
-          "summary": "Trichromate normal requis ; les planches seules ne suffisent pas (anomaloscope ou CAD) (ATCO.MED.B.075 ; AMC1 ATCO.MED.B.075). Résumé : se référer au texte officiel.",
-          "summaryEn": "Normal trichromat required; plates alone are not sufficient (anomaloscope or CAD) (ATCO.MED.B.075; AMC1 ATCO.MED.B.075). Summary: refer to the official text.",
-          "possibleLimitations": []
-        },
-        {
-          "medicalClass": "lapl",
-          "disposition": "assess",
-          "summary": "Qualification de nuit : 9 des 15 premières planches Ishihara, ou « colour safe » (AMC14 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Night rating: 9 of the first 15 Ishihara plates, or colour safe (AMC14 MED.B.095). Summary: refer to the official text.",
-          "possibleLimitations": [
-            "VCL"
-          ]
-        },
-        {
-          "medicalClass": "cabinCrew",
-          "disposition": "assess",
-          "summary": "9 des 15 premières planches Ishihara, ou perception des couleurs nécessaires au service (AMC14 MED.C.025). Résumé : se référer au texte officiel.",
-          "summaryEn": "9 of the first 15 Ishihara plates, or perception of colours needed for duties (AMC14 MED.C.025). Summary: refer to the official text.",
-          "possibleLimitations": []
-        }
-      ],
-      "workup": [
-        "Module Couleurs de l'app (planches, CAD)",
-        "Tritan > 2 SN : rechercher une cause acquise"
-      ],
-      "sources": [
-        {
-          "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
-          "reference": "MED.B.075, AMC1/AMC2 MED.B.075"
-        },
-        {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
-          "reference": "ATCO.MED.B.075"
-        },
-        {
-          "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
-          "asOf": "2026-12-08",
-          "verified": true,
-          "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
-          "reference": "ATCO.MED"
-        }
-      ],
-      "icd10": "H53.5"
     }
   ],
   "schedule": [
