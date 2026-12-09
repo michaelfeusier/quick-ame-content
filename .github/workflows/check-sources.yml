@@ -27,6 +27,22 @@ jobs:
         run: |
           python scripts/update_content.py aircrew=/tmp/easa/med.json atco=/tmp/easa/atco.json
           python scripts/medication_index.py
+      - name: Cache des notices AIPS déjà lues
+        uses: actions/cache@v4
+        with:
+          path: /tmp/aips-cache.json
+          key: aips-${{ github.run_id }}
+          restore-keys: aips-
+      - name: Index suisse « conduite et machines » (AIPS, une fois par mois)
+        # Lundi du 1 au 7 du mois, ou lancement manuel. Conditions Refdata acceptées par le propriétaire (2026-12-09).
+        continue-on-error: true
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%d)" -le 07 ]; then
+            python scripts/aips_driving.py --cache /tmp/aips-cache.json \
+              || echo "- Index AIPS : échec, l'index précédent est conservé." >> report.md
+          else
+            echo "Index AIPS : pas cette semaine (mensuel)."
+          fi
       - name: Contrôler les révisions (EASA, EUR-Lex)
         run: |
           mv report.md /tmp/report-content.md
