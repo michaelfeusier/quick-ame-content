@@ -1,7 +1,8 @@
 {
-  "version": "2026.12.18",
-  "publishedAt": "2026-12-09T22:47:28Z",
+  "version": "2026.12.19",
+  "publishedAt": "2026-12-09T23:43:05Z",
   "changelog": [
+    "2026.12.19 : classe 3 (ATCO), l'examen ophtalmologique complet de l'initial comprend la sensibilité aux contrastes et à l'éblouissement (AMC1 ATCO.MED.B.070(b)(9)).",
     "2026.12.18 : index suisse « conduite et machines » plus lisible (nom courant du principe actif, en minuscules) ; sources MED.A.020 et FAA (antihistaminiques sédatifs, 60 h après la diphenhydramine) vérifiées ; codes CIM-10 ajoutés aux fiches « Trouble psychologique » (F99) et « Morphologie » (R29.8).",
     "2026.12.17 : Index suisse « conduite et machines » (AIPS) pour la recherche des médicaments.",
     "2026.12.16 : fiches de tous les systèmes Part-MED. Ajout de génito-urinaire (5), maladies infectieuses (5), obstétrique et gynécologie (3), appareil locomoteur (6), santé mentale et psychologie (8), neurologie (8), système visuel (8), vision des couleurs (1), ORL (5), dermatologie (3) et oncologie (4), classes 1, 2, 3, LAPL et PNC. 115 fiches au total. Codes de limitation contrôlés selon AMC2 MED.B.001 (OSL, OPL, ORL : classe 2 et LAPL ; OML, OCL : classe 1).",
@@ -10230,11 +10231,11 @@
         "asOf": "2026-12-09",
         "verified": true,
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
-        "reference": "ATCO.MED.B.070(a)(1)"
+        "reference": "ATCO.MED.B.070(a)(1) ; AMC1 ATCO.MED.B.070(b)(9)"
       },
-      "why": "Classe 3 : examen ophtalmologique complet à l'initial, puis périodiquement selon la réfraction et la fonction visuelle. Aux revalidations : examen de routine.",
+      "why": "Classe 3 : examen ophtalmologique complet par un spécialiste des yeux (« eye specialist ») à l'initial ; il comprend notamment la sensibilité aux contrastes et à l'éblouissement (AMC1 ATCO.MED.B.070(b)(9)). Puis périodiquement selon la réfraction et la fonction visuelle. Aux revalidations : examen de routine, sans test de contraste.",
       "examEn": "Comprehensive eye examination",
-      "whyEn": "Class 3: comprehensive eye examination at the initial examination, then periodically depending on refraction and visual function. At revalidations: routine examination."
+      "whyEn": "Class 3: comprehensive eye examination by an eye specialist at the initial examination; it includes assessment of contrast and glare sensitivity (AMC1 ATCO.MED.B.070(b)(9)). Then periodically depending on refraction and visual function. At revalidations: routine examination, without a contrast test."
     },
     {
       "id": "orl_c1",
