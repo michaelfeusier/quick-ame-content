@@ -1,0 +1,755 @@
+[
+  {
+    "id": "hta",
+    "title": "Hypertension artérielle",
+    "system": "Cardiovasculaire",
+    "partMedSection": "MED.B.010",
+    "keywords": [
+      "hypertension",
+      "tension",
+      "pression arterielle",
+      "HTA",
+      "antihypertenseur",
+      "blood pressure",
+      "antihypertensive"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "assess",
+        "summary": "Inapte si TA constamment > 160 mmHg systolique ou > 95 mmHg diastolique, avec ou sans traitement. Début d'un traitement : inapte jusqu'à l'absence d'effets secondaires significatifs (classes listées en AMC1 MED.B.010). Résumé : se référer au texte officiel.",
+        "summaryEn": "Unfit if BP consistently exceeds 160 mmHg systolic or 95 mmHg diastolic, with or without treatment. On starting medication: unfit until absence of significant side effects is established (acceptable drug classes in AMC1 MED.B.010). Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "assess",
+        "summary": "Mêmes seuils qu'en classe 1 (MED.B.010(c)) ; début de traitement : inapte jusqu'à l'absence d'effets secondaires significatifs. Résumé : se référer au texte officiel.",
+        "summaryEn": "Same thresholds as Class 1 (MED.B.010(c)); on starting medication: unfit until absence of significant side effects. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "assess",
+        "summary": "Inapte si TA constamment > 160/95 mmHg avec ou sans traitement. Début d'un traitement : inapte temporairement jusqu'à l'absence d'effets secondaires significatifs. Résumé : se référer au texte officiel.",
+        "summaryEn": "Unfit if BP consistently > 160/95 mmHg with or without treatment. On starting medication: temporarily unfit until absence of significant side effects. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Évaluation de l'AME selon MED.B.095. Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "AME assessment (MED.B.095). Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "Mesures répétées",
+      "Recherche d'atteinte d'organe",
+      "Évaluation du risque CV (bouton AGLA)"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.010"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Hypertension",
+    "icd10": "I10"
+  },
+  {
+    "id": "coronaropathie",
+    "title": "Coronaropathie / infarctus",
+    "system": "Cardiovasculaire",
+    "partMedSection": "MED.B.010",
+    "keywords": [
+      "infarctus",
+      "coronaire",
+      "angor",
+      "stent",
+      "pontage",
+      "cardiopathie ischemique",
+      "myocardial infarction",
+      "MI",
+      "coronary",
+      "angina",
+      "CABG",
+      "ischaemic heart disease"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "referral",
+        "summary": "Examen initial avec ischémie, infarctus ou revascularisation : inapte. Coronaropathie symptomatique ou contrôlée par médicaments : inapte. Renouvellement : renvoi à l'évaluateur ; après ≥ 6 mois, ECG d'effort et écho (FEVG ≥ 50 %) satisfaisants : apte avec OML possible. Résumé : se référer au texte officiel.",
+        "summaryEn": "Initial applicants with myocardial ischaemia, MI or revascularisation: unfit. Symptomatic CAD or CAD controlled by medication: unfit. Revalidation: referral to the medical assessor; after ≥ 6 months with satisfactory exercise ECG and echo (LVEF ≥ 50 %), fit with OML may be considered. Summary: refer to the official text.",
+        "possibleLimitations": [
+          "OML"
+        ]
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "assess",
+        "summary": "Asymptomatique après infarctus ou chirurgie : évaluation cardiologique satisfaisante requise, en consultation avec l'évaluateur. Apte avec ORL/OSL possible après ECG d'effort (AMC2 MED.B.010). Résumé : se référer au texte officiel.",
+        "summaryEn": "Asymptomatic after MI or surgery: satisfactory cardiological evaluation required, in consultation with the medical assessor. Fit with ORL/OSL may be considered after exercise ECG (AMC2 MED.B.010). Summary: refer to the official text.",
+        "possibleLimitations": [
+          "ORL",
+          "OSL"
+        ]
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "referral",
+        "summary": "Angor ou coronaropathie symptomatique : inapte. Après un événement ischémique : renvoi à l'autorité ; aptitude envisageable au plus tôt 6 mois après, sur évaluation cardiologique satisfaisante. Résumé : se référer au texte officiel.",
+        "summaryEn": "Angina or symptomatic CAD: unfit. After an ischaemic event: referral to the licensing authority; fitness may be considered no earlier than 6 months after, following satisfactory cardiological evaluation. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Évaluation cardiologique. Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "Cardiological evaluation. Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "Rapport cardiologique",
+      "ECG d'effort",
+      "Échocardiographie",
+      "Bilan lipidique"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.010"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Coronary artery disease / myocardial infarction",
+    "icd10": "I25"
+  },
+  {
+    "id": "fa",
+    "title": "Fibrillation auriculaire",
+    "system": "Cardiovasculaire",
+    "partMedSection": "MED.B.010",
+    "keywords": [
+      "fibrillation",
+      "FA",
+      "arythmie",
+      "anticoagulation",
+      "flutter",
+      "atrial fibrillation",
+      "AF",
+      "arrhythmia"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "referral",
+        "summary": "Renvoi à l'évaluateur. Examen initial : apte seulement pour un épisode unique jugé peu susceptible de récidiver. Renouvellement : apte si évaluation cardiologique satisfaisante et risque d'AVC faible, avec OML après une période d'anticoagulation stable. Résumé : se référer au texte officiel.",
+        "summaryEn": "Referral to the medical assessor. Initial: fit only for a single episode considered unlikely to recur. Revalidation: fit if cardiological evaluation is satisfactory and stroke risk low, with OML after a period of stable anticoagulation. Summary: refer to the official text.",
+        "possibleLimitations": [
+          "OML"
+        ]
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "assess",
+        "summary": "Évaluation cardiologique satisfaisante requise, en consultation avec l'évaluateur. Résumé : se référer au texte officiel.",
+        "summaryEn": "Satisfactory cardiological evaluation required, in consultation with the medical assessor. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "referral",
+        "summary": "Renvoi à l'autorité et évaluation cardiologique. Examen initial : apte seulement pour un épisode unique peu susceptible de récidiver. Renouvellement : apte si risque d'AVC faible et anticoagulation stable. Résumé : se référer au texte officiel.",
+        "summaryEn": "Referral to the licensing authority and cardiological evaluation. Initial: fit only for a single episode unlikely to recur. Revalidation: fit if stroke risk is low and anticoagulation stable. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Évaluation cardiologique. Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "Cardiological evaluation. Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "ECG, Holter",
+      "Échocardiographie",
+      "Fonction thyroïdienne",
+      "Stabilité de l'anticoagulation (INR ou AOD)"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.010"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Atrial fibrillation",
+    "icd10": "I48"
+  },
+  {
+    "id": "diabete_insuline",
+    "title": "Diabète traité par insuline",
+    "system": "Métabolisme et endocrinologie",
+    "partMedSection": "MED.B.025",
+    "keywords": [
+      "diabete",
+      "insuline",
+      "glycemie",
+      "HbA1c",
+      "hypoglycemie",
+      "diabetes",
+      "insulin",
+      "glucose",
+      "hypoglycaemia"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "unfit",
+        "summary": "MED.B.025(b)(1) : diabète nécessitant de l'insuline = inapte. Attention : l'AMC2 MED.B.025 est plus souple et ne mentionne pas l'insuline ; c'est le texte de la règle (MED.B) qui prime. Résumé : se référer au texte officiel.",
+        "summaryEn": "MED.B.025(b)(1): diabetes mellitus requiring insulin shall be assessed as unfit. Note: AMC2 MED.B.025 is looser and does not mention insulin; the implementing rule (MED.B) prevails. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "unfit",
+        "summary": "MED.B.025(b)(1) : diabète nécessitant de l'insuline = inapte (même règle qu'en classe 1). Résumé : se référer au texte officiel.",
+        "summaryEn": "MED.B.025(b)(1): diabetes mellitus requiring insulin: unfit (same rule as Class 1). Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "unfit",
+        "summary": "Diabète sous insuline : inapte. Diabète non insulinodépendant : renvoi à l'autorité ; certains antidiabétiques sont acceptables. Résumé : se référer au texte officiel.",
+        "summaryEn": "Insulin-requiring diabetes: unfit. Non-insulin diabetes: referral to the licensing authority; certain antidiabetic drugs are acceptable. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Voir GM1/GM2 MED.B.095 (diabète de type 2 traité par insuline). Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "See GM1/GM2 MED.B.095 (type 2 diabetes treated with insulin). Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "HbA1c",
+      "Journal glycémique / CGM",
+      "Bilan des complications"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.025"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Insulin-treated diabetes",
+    "icd10": "E10 / E11"
+  },
+  {
+    "id": "epilepsie",
+    "title": "Épilepsie / crise convulsive",
+    "system": "Neurologie",
+    "partMedSection": "MED.B.065",
+    "keywords": [
+      "epilepsie",
+      "crise",
+      "convulsion",
+      "syncope",
+      "EEG",
+      "epilepsy",
+      "seizure"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "referral",
+        "summary": "Épilepsie : inapte, sauf épilepsie sans récidive après 5 ans, ou sans récidive et sans traitement depuis > 10 ans (renvoi à l'évaluateur). Crise unique non fébrile : OML possible après ≥ 10 ans sans récidive ni traitement. Anomalies EEG épileptiformes : inapte. Résumé : se référer au texte officiel.",
+        "summaryEn": "Epilepsy: unfit, except no recurrence after age 5, or no recurrence and off all treatment for > 10 years (referral to the medical assessor). Single afebrile seizure: OML possible after ≥ 10 years without recurrence and off treatment. Epileptiform EEG abnormalities: unfit. Summary: refer to the official text.",
+        "possibleLimitations": [
+          "OML"
+        ]
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "assess",
+        "summary": "Mêmes critères qu'en classe 1, évaluation en consultation avec l'évaluateur. Crise unique non fébrile : apte possible après ≥ 10 ans sans récidive ni traitement (AMC2). Résumé : se référer au texte officiel.",
+        "summaryEn": "Same criteria as Class 1, assessed in consultation with the medical assessor. Single afebrile seizure: fit possible after ≥ 10 years without recurrence and off treatment (AMC2). Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "unfit",
+        "summary": "Un ou plusieurs épisodes convulsifs après 5 ans : inapte. Aptitude envisageable si sans crise et sans traitement depuis ≥ 10 ans, ou cause non récidivante. Résumé : se référer au texte officiel.",
+        "summaryEn": "One or more convulsive episodes after age 5: unfit. Fitness may be considered if seizure-free and off medication for ≥ 10 years, or for a non-recurrent cause. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Évaluation neurologique. Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "Neurological evaluation. Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "Rapport neurologique",
+      "EEG",
+      "Imagerie cérébrale"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.065"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Epilepsy / seizure",
+    "icd10": "G40"
+  },
+  {
+    "id": "depression",
+    "title": "Dépression / traitement antidépresseur",
+    "system": "Santé mentale",
+    "partMedSection": "MED.B.055",
+    "keywords": [
+      "depression",
+      "antidepresseur",
+      "ISRS",
+      "SSRI",
+      "trouble de l'humeur",
+      "antidepressant",
+      "mood disorder"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "referral",
+        "summary": "Trouble de l'humeur établi : inapte. Après rémission complète, évaluation psychiatrique et renvoi à l'évaluateur. Sous traitement d'entretien stable : apte avec OML envisageable ; tout changement de dose ou de molécule relance une période d'inaptitude. Le détail des conditions ISRS n'a pas pu être vérifié. Résumé : se référer au texte officiel.",
+        "summaryEn": "Established mood disorder: unfit. After full recovery, psychiatric evaluation and referral to the medical assessor. Stable on maintenance medication: fit with OML may be considered; any dose or drug change restarts a period of unfitness. SSRI-specific conditions could not be verified. Summary: refer to the official text.",
+        "possibleLimitations": [
+          "OML"
+        ]
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "assess",
+        "summary": "Inapte pendant la maladie. Sous traitement d'entretien stable : apte avec OSL ou OPL envisageable, en consultation avec l'évaluateur ; un changement de traitement relance une période d'inaptitude. Résumé : se référer au texte officiel.",
+        "summaryEn": "Unfit while ill. Stable on maintenance medication: fit with OSL or OPL may be considered, in consultation with the medical assessor; a treatment change restarts a period of unfitness. Summary: refer to the official text.",
+        "possibleLimitations": [
+          "OSL",
+          "OPL"
+        ]
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "unfit",
+        "summary": "Trouble de l'humeur : inapte. Apte avec limitation envisageable une fois stable sous traitement d'entretien. Résumé : se référer au texte officiel.",
+        "summaryEn": "Mood disorder: unfit. Fit with limitation may be considered once stable on maintenance medication. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Évaluation de l'AME, avis spécialisé. Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "AME assessment with specialist opinion. Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "Rapport psychiatrique",
+      "Durée et stabilité du traitement",
+      "PHQ-9"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.055"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Depression / antidepressant treatment",
+    "icd10": "F32 / F33",
+    "national": [
+      {
+        "authority": "UK CAA",
+        "country": "Royaume-Uni",
+        "text": "ISRS acceptés en traitement d'entretien, à dose BNF usuelle : sertraline, citalopram, escitalopram, fluoxétine. IRSN : au cas par cas.",
+        "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
+        "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
+        "date": "mai 2026"
+      },
+      {
+        "authority": "UK CAA",
+        "country": "Royaume-Uni",
+        "text": "Changement de molécule ou de dose : inapte au moins 4 semaines (8 semaines pour la fluoxétine). Arrêt : retour possible au plus tôt 4 semaines après (8 semaines pour la fluoxétine).",
+        "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
+        "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
+        "date": "mai 2026"
+      },
+      {
+        "authority": "UK CAA",
+        "country": "Royaume-Uni",
+        "text": "Classe 1 (et classe 3) : renvoi à l'évaluateur, avis psychiatrique, limitation OML tant que le traitement continue, SIC si suivi ; vol de contrôle (medical flight test) pour toute personne sous antidépresseur. Classe 1 sans OML en général possible 6 mois après l'arrêt. Classe 2 : gérée par l'AME, consultation possible.",
+        "sourceTitle": "UK CAA, Depression, anxiety and related disorders — flow chart v6.0",
+        "url": "https://www.caa.co.uk/media/00lbz5lx/20260513-v60-depression-anxiety-and-related-disorders-flow-chart.pdf",
+        "date": "mai 2026"
+      }
+    ]
+  },
+  {
+    "id": "alcool",
+    "title": "Trouble lié à l'usage d'alcool",
+    "system": "Santé mentale",
+    "partMedSection": "MED.B.055",
+    "keywords": [
+      "alcool",
+      "AUDIT",
+      "dependance",
+      "abus",
+      "CDT",
+      "PEth",
+      "alcohol",
+      "dependence",
+      "misuse"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "unfit",
+        "summary": "Inapte jusqu'à guérison et abstinence, puis évaluation psychiatrique satisfaisante (MED.B.055(c)). Apte envisageable après 2 ans d'abstinence documentée ; au renouvellement, apte plus tôt avec OML possible. Résumé : se référer au texte officiel.",
+        "summaryEn": "Unfit until recovery and freedom from use, then satisfactory psychiatric evaluation (MED.B.055(c)). Fitness may be considered after two years of documented sobriety; at revalidation, earlier fit with OML possible. Summary: refer to the official text.",
+        "possibleLimitations": [
+          "OML"
+        ]
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "unfit",
+        "summary": "Mêmes principes qu'en classe 1 (MED.B.055(c)), évaluation en consultation avec l'évaluateur. Résumé : se référer au texte officiel.",
+        "summaryEn": "Same principles as Class 1 (MED.B.055(c)), assessed in consultation with the medical assessor. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "unfit",
+        "summary": "Inapte jusqu'à abstinence documentée, puis renvoi à l'autorité. Résumé : se référer au texte officiel.",
+        "summaryEn": "Unfit until documented sobriety, then referral to the licensing authority. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Évaluation spécialisée. Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "Specialist evaluation. Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "AUDIT",
+      "Marqueurs biologiques (CDT, PEth)",
+      "Rapport spécialisé"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.055"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Alcohol use disorder",
+    "icd10": "F10"
+  },
+  {
+    "id": "grossesse",
+    "title": "Grossesse",
+    "system": "Obstétrique et gynécologie",
+    "partMedSection": "MED.B.045",
+    "keywords": [
+      "grossesse",
+      "enceinte",
+      "obstetrique",
+      "pregnancy",
+      "pregnant",
+      "obstetrics"
+    ],
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "fitWithLimitation",
+        "summary": "Apte avec OML pendant les 26 premières semaines après revue obstétricale (AMC1 MED.B.045). Reprise après récupération de la fin de grossesse. Résumé : se référer au texte officiel.",
+        "summaryEn": "Fit with OML during the first 26 weeks after obstetric review (AMC1 MED.B.045). Resume after recovery from the end of pregnancy. Summary: refer to the official text.",
+        "possibleLimitations": [
+          "OML"
+        ]
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "assess",
+        "summary": "Peut voler jusqu'à la fin de la 26e semaine si l'AeMC ou l'AME la juge apte (MED.B.045). Résumé : se référer au texte officiel.",
+        "summaryEn": "May fly until the end of the 26th week only if the AeMC or AME considers her fit (MED.B.045). Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "fitWithLimitation",
+        "summary": "Validité limitée à la fin de la 34e semaine de grossesse. Résumé : se référer au texte officiel.",
+        "summaryEn": "Validity limited to the end of the 34th week of pregnancy. Summary: refer to the official text.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "fit",
+        "summary": "Évaluation de l'AME. Brouillon à valider par un AME contre le texte officiel.",
+        "possibleLimitations": [],
+        "summaryEn": "AME assessment. Draft — to be checked by an AME against the official text."
+      }
+    ],
+    "workup": [
+      "Rapport obstétrical"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.045"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+        "reference": "ATCO.MED.B"
+      },
+      {
+        "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED), EUR-Lex",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "url": "https://eur-lex.europa.eu/eli/reg/2015/340/oj/eng",
+        "reference": "ATCO.MED"
+      }
+    ],
+    "titleEn": "Pregnancy",
+    "icd10": "Z33"
+  },
+  {
+    "id": "chirurgie_oculaire",
+    "title": "Chirurgie oculaire (réfractive, cataracte, rétine, glaucome)",
+    "titleEn": "Eye surgery",
+    "system": "Système visuel",
+    "partMedSection": "MED.B.070",
+    "keywords": [
+      "chirurgie oculaire",
+      "chirurgie refractive",
+      "LASIK",
+      "PRK",
+      "SMILE",
+      "cataracte",
+      "implant",
+      "rétine",
+      "retine",
+      "glaucome",
+      "eye surgery",
+      "refractive surgery",
+      "cataract",
+      "glaucoma"
+    ],
+    "icd10": "Z96.1 (implant) / Z98.8",
+    "guidance": [
+      {
+        "medicalClass": "class1",
+        "disposition": "assess",
+        "summary": "Réfractive : aptitude envisageable si réfraction stable (variation diurne < 0,75 D), pas de complication, sensibilité à l'éblouissement normale, sensibilité aux contrastes mésopique non altérée, évaluation par un ophtalmologue. Cataracte (implant) : aptitude une fois la récupération complète et les exigences visuelles remplies ; implants monofocaux, sans atteinte de la vision des couleurs ni nocturne. Rétine et glaucome : inapte ; aptitude envisageable 6 mois après, ou plus tôt si récupération complète ; suivi ophtalmologique. Résumé : se référer au texte officiel.",
+        "summaryEn": "See AMC1 MED.B.070(i).",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class2",
+        "disposition": "assess",
+        "summary": "Examen ophtalmologique après toute chirurgie. Réfractive : aptitude envisageable si réfraction stable, pas de complication et pas d'augmentation de la sensibilité à l'éblouissement. Cataracte, rétine, glaucome : aptitude une fois la récupération complète et les exigences visuelles remplies. Résumé : se référer au texte officiel.",
+        "summaryEn": "See AMC2 MED.B.070(e).",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "class3",
+        "disposition": "assess",
+        "summary": "Chirurgie oculaire : examen ophtalmologique ; cas douteux renvoyés à un ophtalmologue. Réfractive : sensibilité aux contrastes mésopique non altérée parmi les conditions (AMC1 ATCO.MED.B.070). Résumé : se référer au texte officiel.",
+        "summaryEn": "See AMC1 ATCO.MED.B.070.",
+        "possibleLimitations": []
+      },
+      {
+        "medicalClass": "lapl",
+        "disposition": "assess",
+        "summary": "Évaluation de l'AME. Brouillon à valider par un AME contre le texte officiel.",
+        "summaryEn": "AME assessment. Draft — to be checked by an AME against the official text.",
+        "possibleLimitations": []
+      }
+    ],
+    "workup": [
+      "Rapport du chirurgien ophtalmologue",
+      "Réfraction (stabilité), acuités",
+      "Éblouissement et sensibilité aux contrastes mésopique (réfractive)"
+    ],
+    "sources": [
+      {
+        "title": "EASA Easy Access Rules for Aircrew (AMC1 et AMC2 MED.B.070), XML du 19.11.2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "reference": "AMC1 MED.B.070(i), AMC2 MED.B.070(e)",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no"
+      },
+      {
+        "title": "EASA Easy Access Rules for ATCOs (AMC1 ATCO.MED.B.070), XML du 26.11.2026",
+        "asOf": "2026-12-08",
+        "verified": true,
+        "reference": "AMC1 ATCO.MED.B.070"
+      }
+    ],
+    "national": [
+      {
+        "authority": "UK CAA",
+        "country": "Royaume-Uni",
+        "text": "Laser de surface (PRK, LASEK…) : en général pas avant 8 semaines si simple ; classes 1 et 3 : bilan par un ophtalmologue aéronautique au moins 1 semaine après le contrôle du chirurgien. LASIK / SMILE : pas de délai minimal, rapport du chirurgien en général pas avant 3 à 4 semaines.",
+        "sourceTitle": "UK CAA, Guidance following eye surgery (page AME)",
+        "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/visual/guidance-following-eye-surgery/",
+        "date": "consulté le 2026-12-08"
+      },
+      {
+        "authority": "UK CAA",
+        "country": "Royaume-Uni",
+        "text": "Cataracte : inapte au moins 6 semaines ; classes 1 et 3 : mesure de la sensibilité aux contrastes de l'œil opéré en lumière normale et faible, avec test d'éblouissement ; classe 2 : plus de collyre.",
+        "sourceTitle": "UK CAA, Guidance following eye surgery (page AME)",
+        "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/visual/guidance-following-eye-surgery/",
+        "date": "consulté le 2026-12-08"
+      },
+      {
+        "authority": "UK CAA",
+        "country": "Royaume-Uni",
+        "text": "Glaucome : trabéculectomie ou dispositif externe environ 3 mois ; stent 6 semaines ; trabéculoplastie laser 1 semaine. Rétine : rapport du chirurgien à 3 mois. Cross-linking : rapport à 2 mois, réévaluation à 3 mois. Kératoplastie conductive : 3 mois.",
+        "sourceTitle": "UK CAA, Guidance following eye surgery (page AME)",
+        "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/visual/guidance-following-eye-surgery/",
+        "date": "consulté le 2026-12-08"
+      }
+    ]
+  }
+]
