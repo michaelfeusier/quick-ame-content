@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28",
+  "version": "2026.12.29",
   "publishedAt": "2026-12-10",
   "changelog": [
     "2026.12.25 : version 1.0 de Quick AME. Contenu de référence EASA (Part-MED, Part-ARA.MED, ATCO.MED) avec ses sources et ses dates, rappels d'examens par classe et par âge, médicaments et liens officiels."
@@ -9001,7 +9001,7 @@
         }
       ],
       "workup": [
-        "Module Couleurs de l'app (planches, CAD)",
+        "Planches d'Ishihara, CAD ou anomaloscope",
         "Tritan > 2 SN : rechercher une cause acquise"
       ],
       "sources": [
