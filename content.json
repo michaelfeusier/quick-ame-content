@@ -75,13 +75,13 @@
       "id": "MED.B.075",
       "title": "Vision des couleurs",
       "kind": "IR/AMC",
-      "summaryFr": "Ishihara 24 planches : 15 premières sans erreur. Échec : anomaloscope (point milieu 38–42, plage ≤ 4) ou CAD (< 6 SU deutan, < 12 SU protan). Classe 1 : renvoi si échec ; classe 2 : VCL.",
+      "summaryFr": "Ishihara 24 planches : 15 premières, dans un ordre aléatoire, sans erreur. Échec : anomaloscope (Nagel ou équivalent), réussi si l'égalisation est trichromatique et la plage d'égalisation de 4 unités d'échelle ou moins, ou si le quotient d'anomalie est acceptable ; ou lanterne (Spectrolux, Beynes, Holmes-Wright), réussie sans erreur ; ou CAD, réussi sous 6 unités SN (standard normal) en deutan et sous 12 unités SN en protan (AMC1/AMC2 MED.B.075(c)). Classe 1 : renvoi à l'AMS si échec à l'Ishihara ; classe 2 : de jour seulement si perception insatisfaisante (MED.B.075(b)).",
       "source": {
-        "title": "UK CAA, Colour vision GM",
-        "asOf": "2026-12-08",
+        "title": "EASA Easy Access Rules for Aircrew",
+        "asOf": "2026-12-10",
         "verified": true,
-        "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/visual/colour-vision-guidance-material-gm/",
-        "reference": "MED.B.075"
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "reference": "MED.B.075, AMC1 et AMC2 MED.B.075"
       }
     },
     {
