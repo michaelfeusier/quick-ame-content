@@ -36,7 +36,15 @@ def fedlex_marker(eli):
         m += " (abrogé le " + rows[0]["end"]["value"][:10] + ")"
     return m
 
+def bazl_marker(html):
+    """Page OFAC : la liste des PDF publiés (noms de fichiers, qui portent la date ou la révision)."""
+    names = sorted({urllib.parse.unquote(h.rsplit("/", 1)[-1])
+                    for h in re.findall(r'href="([^"]+\.pdf)[^"]*"', html)})
+    return " | ".join(names) if names else "(aucun PDF)"
+
 def marker(src, html):
+    if src["kind"] == "bazl-page":
+        return bazl_marker(html)
     if src["kind"] == "easa-ear":
         m = re.search(r"Revision from\s+((?:%s)\s+\d{4})" % MONTHS, html)
         return m.group(1) if m else None
@@ -51,10 +59,21 @@ def main(path="sources.json", report="report.md"):
     for src in data["sources"]:
         if src.get("manual"):
             continue
-        try:
-            m = fedlex_marker(src["eli"]) if src["kind"] == "fedlex" else marker(src, fetch(src["url"]))
-        except Exception as e:  # réseau, blocage, etc.
-            errors.append(f"- {src['title']} : erreur de lecture ({e})")
+        m, tried = None, []
+        for url in [src["url"], *src.get("fallbackPages", [])]:
+            try:
+                m = fedlex_marker(src["eli"]) if src["kind"] == "fedlex" else marker(src, fetch(url))
+            except Exception as e:  # réseau, blocage, page déplacée…
+                tried.append(f"{url} ({e})")
+                continue
+            if m is not None:
+                break
+            tried.append(f"{url} (repère introuvable)")
+        if m is not None and tried:
+            errors.append(f"- {src['title']} : page principale indisponible, page de secours utilisée. Essais : "
+                          + " ; ".join(tried))
+        if m is None and tried and len(tried) == 1 + len(src.get("fallbackPages", [])) and "repère" not in tried[-1]:
+            errors.append(f"- {src['title']} : erreur de lecture (" + " ; ".join(tried) + ")")
             continue
         if m is None:
             errors.append(f"- {src['title']} : repère de révision introuvable, vérifier à la main : {src['url']}")
@@ -71,7 +90,8 @@ def main(path="sources.json", report="report.md"):
                   "Pour une base légale suisse (Fedlex) : télécharger la nouvelle version PDF FR et DE "
                   "et l'importer dans la Bibliothèque de l'app (AppMedCab, Content/Library)."]
     if errors:
-        lines += ["", "## Contrôles impossibles", *errors]
+        lines += ["", "## ⚠️ ALERTE : contrôles impossibles ou sources déplacées", *errors,
+                  "", "Rien n'est perdu : l'app garde le contenu précédent. Demande à Claude de retrouver la source."]
     open(report, "w", encoding="utf-8").write("\n".join(lines))
     print("\n".join(lines) or "Aucun changement.")
 
