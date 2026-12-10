@@ -1,13 +1,20 @@
-"""Liste OFAC des experts médicaux (« Liste Medizinische Fachexperten ») → content.json["experts"].
+"""Liste OFAC des experts médicaux (« Liste Medizinische Fachexperten ») : lien et date seulement.
+
+Le dépôt public ne reproduit PAS la liste (mentions légales d'admin.ch : reproduction soumise à
+autorisation écrite ; décision du 10.12.2026, en attendant l'accord de l'AMS). content.json["experts"]
+garde seulement le lien vers le PDF de l'OFAC, sa date « Stand », les pages OFAC et le contact de l'AMS,
+avec "entries": [] ; l'app publique affiche ce lien.
+La liste complète (noms, adresses, téléphones) s'écrit seulement en local avec --out, pour la version
+personnelle (fichier privé, jamais publié ici).
 
 - Cherche le PDF le plus récent sur les pages de l'OFAC (plusieurs pages et langues : si l'une
   disparaît, on essaie les autres), puis l'adresse déjà connue en dernier recours.
 - Lit le tableau (Ort, Name Vorname, Adresse, Telefon) par la position des mots, sans IA.
 - Contrôle le résultat : en cas de doute (aucune source, liste vide, chute du nombre d'experts,
   experts sans téléphone), la liste précédente est conservée et une ALERTE est écrite dans report.md.
-- Si la liste change, incrémente la version de content.json et note le changement.
+- Si le lien ou la date change, incrémente la version de content.json et note le changement.
 
-Usage : python ofac_experts.py [--pdf fichier.pdf] [--dry-run]
+Usage : python ofac_experts.py [--pdf fichier.pdf] [--dry-run] [--out liste-complete.json]
 """
 import datetime, json, re, sys, tempfile, urllib.parse, urllib.request
 
@@ -196,6 +203,7 @@ def bump(content, note):
 def main(argv):
     dry = "--dry-run" in argv
     pdf_arg = argv[argv.index("--pdf") + 1] if "--pdf" in argv else None
+    out_arg = argv[argv.index("--out") + 1] if "--out" in argv else None
     content = json.load(open("content.json", encoding="utf-8"))
     old = content.get("experts")
     report = []
@@ -231,7 +239,12 @@ def main(argv):
                        f"Source lue : {url}", *[f"- {p}" for p in problems + parsed["warnings"]],
                        "La liste précédente est conservée. À relire avec Claude."]
         else:
-            same = old and [ {k: v for k, v in e.items()} for e in old["entries"]] == new["entries"] and old.get("stand") == new["stand"]
+            if out_arg:  # liste complète : fichier local pour la version personnelle, jamais dans ce dépôt
+                json.dump(new, open(out_arg, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                print(f"Liste complète écrite dans {out_arg} ({len(new['entries'])} experts).")
+            n_experts = len(new["entries"])
+            new = {**new, "entries": []}  # public : lien et date seulement
+            same = old and not old.get("entries") and old.get("stand") == new["stand"] and old.get("sourceURL") == url
             if parsed["warnings"]:
                 report += ["## Liste OFAC des experts : avertissements", *[f"- {w}" for w in parsed["warnings"]]]
             if errors:
@@ -240,12 +253,13 @@ def main(argv):
             if same:
                 old["checkedAt"] = new["checkedAt"]
                 old["sourceURL"] = url
-                print(f"Liste OFAC des experts inchangée ({len(new['entries'])} experts, état {new['stand']}).")
+                print(f"Liste OFAC des experts inchangée ({n_experts} experts, état {new['stand']}).")
             else:
                 content["experts"] = new
-                bump(content, f"liste OFAC des experts médicaux mise à jour (état {new['stand']}, {len(new['entries'])} experts).")
-                report += ["## Liste OFAC des experts mise à jour",
-                           f"- État {old and old.get('stand')} → **{new['stand']}**, {len(new['entries'])} experts.",
+                bump(content, f"lien vers la liste OFAC des experts médicaux mis à jour (état {new['stand']}).")
+                report += ["## Liste OFAC des experts : nouvelle version publiée par l'OFAC",
+                           f"- État {old and old.get('stand')} → **{new['stand']}**, {n_experts} experts (lien seulement dans l'app publique).",
+                           "- Version personnelle : relancer en local avec --out pour rafraîchir la liste complète.",
                            f"- Source : {url}"]
     if report:
         print("\n".join(report))

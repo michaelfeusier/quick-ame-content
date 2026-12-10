@@ -42,8 +42,8 @@ jobs:
           cat /tmp/report-fetch.md >> report.md
           python scripts/medication_index.py
       - name: Liste OFAC des experts médicaux (une fois par mois)
-        # Lundi du 1 au 7 du mois, ou lancement manuel. En cas de problème : ALERTE dans report.md,
-        # la liste précédente reste dans l'app.
+        # Lien et date seulement : la liste n'est jamais publiée ici (autorisation écrite requise, 10.12.2026).
+        # Lundi du 1 au 7 du mois, ou lancement manuel. En cas de problème : ALERTE dans report.md.
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%d)" -le 07 ]; then
             pip install pdfplumber
