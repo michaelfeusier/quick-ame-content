@@ -1,23 +1,8 @@
 {
-  "version": "2026.12.24",
+  "version": "2026.12.25",
   "publishedAt": "2026-12-10",
   "changelog": [
-    "2026.12.24 : MED.B.075 résumé selon le texte EASA (anomaloscope : égalisation trichromatique, plage de 4 unités d'échelle ou moins, ou quotient d'anomalie acceptable ; lanterne ; CAD en unités SN) ; rappels de classe 1 initiale : évaluation complète de la santé mentale et dépistage des drogues et de l'alcool (MED.B.055(a) et (b)).",
-    "2026.12.23 : annuaire des experts médicaux remplacé par un lien vers la liste officielle de l'OFAC (reproduction soumise à autorisation, en attendant l'accord de l'AMS) ; contact de l'AMS inchangé.",
-    "2026.12.22 : rappels HEMS monopilote dès 60 ans (bilan CV étendu, EFR et SAOS, ophtalmo complet et couleurs chaque année, ORL) ; fiche MED.B.080 alignée sur le texte EASA (audiométrie annuelle dès 60 ans, IR ou BIR). Audiométrie : passage au rythme de 2 ans dès 40 ans (classes 1, 2 IR/BIR et 3) ; lien OFAC des AME corrigé.",
-    "2026.12.21 : annuaire OFAC des experts médicaux (33 experts, état 10.11.2026, appel et e-mail en un geste quand l'OFAC publie l'adresse), mis à jour chaque mois ; texte officiel Part-ARA, sous-partie MED (ARA.MED, 42 paragraphes, EAR Aircrew du 19.11.2026).",
-    "2026.12.20 : « évaluateur de l'autorité » (medical assessor) est désormais écrit « AMS » dans les résumés ; les citations EASA restent en anglais, telles quelles.",
-    "2026.12.19 : classe 3 (ATCO), l'examen ophtalmologique complet de l'initial comprend la sensibilité aux contrastes et à l'éblouissement (AMC1 ATCO.MED.B.070(b)(9)).",
-    "2026.12.18 : index suisse « conduite et machines » plus lisible (nom courant du principe actif, en minuscules) ; sources MED.A.020 et FAA (antihistaminiques sédatifs, 60 h après la diphenhydramine) vérifiées ; codes CIM-10 ajoutés aux fiches « Trouble psychologique » (F99) et « Morphologie » (R29.8).",
-    "2026.12.17 : Index suisse « conduite et machines » (AIPS) pour la recherche des médicaments.",
-    "2026.12.16 : fiches de tous les systèmes Part-MED. Ajout de génito-urinaire (5), maladies infectieuses (5), obstétrique et gynécologie (3), appareil locomoteur (6), santé mentale et psychologie (8), neurologie (8), système visuel (8), vision des couleurs (1), ORL (5), dermatologie (3) et oncologie (4), classes 1, 2, 3, LAPL et PNC. 115 fiches au total. Codes de limitation contrôlés selon AMC2 MED.B.001 (OSL, OPL, ORL : classe 2 et LAPL ; OML, OCL : classe 1).",
-    "2026.12.15 : fiches cardiovasculaires (26), digestives (7), métaboliques et endocriniennes (8), hématologiques (7), classes 1, 2, 3, LAPL et PNC.",
-    "Respiratoire complet : 11 fiches (asthme, BPCO, inflammation, sarcoïdose, pneumothorax spontané et traumatique, chirurgie thoracique, pneumonectomie, transplantation, fonction pulmonaire, SAOS), classes 1, 2, 3, LAPL et PNC. Autres systèmes retirés en attendant leur rédaction.",
-    "2026.12.13 : personnel de cabine (MED.C) : ECG, urine, yeux, audiométrie, tympanométrie et vision des couleurs.",
-    "2026.12.12 : versions anglaises des rappels d'examens (interface EN et DE).",
-    "2026.12.11 : ajout ECG classe 3, bilan cardiovasculaire étendu dès 65 ans (classes 1 et 3), évaluation du risque cardiovasculaire dès 40 ans (classes 1 et 2), spirométrie, ophtalmologie et ORL complets à l'initial classe 1, ophtalmologie initiale, lipides et tonométrie en classe 3.",
-    "2026.12.10 : ECG de repos avec les intervalles officiels MED.B.010(a)(1) (classe 1 et classe 2 séparées).",
-    "Codes CIM-10 ajoutés aux fiches diagnostic."
+    "2026.12.25 : version 1.0 de Quick AME. Contenu de référence EASA (Part-MED, Part-ARA.MED, ATCO.MED) avec ses sources et ses dates, rappels d'examens par classe et par âge, médicaments et liens officiels."
   ],
   "regulations": [
     {
