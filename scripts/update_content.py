@@ -16,7 +16,15 @@ TITLES = {
     "atco": ("EASA Easy Access Rules for ATCOs — ATCO.MED",
              "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification"),
 }
-KEEP = ("code", "title", "kind", "parent", "regulatorySource", "applicabilityDate", "text")
+# Page « Easy Access Rules » en ligne (bouton « Voir sur EASA » ; lien direct = page + « ?erules-id=<id>#<id> »).
+# L'adresse ATCO porte le mois de la révision : à contrôler à chaque nouvelle publication.
+ONLINE = "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/"
+ONLINE_URLS = {
+    "aircrew": ONLINE + "easy-access-rules-aircrew-regulation-eu-no-11782011",
+    "ara": ONLINE + "easy-access-rules-aircrew-regulation-eu-no-11782011",
+    "atco": ONLINE + "easy-access-rules-atco-revision-november-2026",
+}
+KEEP = ("code", "title", "kind", "parent", "regulatorySource", "applicabilityDate", "erulesId", "text")
 
 def sha(text):
     return hashlib.sha256(text.encode()).hexdigest()
@@ -51,7 +59,8 @@ def main(args):
             report.append(f"- **{TITLES[key][0]}** : texte officiel importé ({len(new['paragraphs'])} paragraphes, "
                           f"publication {new['pubTime'][:10]}).")
         official[key] = {
-            "title": TITLES[key][0], "url": TITLES[key][1], "pubTime": new["pubTime"],
+            "title": TITLES[key][0], "url": TITLES[key][1],
+            "onlineURL": (old or {}).get("onlineURL") or ONLINE_URLS[key], "pubTime": new["pubTime"],
             "paragraphs": [{k: p.get(k) for k in KEEP} for p in new["paragraphs"]],
         }
     if not report:
@@ -76,6 +85,7 @@ def main(args):
                                    + (f" ; {len(flagged)} fiche(s) à revoir." if flagged else "."))
     json.dump(content, open("content.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     lines = ["## Texte officiel EASA mis à jour", *report]
+    lines += ["", "Contrôler que les pages « Voir sur EASA » (onlineURL dans content.json) ouvrent la nouvelle édition, surtout ATCO."]
     if flagged:
         lines += ["", "## Fiches signalées « à revoir » dans l'app", *flagged,
                   "", "Demande à Claude de corriger ces résumés à partir du nouveau texte."]
