@@ -1,7 +1,8 @@
 {
-  "version": "2026.12.21",
-  "publishedAt": "2026-12-10",
+  "version": "2026.12.22",
+  "publishedAt": "2026-12-10T09:00:00Z",
   "changelog": [
+    "2026.12.22 : rappels HEMS monopilote dès 60 ans (bilan CV étendu, EFR et SAOS, ophtalmo complet et couleurs chaque année, ORL) ; fiche MED.B.080 alignée sur le texte EASA (audiométrie annuelle dès 60 ans, IR ou BIR). Audiométrie : passage au rythme de 2 ans dès 40 ans (classes 1, 2 IR/BIR et 3) ; lien OFAC des AME corrigé.",
     "2026.12.21 : annuaire OFAC des experts médicaux (33 experts, état 10.11.2026, appel et e-mail en un geste quand l'OFAC publie l'adresse), mis à jour chaque mois ; texte officiel Part-ARA, sous-partie MED (ARA.MED, 42 paragraphes, EAR Aircrew du 19.11.2026).",
     "2026.12.20 : « évaluateur de l'autorité » (medical assessor) est désormais écrit « AMS » dans les résumés ; les citations EASA restent en anglais, telles quelles.",
     "2026.12.19 : classe 3 (ATCO), l'examen ophtalmologique complet de l'initial comprend la sensibilité aux contrastes et à l'éblouissement (AMC1 ATCO.MED.B.070(b)(9)).",
@@ -86,13 +87,13 @@
       "id": "MED.B.080",
       "title": "Oto-rhino-laryngologie (audition)",
       "kind": "IR/AMC",
-      "summaryFr": "Audiométrie tonale en classe 1 et en classe 2 avec IR : initial, tous les 5 ans jusqu'à 40 ans, puis tous les 2 ans. Initial : ≤ 35 dB à 500/1000/2000 Hz, ≤ 50 dB à 3000 Hz, chaque oreille.",
+      "summaryFr": "Audition testée à chaque examen. Audiométrie tonale en classe 1, et en classe 2 si une IR ou une BIR est ajoutée : à l'initial, tous les 5 ans jusqu'à 40 ans, tous les 2 ans jusqu'à 60 ans, puis chaque année. Initial : ≤ 35 dB à 500, 1000 et 2000 Hz, ≤ 50 dB à 3000 Hz, chaque oreille ; au-delà, en revalidation ou renouvellement, démontrer une audition fonctionnelle satisfaisante. Examen ORL complet à l'initial de la classe 1 (HEMS monopilote : après 60 ans).",
       "source": {
-        "title": "UK CAA, ORL GM",
-        "asOf": "2026-12-08",
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
         "verified": true,
-        "url": "https://www.caa.co.uk/aeromedical-examiners/medical-standards/pilots/medical-conditions/otorhinolaryngology/otorhinolaryngology-guidance-material-gm/",
-        "reference": "MED.B.080"
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.080(a)"
       }
     },
     {
@@ -9722,7 +9723,7 @@
       "atInitial": true,
       "intervals": [
         {
-          "untilAge": 40,
+          "untilAge": 39,
           "everyYears": 5
         },
         {
@@ -9840,7 +9841,7 @@
       "atInitial": true,
       "intervals": [
         {
-          "untilAge": 40,
+          "untilAge": 39,
           "everyYears": 4
         },
         {
@@ -10444,6 +10445,161 @@
       "why": "Personnel de cabine : à l'examen initial ; 9 des 15 premières planches d'Ishihara (édition 24 planches), ou perception démontrée des couleurs utiles au service.",
       "examEn": "Colour vision (Ishihara)",
       "whyEn": "Cabin crew: at the initial examination; 9 of the first 15 plates of the 24-plate Ishihara, or demonstrated perception of the colours required for duty."
+    },
+    {
+      "id": "cv_etendu_hems",
+      "exam": "Bilan cardiovasculaire étendu (HEMS monopilote)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 59,
+          "everyYears": -1
+        },
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [
+        60
+      ],
+      "requiresActivity": "singlePilotHEMS",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.010(a)(3) ; AMC1 MED.B.010(b)(2)(iii)"
+      },
+      "why": "Monopilote HEMS : à la première revalidation ou au premier renouvellement après 60 ans, puis selon l'évaluation des facteurs de risque. Contenu minimal : ECG de repos et d'effort, lipides, HbA1c, échocardiographie, doppler carotidien (AMC1 MED.B.010(b)(2)(iii)).",
+      "examEn": "Extended cardiovascular assessment (single-pilot HEMS)",
+      "whyEn": "Single-pilot HEMS: at the first revalidation or renewal examination after age 60, then subject to a cardiovascular risk factor assessment. Minimum content: resting and exercise ECG, serum lipids, HbA1c, echocardiography, carotid Doppler (AMC1 MED.B.010(b)(2)(iii))."
+    },
+    {
+      "id": "efr_saos_hems",
+      "exam": "Spirométrie et dépistage du SAOS (HEMS monopilote)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 59,
+          "everyYears": -1
+        },
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [
+        60
+      ],
+      "requiresActivity": "singlePilotHEMS",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.015(ba)"
+      },
+      "why": "Monopilote HEMS : épreuves fonctionnelles respiratoires et dépistage du syndrome d'apnées obstructives du sommeil à la première revalidation ou au premier renouvellement après 60 ans.",
+      "examEn": "Pulmonary function tests and OSA screening (single-pilot HEMS)",
+      "whyEn": "Single-pilot HEMS: pulmonary function tests and obstructive sleep apnoea screening at the first revalidation or renewal examination after age 60."
+    },
+    {
+      "id": "ophtalmo_hems",
+      "exam": "Examen ophtalmologique complet (HEMS monopilote)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 59,
+          "everyYears": -1
+        },
+        {
+          "everyYears": 1
+        }
+      ],
+      "firstExamAfterAges": [
+        60
+      ],
+      "requiresActivity": "singlePilotHEMS",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.070(a)(1)(iii)"
+      },
+      "why": "Monopilote HEMS : examen ophtalmologique complet à la première revalidation ou au premier renouvellement après 60 ans, puis chaque année.",
+      "examEn": "Comprehensive eye examination (single-pilot HEMS)",
+      "whyEn": "Single-pilot HEMS: comprehensive eye examination at the first revalidation or renewal examination after age 60, then every year."
+    },
+    {
+      "id": "couleurs_hems",
+      "exam": "Vision des couleurs (HEMS monopilote)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 59,
+          "everyYears": -1
+        },
+        {
+          "everyYears": 1
+        }
+      ],
+      "firstExamAfterAges": [
+        60
+      ],
+      "requiresActivity": "singlePilotHEMS",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.075(b)(1)"
+      },
+      "why": "Monopilote HEMS : évaluation de la vision des couleurs à la première revalidation ou au premier renouvellement après 60 ans, puis chaque année.",
+      "examEn": "Colour vision assessment (single-pilot HEMS)",
+      "whyEn": "Single-pilot HEMS: colour vision assessment at the first revalidation or renewal examination after age 60, then every year."
+    },
+    {
+      "id": "orl_hems",
+      "exam": "Examen ORL complet (HEMS monopilote)",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": false,
+      "intervals": [
+        {
+          "untilAge": 59,
+          "everyYears": -1
+        },
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [
+        60
+      ],
+      "requiresActivity": "singlePilotHEMS",
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.080(a)(3)"
+      },
+      "why": "Monopilote HEMS : examen ORL complet à la première revalidation ou au premier renouvellement après 60 ans.",
+      "examEn": "Comprehensive ENT examination (single-pilot HEMS)",
+      "whyEn": "Single-pilot HEMS: comprehensive ENT examination at the first revalidation or renewal examination after age 60."
     }
   ],
   "medications": [
@@ -10767,7 +10923,7 @@
       "id": "ofac_ame",
       "title": "OFAC — médecins-conseils (AME)",
       "description": "Liste des AME, contacts de la section médicale.",
-      "url": "https://www.bazl.admin.ch/en/aeromedical-examiners-ame",
+      "url": "https://www.bazl.admin.ch/fr/aemc-ame-fr",
       "shortTitle": "OFAC · AME",
       "icon": "building.columns"
     },
