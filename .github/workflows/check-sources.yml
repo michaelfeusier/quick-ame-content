@@ -14,6 +14,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install cryptography
+      - name: Mémoriser le contenu de départ
+        # Sert à reporter les parties générées si main change pendant la mise à jour (voir Publier).
+        run: cp content.json /tmp/base-content.json
       - name: Télécharger les XML EASA (avec sources de secours)
         # Un échec ne bloque pas la suite : fetch_easa.py écrit une ALERTE dans report.md
         # et le texte officiel précédent reste dans l'app.
@@ -49,7 +52,7 @@ jobs:
             echo "Liste des experts : pas cette semaine (mensuel)."
           fi
       - name: Cache des notices AIPS déjà lues
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: /tmp/aips-cache.json
           key: aips-${{ github.run_id }}
@@ -74,15 +77,43 @@ jobs:
         env:
           CONTENT_SIGNING_KEY: ${{ secrets.CONTENT_SIGNING_KEY }}
         run: git diff --quiet content.json || python scripts/sign.py
+      - name: Enregistrer le cache AIPS (même en cas d'échec plus loin)
+        if: ${{ always() }}
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/aips-cache.json
+          key: aips-${{ github.run_id }}
       - name: Publier
+        # Si main a changé pendant la mise à jour (push refusé), on repart de main et on y reporte
+        # les parties générées (rebase_generated.py), puis on signe à nouveau. Trois essais.
+        env:
+          CONTENT_SIGNING_KEY: ${{ secrets.CONTENT_SIGNING_KEY }}
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add content.json sources.json manifest.json 2>/dev/null || git add content.json sources.json
-          git diff --cached --quiet || { git commit -m "Mise à jour hebdomadaire des sources officielles"; git push; }
+          cp content.json /tmp/gen-content.json
+          cp sources.json /tmp/gen-sources.json
+          for attempt in 1 2 3; do
+            git add content.json sources.json manifest.json 2>/dev/null || git add content.json sources.json
+            if git diff --cached --quiet; then echo "Rien à publier."; exit 0; fi
+            git commit -q -m "Mise à jour hebdomadaire des sources officielles"
+            if git push; then exit 0; fi
+            echo "Push refusé (main a changé) : report des parties générées sur main, essai $attempt."
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python scripts/rebase_generated.py /tmp/base-content.json /tmp/gen-content.json /tmp/gen-sources.json
+            git diff --quiet content.json || python scripts/sign.py
+          done
+          printf '\n## ⚠️ ALERTE : publication impossible\nLe push vers main a été refusé trois fois. Relancer le workflow.\n' >> /tmp/report.md
+          exit 1
       - name: Alerte
+        if: ${{ always() }}
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
+          if [ "${{ job.status }}" != "success" ]; then
+            printf '\n## ⚠️ ALERTE : la mise à jour a échoué\nVoir le journal : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\nLe contenu publié reste celui d'"'"'avant.\n' >> /tmp/report.md
+          fi
           if [ -s /tmp/report.md ] && grep -q '[^[:space:]]' /tmp/report.md; then
             if grep -q "ALERTE" /tmp/report.md; then
               title="⚠️ ALERTE Quick AME : une source officielle est introuvable ou a changé de place ($(date +%Y-%m-%d))"
