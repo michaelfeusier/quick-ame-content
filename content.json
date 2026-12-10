@@ -1,7 +1,8 @@
 {
-  "version": "2026.12.19",
-  "publishedAt": "2026-12-09T23:43:05Z",
+  "version": "2026.12.20",
+  "publishedAt": "2026-12-10T08:10:00Z",
   "changelog": [
+    "2026.12.20 : « évaluateur de l'autorité » (medical assessor) est désormais écrit « AMS » dans les résumés ; les citations EASA restent en anglais, telles quelles.",
     "2026.12.19 : classe 3 (ATCO), l'examen ophtalmologique complet de l'initial comprend la sensibilité aux contrastes et à l'éblouissement (AMC1 ATCO.MED.B.070(b)(9)).",
     "2026.12.18 : index suisse « conduite et machines » plus lisible (nom courant du principe actif, en minuscules) ; sources MED.A.020 et FAA (antihistaminiques sédatifs, 60 h après la diphenhydramine) vérifiées ; codes CIM-10 ajoutés aux fiches « Trouble psychologique » (F99) et « Morphologie » (R29.8).",
     "2026.12.17 : Index suisse « conduite et machines » (AIPS) pour la recherche des médicaments.",
@@ -45,7 +46,7 @@
       "id": "MED.B.001",
       "title": "Limitations des certificats médicaux",
       "kind": "IR",
-      "summaryFr": "Classe 1 hors normes : renvoi au medical assessor. Seul le medical assessor impose ou lève une OML. Codes de limitation dans AMC2 MED.B.001.",
+      "summaryFr": "Classe 1 hors normes : renvoi à l'AMS. Seul l'AMS impose ou lève une OML. Codes de limitation dans AMC2 MED.B.001.",
       "source": {
         "title": "EASA Easy Access Rules for Aircrew",
         "asOf": "2026-12-08",
@@ -127,15 +128,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Asthme sous traitement ou crises récidivantes : évaluation respiratoire satisfaisante et renvoi à l'évaluateur. Apte possible si asthme stable, EFR satisfaisantes et médicaments compatibles avec la sécurité. Corticoïdes systémiques : inapte (AMC1 MED.B.015(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Asthma requiring medication or recurrent attacks: satisfactory respiratory evaluation and referral to the medical assessor. Fit possible if stable, satisfactory PFTs and medication compatible with flight safety. Systemic steroids: unfit (AMC1 MED.B.015(c)). Summary: refer to the official text.",
+          "summary": "Asthme sous traitement ou crises récidivantes : évaluation respiratoire satisfaisante et renvoi à l'AMS. Apte possible si asthme stable, EFR satisfaisantes et médicaments compatibles avec la sécurité. Corticoïdes systémiques : inapte (AMC1 MED.B.015(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Asthma requiring medication or recurrent attacks: satisfactory respiratory evaluation and referral to the AMS. Fit possible if stable, satisfactory PFTs and medication compatible with flight safety. Systemic steroids: unfit (AMC1 MED.B.015(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Asthme sous traitement : évaluation respiratoire, en consultation avec l'évaluateur. Apte possible si stable, EFR satisfaisantes et médicaments compatibles. Corticoïdes systémiques : inapte (AMC2 MED.B.015(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Asthma requiring medication: respiratory evaluation, in consultation with the medical assessor. Fit possible if stable, satisfactory PFTs and compatible medication. Systemic steroids: unfit (AMC2 MED.B.015(c)). Summary: refer to the official text.",
+          "summary": "Asthme sous traitement : évaluation respiratoire, en consultation avec l'AMS. Apte possible si stable, EFR satisfaisantes et médicaments compatibles. Corticoïdes systémiques : inapte (AMC2 MED.B.015(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Asthma requiring medication: respiratory evaluation, in consultation with the AMS. Fit possible if stable, satisfactory PFTs and compatible medication. Systemic steroids: unfit (AMC2 MED.B.015(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -210,15 +211,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "BPCO : inapte ; apte possible seulement si atteinte minime de la fonction pulmonaire. Évaluation respiratoire et renvoi à l'évaluateur (MED.B.015(d)(8), (e)(1) ; AMC1 MED.B.015(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "COPD: unfit; fit possible only with minor impairment of pulmonary function. Respiratory evaluation and referral to the medical assessor (MED.B.015(d)(8), (e)(1); AMC1 MED.B.015(b)). Summary: refer to the official text.",
+          "summary": "BPCO : inapte ; apte possible seulement si atteinte minime de la fonction pulmonaire. Évaluation respiratoire et renvoi à l'AMS (MED.B.015(d)(8), (e)(1) ; AMC1 MED.B.015(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "COPD: unfit; fit possible only with minor impairment of pulmonary function. Respiratory evaluation and referral to the AMS (MED.B.015(d)(8), (e)(1); AMC1 MED.B.015(b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Atteinte minime de la fonction pulmonaire : apte possible, en consultation avec l'évaluateur (AMC2 MED.B.015(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Only minor impairment of pulmonary function: fit possible, in consultation with the medical assessor (AMC2 MED.B.015(b)). Summary: refer to the official text.",
+          "summary": "Atteinte minime de la fonction pulmonaire : apte possible, en consultation avec l'AMS (AMC2 MED.B.015(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Only minor impairment of pulmonary function: fit possible, in consultation with the AMS (AMC2 MED.B.015(b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -293,8 +294,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Apte possible après guérison sans séquelles et sans traitement. Évaluation respiratoire et renvoi à l'évaluateur (MED.B.015(d)(2) ; AMC1 MED.B.015(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit possible once resolved without sequelae and no medication required. Respiratory evaluation and referral to the medical assessor (MED.B.015(d)(2); AMC1 MED.B.015(d)). Summary: refer to the official text.",
+          "summary": "Apte possible après guérison sans séquelles et sans traitement. Évaluation respiratoire et renvoi à l'AMS (MED.B.015(d)(2) ; AMC1 MED.B.015(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible once resolved without sequelae and no medication required. Respiratory evaluation and referral to the AMS (MED.B.015(d)(2); AMC1 MED.B.015(d)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -371,15 +372,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Active : inapte ; rechercher une atteinte systémique, surtout cardiaque. Apte possible si sans traitement, limitée aux adénopathies hilaires et inactive. Sarcoïdose cardiaque ou neurologique : inapte. Évaluation cardiologique et renvoi à l'évaluateur (MED.B.015(d) ; AMC1 MED.B.015(e)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Active: unfit; investigate systemic, particularly cardiac, involvement. Fit possible if no medication, limited to hilar lymphadenopathy and inactive. Cardiac or neurological sarcoid: unfit. Cardiological evaluation and referral to the medical assessor (MED.B.015(d); AMC1 MED.B.015(e)). Summary: refer to the official text.",
+          "summary": "Active : inapte ; rechercher une atteinte systémique, surtout cardiaque. Apte possible si sans traitement, limitée aux adénopathies hilaires et inactive. Sarcoïdose cardiaque ou neurologique : inapte. Évaluation cardiologique et renvoi à l'AMS (MED.B.015(d) ; AMC1 MED.B.015(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Active: unfit; investigate systemic, particularly cardiac, involvement. Fit possible if no medication, limited to hilar lymphadenopathy and inactive. Cardiac or neurological sarcoid: unfit. Cardiological evaluation and referral to the AMS (MED.B.015(d); AMC1 MED.B.015(e)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Active : inapte ; apte possible une fois inactive. Sarcoïdose cardiaque : inapte. Évaluation cardiologique, en consultation avec l'évaluateur (AMC2 MED.B.015(e)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Active: unfit; fit possible once inactive. Cardiac sarcoid: unfit. Cardiological evaluation, in consultation with the medical assessor (AMC2 MED.B.015(e)). Summary: refer to the official text.",
+          "summary": "Active : inapte ; apte possible une fois inactive. Sarcoïdose cardiaque : inapte. Évaluation cardiologique, en consultation avec l'AMS (AMC2 MED.B.015(e)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Active: unfit; fit possible once inactive. Cardiac sarcoid: unfit. Cardiological evaluation, in consultation with the AMS (AMC2 MED.B.015(e)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -449,8 +450,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte. Apte possible si évaluation respiratoire satisfaisante : 1 an après guérison complète d'un épisode unique ; en revalidation, 6 semaines après guérison avec OML pendant au moins 1 an ; après chirurgie d'un pneumothorax récidivant. Récidive non opérée : inapte. Renvoi à l'évaluateur (AMC1 MED.B.015(f)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit. Fit possible after satisfactory respiratory evaluation: 1 year after full recovery from a single episode; at revalidation, 6 weeks after full recovery with an OML for at least 1 year; after surgery for recurrent pneumothorax. Recurrent, not operated: unfit. Referral to the medical assessor (AMC1 MED.B.015(f)). Summary: refer to the official text.",
+          "summary": "Inapte. Apte possible si évaluation respiratoire satisfaisante : 1 an après guérison complète d'un épisode unique ; en revalidation, 6 semaines après guérison avec OML pendant au moins 1 an ; après chirurgie d'un pneumothorax récidivant. Récidive non opérée : inapte. Renvoi à l'AMS (AMC1 MED.B.015(f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit. Fit possible after satisfactory respiratory evaluation: 1 year after full recovery from a single episode; at revalidation, 6 weeks after full recovery with an OML for at least 1 year; after surgery for recurrent pneumothorax. Recurrent, not operated: unfit. Referral to the AMS (AMC1 MED.B.015(f)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
           ]
@@ -529,8 +530,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Apte possible après guérison complète, une fois la résorption complète démontrée. Évaluation respiratoire et renvoi à l'évaluateur (MED.B.015(d)(4) ; AMC1 MED.B.015(f)(3)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit possible after full recovery once full absorption is demonstrated. Respiratory evaluation and referral to the medical assessor (MED.B.015(d)(4); AMC1 MED.B.015(f)(3)). Summary: refer to the official text.",
+          "summary": "Apte possible après guérison complète, une fois la résorption complète démontrée. Évaluation respiratoire et renvoi à l'AMS (MED.B.015(d)(4) ; AMC1 MED.B.015(f)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit possible after full recovery once full absorption is demonstrated. Respiratory evaluation and referral to the AMS (MED.B.015(d)(4); AMC1 MED.B.015(f)(3)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -610,15 +611,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Chirurgie majeure : inapte jusqu'à guérison complète, absence de symptômes et risque de complication minime ; renvoi à l'évaluateur. Chirurgie mineure : apte possible après récupération et évaluation respiratoire complète (MED.B.015(d)(6) ; AMC1 MED.B.015(g)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Major surgery: unfit until recovery is complete, asymptomatic and minimal risk of complication; referral to the medical assessor. Lesser chest surgery: fit possible after recovery and full respiratory evaluation (MED.B.015(d)(6); AMC1 MED.B.015(g)). Summary: refer to the official text.",
+          "summary": "Chirurgie majeure : inapte jusqu'à guérison complète, absence de symptômes et risque de complication minime ; renvoi à l'AMS. Chirurgie mineure : apte possible après récupération et évaluation respiratoire complète (MED.B.015(d)(6) ; AMC1 MED.B.015(g)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Major surgery: unfit until recovery is complete, asymptomatic and minimal risk of complication; referral to the AMS. Lesser chest surgery: fit possible after recovery and full respiratory evaluation (MED.B.015(d)(6); AMC1 MED.B.015(g)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Chirurgie majeure : inapte jusqu'à guérison complète, absence de symptômes et risque de complication minime ; en consultation avec l'évaluateur (AMC2 MED.B.015(g)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Major surgery: unfit until recovery is complete, asymptomatic and minimal risk of complication; in consultation with the medical assessor (AMC2 MED.B.015(g)). Summary: refer to the official text.",
+          "summary": "Chirurgie majeure : inapte jusqu'à guérison complète, absence de symptômes et risque de complication minime ; en consultation avec l'AMS (AMC2 MED.B.015(g)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Major surgery: unfit until recovery is complete, asymptomatic and minimal risk of complication; in consultation with the AMS (AMC2 MED.B.015(g)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -694,8 +695,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Évaluation respiratoire satisfaisante avant aptitude, en consultation avec l'évaluateur (MED.B.015(d)(7), (e)(2)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory respiratory evaluation before fit, in consultation with the medical assessor (MED.B.015(d)(7), (e)(2)). Summary: refer to the official text.",
+          "summary": "Évaluation respiratoire satisfaisante avant aptitude, en consultation avec l'AMS (MED.B.015(d)(7), (e)(2)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation before fit, in consultation with the AMS (MED.B.015(d)(7), (e)(2)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -765,15 +766,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Atteinte significative de la fonction pulmonaire et chirurgie thoracique majeure : inapte ; évaluation et renvoi à l'évaluateur (MED.B.015(a), (d)(6), (e)(1)). Pas de règle spécifique dans Part-MED. Résumé : se référer au texte officiel.",
-          "summaryEn": "Significant pulmonary impairment and major thoracic surgery: unfit; evaluation and referral to the medical assessor (MED.B.015(a), (d)(6), (e)(1)). No specific Part-MED rule. Summary: refer to the official text.",
+          "summary": "Atteinte significative de la fonction pulmonaire et chirurgie thoracique majeure : inapte ; évaluation et renvoi à l'AMS (MED.B.015(a), (d)(6), (e)(1)). Pas de règle spécifique dans Part-MED. Résumé : se référer au texte officiel.",
+          "summaryEn": "Significant pulmonary impairment and major thoracic surgery: unfit; evaluation and referral to the AMS (MED.B.015(a), (d)(6), (e)(1)). No specific Part-MED rule. Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Évaluation respiratoire satisfaisante, en consultation avec l'évaluateur (MED.B.015(a), (d)(6), (e)(2)). Pas de règle spécifique dans Part-MED. Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory respiratory evaluation, in consultation with the medical assessor (MED.B.015(a), (d)(6), (e)(2)). No specific Part-MED rule. Summary: refer to the official text.",
+          "summary": "Évaluation respiratoire satisfaisante, en consultation avec l'AMS (MED.B.015(a), (d)(6), (e)(2)). Pas de règle spécifique dans Part-MED. Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation, in consultation with the AMS (MED.B.015(a), (d)(6), (e)(2)). No specific Part-MED rule. Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -937,15 +938,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Évaluation respiratoire et cardiologique satisfaisantes avant aptitude ; renvoi à l'évaluateur. SAOS insuffisamment traité : inapte. Dépistage : anamnèse et facteurs de risque (IMC, cardio, cérébro, métabolique, ORL). HEMS monopilote dès 60 ans : dépistage obligatoire (MED.B.015(ba), (d), (e) ; AMC1 MED.B.015(h) ; GM1 MED.B.015). Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory respiratory and cardiological evaluation before fit; referral to the medical assessor. Unsatisfactorily treated: unfit. Screening: history and risk factors (BMI, cardio, cerebro, metabolic, ENT). Single-pilot HEMS from 60: screening required (MED.B.015(ba), (d), (e); AMC1 MED.B.015(h); GM1 MED.B.015). Summary: refer to the official text.",
+          "summary": "Évaluation respiratoire et cardiologique satisfaisantes avant aptitude ; renvoi à l'AMS. SAOS insuffisamment traité : inapte. Dépistage : anamnèse et facteurs de risque (IMC, cardio, cérébro, métabolique, ORL). HEMS monopilote dès 60 ans : dépistage obligatoire (MED.B.015(ba), (d), (e) ; AMC1 MED.B.015(h) ; GM1 MED.B.015). Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory and cardiological evaluation before fit; referral to the AMS. Unsatisfactorily treated: unfit. Screening: history and risk factors (BMI, cardio, cerebro, metabolic, ENT). Single-pilot HEMS from 60: screening required (MED.B.015(ba), (d), (e); AMC1 MED.B.015(h); GM1 MED.B.015). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Évaluation respiratoire satisfaisante, en consultation avec l'évaluateur. SAOS insuffisamment traité : inapte. Résumé : se référer au texte officiel.",
-          "summaryEn": "Satisfactory respiratory evaluation, in consultation with the medical assessor. Unsatisfactorily treated sleep apnoea: unfit. Summary: refer to the official text.",
+          "summary": "Évaluation respiratoire satisfaisante, en consultation avec l'AMS. SAOS insuffisamment traité : inapte. Résumé : se référer au texte officiel.",
+          "summaryEn": "Satisfactory respiratory evaluation, in consultation with the AMS. Unsatisfactorily treated sleep apnoea: unfit. Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -1023,8 +1024,8 @@
         {
           "medicalClass": "class1",
           "disposition": "assess",
-          "summary": "Inapte si TA constamment > 160 systolique ou > 95 diastolique, avec ou sans traitement. Début de traitement : inapte jusqu'à l'absence d'effets secondaires. Traitement à convenir avec l'évaluateur : diurétiques non de l'anse, IEC, sartans, inhibiteurs calciques, certains bêtabloquants hydrophiles (MED.B.010(c) ; AMC1 MED.B.010(j)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit if BP consistently > 160 systolic or > 95 diastolic, with or without treatment. On starting medication: unfit until no significant side effects. Treatment agreed with the medical assessor: non-loop diuretics, ACE inhibitors, ARBs, calcium channel blockers, certain hydrophilic beta-blockers (MED.B.010(c); AMC1 MED.B.010(j)). Summary: refer to the official text.",
+          "summary": "Inapte si TA constamment > 160 systolique ou > 95 diastolique, avec ou sans traitement. Début de traitement : inapte jusqu'à l'absence d'effets secondaires. Traitement à convenir avec l'AMS : diurétiques non de l'anse, IEC, sartans, inhibiteurs calciques, certains bêtabloquants hydrophiles (MED.B.010(c) ; AMC1 MED.B.010(j)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit if BP consistently > 160 systolic or > 95 diastolic, with or without treatment. On starting medication: unfit until no significant side effects. Treatment agreed with the AMS: non-loop diuretics, ACE inhibitors, ARBs, calcium channel blockers, certain hydrophilic beta-blockers (MED.B.010(c); AMC1 MED.B.010(j)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -1188,8 +1189,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Initial : inapte après ischémie, infarctus ou revascularisation. Revalidation : renvoi à l'évaluateur ; au moins 6 mois après l'événement, ECG d'effort, FEVG ≥ 50 %, scintigraphie ou écho de stress après stent ; aucune sténose > 50 % non traitée, tronc ou IVA proximale > 30 % : inapte. Apte avec OML ; suivi annuel (MED.B.010(d) ; AMC1 MED.B.010(k)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Initial: unfit after ischaemia, MI or revascularisation. Revalidation: referral to the medical assessor; at least 6 months after the event, exercise ECG, LVEF ≥ 50 %, perfusion or stress echo after stenting; no untreated stenosis > 50 %, left main or proximal LAD > 30 %: unfit. Fit with OML; annual follow-up (MED.B.010(d); AMC1 MED.B.010(k)). Summary: refer to the official text.",
+          "summary": "Initial : inapte après ischémie, infarctus ou revascularisation. Revalidation : renvoi à l'AMS ; au moins 6 mois après l'événement, ECG d'effort, FEVG ≥ 50 %, scintigraphie ou écho de stress après stent ; aucune sténose > 50 % non traitée, tronc ou IVA proximale > 30 % : inapte. Apte avec OML ; suivi annuel (MED.B.010(d) ; AMC1 MED.B.010(k)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Initial: unfit after ischaemia, MI or revascularisation. Revalidation: referral to the AMS; at least 6 months after the event, exercise ECG, LVEF ≥ 50 %, perfusion or stress echo after stenting; no untreated stenosis > 50 %, left main or proximal LAD > 30 %: unfit. Fit with OML; annual follow-up (MED.B.010(d); AMC1 MED.B.010(k)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
           ]
@@ -1197,8 +1198,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Asymptomatique après infarctus ou chirurgie : évaluation cardiologique satisfaisante, en consultation avec l'évaluateur. Mêmes critères à 6 mois ; apte possible avec ORL ou OSL après ECG d'effort seul (MED.B.010(d)(5) ; AMC2 MED.B.010(k)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Asymptomatic after MI or surgery: satisfactory cardiological evaluation, in consultation with the medical assessor. Same criteria at 6 months; fit possible with ORL or OSL after exercise ECG only (MED.B.010(d)(5); AMC2 MED.B.010(k)). Summary: refer to the official text.",
+          "summary": "Asymptomatique après infarctus ou chirurgie : évaluation cardiologique satisfaisante, en consultation avec l'AMS. Mêmes critères à 6 mois ; apte possible avec ORL ou OSL après ECG d'effort seul (MED.B.010(d)(5) ; AMC2 MED.B.010(k)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Asymptomatic after MI or surgery: satisfactory cardiological evaluation, in consultation with the AMS. Same criteria at 6 months; fit possible with ORL or OSL after exercise ECG only (MED.B.010(d)(5); AMC2 MED.B.010(k)). Summary: refer to the official text.",
           "possibleLimitations": [
             "ORL",
             "OSL"
@@ -1276,8 +1277,8 @@
         {
           "medicalClass": "class1",
           "disposition": "unfit",
-          "summary": "Ischémie, coronaropathie symptomatique ou symptômes contrôlés par médicaments : inapte. Suspicion d'ischémie ou coronaropathie mineure asymptomatique : renvoi à l'évaluateur et évaluation cardiologique (MED.B.010(d) ; AMC1 MED.B.010(k)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Ischaemia, symptomatic CAD or symptoms controlled by medication: unfit. Suspected ischaemia or minor asymptomatic CAD: referral to the medical assessor and cardiological evaluation (MED.B.010(d); AMC1 MED.B.010(k)). Summary: refer to the official text.",
+          "summary": "Ischémie, coronaropathie symptomatique ou symptômes contrôlés par médicaments : inapte. Suspicion d'ischémie ou coronaropathie mineure asymptomatique : renvoi à l'AMS et évaluation cardiologique (MED.B.010(d) ; AMC1 MED.B.010(k)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Ischaemia, symptomatic CAD or symptoms controlled by medication: unfit. Suspected ischaemia or minor asymptomatic CAD: referral to the AMS and cardiological evaluation (MED.B.010(d); AMC1 MED.B.010(k)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -1357,8 +1358,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Renvoi à l'évaluateur. Initial : seulement un épisode unique jugé peu susceptible de récidiver. Revalidation : apte si évaluation satisfaisante et risque d'AVC faible ; sous anticoagulation, apte avec OML. Anticoagulation stable : au moins 5 INR sur 6 mois dont 4 dans la cible ; AOD sans INR : 3 mois de stabilisation. (AMC1 MED.B.010(l)(5)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral to the medical assessor. Initial: only a single episode unlikely to recur. Revalidation: fit if satisfactory evaluation and low stroke risk; on anticoagulation, fit with OML. Stable anticoagulation: at least 5 INRs over 6 months, 4 in range; DOACs without INR: 3-month stabilisation. (AMC1 MED.B.010(l)(5)). Summary: refer to the official text.",
+          "summary": "Renvoi à l'AMS. Initial : seulement un épisode unique jugé peu susceptible de récidiver. Revalidation : apte si évaluation satisfaisante et risque d'AVC faible ; sous anticoagulation, apte avec OML. Anticoagulation stable : au moins 5 INR sur 6 mois dont 4 dans la cible ; AOD sans INR : 3 mois de stabilisation. (AMC1 MED.B.010(l)(5)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the AMS. Initial: only a single episode unlikely to recur. Revalidation: fit if satisfactory evaluation and low stroke risk; on anticoagulation, fit with OML. Stable anticoagulation: at least 5 INRs over 6 months, 4 in range; DOACs without INR: 3-month stabilisation. (AMC1 MED.B.010(l)(5)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
           ]
@@ -1446,8 +1447,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Symptomatique : inapte. Asymptomatique : renvoi à l'évaluateur ; pauses jusqu'à 2,5 s au repos : apte si ECG d'effort, écho et Holter satisfaisants (MED.B.010(e) ; AMC1 MED.B.010(l)(5)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Symptomatic: unfit. Asymptomatic: referral to the medical assessor; pauses up to 2.5 s at rest: fit if exercise ECG, echo and Holter satisfactory (MED.B.010(e); AMC1 MED.B.010(l)(5)). Summary: refer to the official text.",
+          "summary": "Symptomatique : inapte. Asymptomatique : renvoi à l'AMS ; pauses jusqu'à 2,5 s au repos : apte si ECG d'effort, écho et Holter satisfaisants (MED.B.010(e) ; AMC1 MED.B.010(l)(5)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Symptomatic: unfit. Asymptomatic: referral to the AMS; pauses up to 2.5 s at rest: fit if exercise ECG, echo and Holter satisfactory (MED.B.010(e); AMC1 MED.B.010(l)(5)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -1526,7 +1527,7 @@
         {
           "medicalClass": "class1",
           "disposition": "assess",
-          "summary": "1er degré et Mobitz 1 : apte après évaluation satisfaisante. Mobitz 2 : renvoi à l'évaluateur, apte si pas d'atteinte du tissu de conduction distal. BAV complet : inapte (MED.B.010(e) ; AMC1 MED.B.010(l)(6)). Résumé : se référer au texte officiel.",
+          "summary": "1er degré et Mobitz 1 : apte après évaluation satisfaisante. Mobitz 2 : renvoi à l'AMS, apte si pas d'atteinte du tissu de conduction distal. BAV complet : inapte (MED.B.010(e) ; AMC1 MED.B.010(l)(6)). Résumé : se référer au texte officiel.",
           "summaryEn": "First degree and Mobitz 1: fit after satisfactory evaluation. Mobitz 2: referral, fit if no distal conducting tissue disease. Complete AV block: unfit (MED.B.010(e); AMC1 MED.B.010(l)(6)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -1605,8 +1606,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Renvoi à l'évaluateur. Apte avec OML pendant 3 ans après évaluation satisfaisante, puis sans OML ; coronaires à explorer après 40 ans (AMC1 MED.B.010(l)(8)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral to the medical assessor. Fit with OML for 3 years after satisfactory evaluation, then without OML; coronary investigation over 40 (AMC1 MED.B.010(l)(8)). Summary: refer to the official text.",
+          "summary": "Renvoi à l'AMS. Apte avec OML pendant 3 ans après évaluation satisfaisante, puis sans OML ; coronaires à explorer après 40 ans (AMC1 MED.B.010(l)(8)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the AMS. Fit with OML for 3 years after satisfactory evaluation, then without OML; coronary investigation over 40 (AMC1 MED.B.010(l)(8)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
           ]
@@ -1773,8 +1774,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Renvoi à l'évaluateur. Initial : apte si l'étude électrophysiologique ne montre ni tachycardie inductible ni voies multiples. Revalidation : apte avec limitations, levées si l'étude est satisfaisante (période réfractaire > 300 ms, pas de FA induite) (AMC1 MED.B.010(l)(9) ; GM2 MED.B.010). Résumé : se référer au texte officiel.",
-          "summaryEn": "Referral to the medical assessor. Initial: fit if EP study shows no inducible re-entry and no multiple pathways. Revalidation: fit with limitations, removable after satisfactory EP study (refractory period > 300 ms, no induced AF) (AMC1 MED.B.010(l)(9); GM2 MED.B.010). Summary: refer to the official text.",
+          "summary": "Renvoi à l'AMS. Initial : apte si l'étude électrophysiologique ne montre ni tachycardie inductible ni voies multiples. Revalidation : apte avec limitations, levées si l'étude est satisfaisante (période réfractaire > 300 ms, pas de FA induite) (AMC1 MED.B.010(l)(9) ; GM2 MED.B.010). Résumé : se référer au texte officiel.",
+          "summaryEn": "Referral to the AMS. Initial: fit if EP study shows no inducible re-entry and no multiple pathways. Revalidation: fit with limitations, removable after satisfactory EP study (refractory period > 300 ms, no induced AF) (AMC1 MED.B.010(l)(9); GM2 MED.B.010). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
           ]
@@ -1857,7 +1858,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Symptomatique : inapte. Asymptomatique : renvoi à l'évaluateur, apte avec OML après évaluation (MED.B.010(e) ; AMC1 MED.B.010(l)(11)). Résumé : se référer au texte officiel.",
+          "summary": "Symptomatique : inapte. Asymptomatique : renvoi à l'AMS, apte avec OML après évaluation (MED.B.010(e) ; AMC1 MED.B.010(l)(11)). Résumé : se référer au texte officiel.",
           "summaryEn": "Symptomatic: unfit. Asymptomatic: referral, fit with OML after evaluation (MED.B.010(e); AMC1 MED.B.010(l)(11)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -1938,7 +1939,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Type 1 : inapte. Types 2 et 3 : renvoi à l'évaluateur, apte avec limitations après évaluation (AMC1 MED.B.010(l)(12)). Résumé : se référer au texte officiel.",
+          "summary": "Type 1 : inapte. Types 2 et 3 : renvoi à l'AMS, apte avec limitations après évaluation (AMC1 MED.B.010(l)(12)). Résumé : se référer au texte officiel.",
           "summaryEn": "Type 1: unfit. Types 2 and 3: referral, fit with limitations after evaluation (AMC1 MED.B.010(l)(12)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2027,7 +2028,7 @@
         {
           "medicalClass": "class1",
           "disposition": "assess",
-          "summary": "Extrasystoles isolées uniformes, bradycardie ou tachycardie sinusale asymptomatiques : apte après évaluation. Extrasystoles fréquentes ou complexes : bilan complet. Tachycardie à complexes larges ou fins : renvoi à l'évaluateur (MED.B.010(e) ; AMC1 MED.B.010(l)(2)). Résumé : se référer au texte officiel.",
+          "summary": "Extrasystoles isolées uniformes, bradycardie ou tachycardie sinusale asymptomatiques : apte après évaluation. Extrasystoles fréquentes ou complexes : bilan complet. Tachycardie à complexes larges ou fins : renvoi à l'AMS (MED.B.010(e) ; AMC1 MED.B.010(l)(2)). Résumé : se référer au texte officiel.",
           "summaryEn": "Isolated uniform ectopics, asymptomatic sinus brady- or tachycardia: fit after evaluation. Frequent or complex ectopics: full evaluation. Broad or narrow complex tachycardia: referral (MED.B.010(e); AMC1 MED.B.010(l)(2)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -2109,7 +2110,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; renvoi à l'évaluateur. Apte après ablation réussie avec OML pendant au moins 1 an, sauf étude électrophysiologique satisfaisante au moins 2 mois après (MED.B.010(e)(5) ; AMC1 MED.B.010(l)(4)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; renvoi à l'AMS. Apte après ablation réussie avec OML pendant au moins 1 an, sauf étude électrophysiologique satisfaisante au moins 2 mois après (MED.B.010(e)(5) ; AMC1 MED.B.010(l)(4)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; referral. Fit after successful ablation with OML for at least 1 year, unless a satisfactory EP study at least 2 months after (MED.B.010(e)(5); AMC1 MED.B.010(l)(4)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2118,8 +2119,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Apte après ablation réussie et contrôle cardiologique au moins 2 mois après, en consultation avec l'évaluateur (AMC2 MED.B.010(l)(3)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit after successful ablation and cardiological review at least 2 months after, in consultation with the medical assessor (AMC2 MED.B.010(l)(3)). Summary: refer to the official text.",
+          "summary": "Apte après ablation réussie et contrôle cardiologique au moins 2 mois après, en consultation avec l'AMS (AMC2 MED.B.010(l)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit after successful ablation and cardiological review at least 2 months after, in consultation with the AMS (AMC2 MED.B.010(l)(3)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -2189,7 +2190,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; renvoi à l'évaluateur. Revalidation : apte avec OML au plus tôt 3 mois après la pose si sonde bipolaire en mode bipolaire, pas de dépendance, pas d'autre motif d'inaptitude, contrôle au moins tous les 12 mois (AMC1 MED.B.010(l)(10)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; renvoi à l'AMS. Revalidation : apte avec OML au plus tôt 3 mois après la pose si sonde bipolaire en mode bipolaire, pas de dépendance, pas d'autre motif d'inaptitude, contrôle au moins tous les 12 mois (AMC1 MED.B.010(l)(10)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; referral. Revalidation: fit with OML no sooner than 3 months after insertion if bipolar lead in bipolar mode, not dependent, no other disqualifying condition, check at least every 12 months (AMC1 MED.B.010(l)(10)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2198,8 +2199,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Apte au plus tôt 3 mois après la pose, aux mêmes conditions, en consultation avec l'évaluateur (AMC2 MED.B.010(l)(9)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit no sooner than 3 months after insertion, same conditions, in consultation with the medical assessor (AMC2 MED.B.010(l)(9)). Summary: refer to the official text.",
+          "summary": "Apte au plus tôt 3 mois après la pose, aux mêmes conditions, en consultation avec l'AMS (AMC2 MED.B.010(l)(9)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit no sooner than 3 months after insertion, same conditions, in consultation with the AMS (AMC2 MED.B.010(l)(9)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -2353,7 +2354,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Renvoi à l'évaluateur. Bicuspidie sans autre anomalie : apte. Sténose : apte si FEVG intacte et gradient moyen < 20 mmHg ; 20–50 mmHg avec surface > 0,6 cm²/m² : OML. Insuffisance triviale : apte ; plus importante : OML. Embolie systémique ou dilatation aortique : inapte (AMC1 MED.B.010(e)(3)). Résumé : se référer au texte officiel.",
+          "summary": "Renvoi à l'AMS. Bicuspidie sans autre anomalie : apte. Sténose : apte si FEVG intacte et gradient moyen < 20 mmHg ; 20–50 mmHg avec surface > 0,6 cm²/m² : OML. Insuffisance triviale : apte ; plus importante : OML. Embolie systémique ou dilatation aortique : inapte (AMC1 MED.B.010(e)(3)). Résumé : se référer au texte officiel.",
           "summaryEn": "Referral. Bicuspid without other abnormality: fit. Stenosis: fit if LV function intact and mean gradient < 20 mmHg; 20–50 mmHg with area > 0.6 cm²/m²: OML. Trivial regurgitation: fit; greater: OML. Systemic embolism or aortic dilatation: unfit (AMC1 MED.B.010(e)(3)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2394,7 +2395,7 @@
       "workup": [
         "Échocardiographie Doppler 2D",
         "Aorte ascendante",
-        "Suivi fixé par l'évaluateur"
+        "Suivi fixé par l'AMS"
       ],
       "sources": [
         {
@@ -2439,7 +2440,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Renvoi à l'évaluateur. Clic méso-systolique isolé : apte. Insuffisance mineure : apte. Modérée : OML si dimensions VG et fonction satisfaisantes. Sténose rhumatismale : en principe inapte. Surcharge du VG : inapte (AMC1 MED.B.010(e)(4) ; GM1 MED.B.010 : OG ≤ 4,0 cm pour « mineure »). Résumé : se référer au texte officiel.",
+          "summary": "Renvoi à l'AMS. Clic méso-systolique isolé : apte. Insuffisance mineure : apte. Modérée : OML si dimensions VG et fonction satisfaisantes. Sténose rhumatismale : en principe inapte. Surcharge du VG : inapte (AMC1 MED.B.010(e)(4) ; GM1 MED.B.010 : OG ≤ 4,0 cm pour « mineure »). Résumé : se référer au texte officiel.",
           "summaryEn": "Referral. Isolated mid-systolic click: fit. Minor regurgitation: fit. Moderate: OML if LV dimensions and function satisfactory. Rheumatic stenosis: normally unfit. LV volume overload: unfit (AMC1 MED.B.010(e)(4); GM1 MED.B.010: LA ≤ 4.0 cm for minor). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2525,7 +2526,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; renvoi à l'évaluateur. Plastie mitrale pour prolapsus : apte si fonction VG normale. Prothèse biologique ou mécanique, asymptomatique, ≥ 6 mois, sans médicament cardioactif : apte avec OML. Anticoagulation stable : OML. Anticoagulation stable : au moins 5 INR sur 6 mois dont 4 dans la cible ; AOD sans INR : 3 mois de stabilisation. (MED.B.010(b) ; AMC1 MED.B.010(f)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; renvoi à l'AMS. Plastie mitrale pour prolapsus : apte si fonction VG normale. Prothèse biologique ou mécanique, asymptomatique, ≥ 6 mois, sans médicament cardioactif : apte avec OML. Anticoagulation stable : OML. Anticoagulation stable : au moins 5 INR sur 6 mois dont 4 dans la cible ; AOD sans INR : 3 mois de stabilisation. (MED.B.010(b) ; AMC1 MED.B.010(f)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; referral. Mitral repair for prolapse: fit if normal LV function. Tissue or mechanical valve, asymptomatic, ≥ 6 months, no cardioactive medication: fit with OML. Stable anticoagulation: OML. Stable anticoagulation: at least 5 INRs over 6 months, 4 in range; DOACs without INR: 3-month stabilisation. (MED.B.010(b); AMC1 MED.B.010(f)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2618,7 +2619,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; renvoi à l'évaluateur. Apte avec OML après anticoagulation stable. Anticoagulation stable : au moins 5 INR sur 6 mois dont 4 dans la cible ; AOD sans INR : 3 mois de stabilisation. Embolie pulmonaire : avis cardiologique. Réévaluation à l'arrêt de l'anticoagulation (AMC1 MED.B.010(g) ; GM3 MED.B.010). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; renvoi à l'AMS. Apte avec OML après anticoagulation stable. Anticoagulation stable : au moins 5 INR sur 6 mois dont 4 dans la cible ; AOD sans INR : 3 mois de stabilisation. Embolie pulmonaire : avis cardiologique. Réévaluation à l'arrêt de l'anticoagulation (AMC1 MED.B.010(g) ; GM3 MED.B.010). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; referral. Fit with OML after stable anticoagulation. Stable anticoagulation: at least 5 INRs over 6 months, 4 in range; DOACs without INR: 3-month stabilisation. PE: cardiological evaluation. Reassessment when anticoagulation stops (AMC1 MED.B.010(g); GM3 MED.B.010). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2705,7 +2706,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Thoracique ou sus-rénal avant chirurgie : inapte. Sous-rénal < 5 cm : apte avec OML avant chirurgie après évaluation. Après chirurgie : apte avec OML si TA et bilan satisfaisants ; renvoi à l'évaluateur (MED.B.010(b) ; AMC1 MED.B.010(d)). Résumé : se référer au texte officiel.",
+          "summary": "Thoracique ou sus-rénal avant chirurgie : inapte. Sous-rénal < 5 cm : apte avec OML avant chirurgie après évaluation. Après chirurgie : apte avec OML si TA et bilan satisfaisants ; renvoi à l'AMS (MED.B.010(b) ; AMC1 MED.B.010(d)). Résumé : se référer au texte officiel.",
           "summaryEn": "Thoracic or supra-renal before surgery: unfit. Infra-renal < 5 cm: fit with OML before surgery after evaluation. After surgery: fit with OML if BP and evaluation satisfactory; referral (MED.B.010(b); AMC1 MED.B.010(d)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2790,7 +2791,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Renvoi à l'évaluateur. Apte sans atteinte fonctionnelle significative si facteurs de risque réduits, prévention secondaire et ECG d'effort satisfaisant (AMC1 MED.B.010(c)). Résumé : se référer au texte officiel.",
+          "summary": "Renvoi à l'AMS. Apte sans atteinte fonctionnelle significative si facteurs de risque réduits, prévention secondaire et ECG d'effort satisfaisant (AMC1 MED.B.010(c)). Résumé : se référer au texte officiel.",
           "summaryEn": "Referral. Fit without significant functional impairment if risk factors reduced, secondary prevention and satisfactory exercise ECG (AMC1 MED.B.010(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -2875,7 +2876,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; renvoi à l'évaluateur. Apte après résolution complète et évaluation (écho, ECG d'effort, Holter, imagerie) ; suivi et OML possibles. Cardiomyopathie hypertrophique symptomatique : inapte (MED.B.010(b) ; AMC1 MED.B.010(h)(1)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; renvoi à l'AMS. Apte après résolution complète et évaluation (écho, ECG d'effort, Holter, imagerie) ; suivi et OML possibles. Cardiomyopathie hypertrophique symptomatique : inapte (MED.B.010(b) ; AMC1 MED.B.010(h)(1)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; referral. Fit after complete resolution and evaluation (echo, exercise ECG, Holter, imaging); follow-up and OML possible. Symptomatic HCM: unfit (MED.B.010(b); AMC1 MED.B.010(h)(1)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -2959,15 +2960,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; renvoi à l'évaluateur. Après correction ou anomalie mineure sans importance fonctionnelle : apte après évaluation. Aucun médicament cardioactif ; suivi régulier (AMC1 MED.B.010(h)(2)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; renvoi à l'AMS. Après correction ou anomalie mineure sans importance fonctionnelle : apte après évaluation. Aucun médicament cardioactif ; suivi régulier (AMC1 MED.B.010(h)(2)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; referral. After correction or minor functionally unimportant abnormality: fit after evaluation. No cardioactive medication; regular follow-up (AMC1 MED.B.010(h)(2)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Apte après évaluation satisfaisante, y compris après correction ; suivi avec l'évaluateur (AMC2 MED.B.010(h)(2)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit after satisfactory evaluation, including after correction; follow-up with the medical assessor (AMC2 MED.B.010(h)(2)). Summary: refer to the official text.",
+          "summary": "Apte après évaluation satisfaisante, y compris après correction ; suivi avec l'AMS (AMC2 MED.B.010(h)(2)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit after satisfactory evaluation, including after correction; follow-up with the AMS (AMC2 MED.B.010(h)(2)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -3274,15 +3275,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte en attendant l'évaluation ; apte possible si la cause est supprimée. Renvoi à l'évaluateur (MED.B.020(c)(2), (d) ; AMC1 MED.B.020(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit pending assessment; fit possible if the cause is removed. Referral to the medical assessor (MED.B.020(c)(2), (d); AMC1 MED.B.020(b)). Summary: refer to the official text.",
+          "summary": "Inapte en attendant l'évaluation ; apte possible si la cause est supprimée. Renvoi à l'AMS (MED.B.020(c)(2), (d) ; AMC1 MED.B.020(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit pending assessment; fit possible if the cause is removed. Referral to the AMS (MED.B.020(c)(2), (d); AMC1 MED.B.020(b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Inapte jusqu'à récupération satisfaisante, en consultation avec l'évaluateur (MED.B.020(d)(2) ; AMC2 MED.B.020(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit pending satisfactory recovery, in consultation with the medical assessor (MED.B.020(d)(2); AMC2 MED.B.020(b)). Summary: refer to the official text.",
+          "summary": "Inapte jusqu'à récupération satisfaisante, en consultation avec l'AMS (MED.B.020(d)(2) ; AMC2 MED.B.020(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit pending satisfactory recovery, in consultation with the AMS (MED.B.020(d)(2); AMC2 MED.B.020(b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -3439,8 +3440,8 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Apte si rémission établie et stable, sans corticoïdes systémiques. Renvoi à l'évaluateur (MED.B.020(d)(1) ; AMC1 MED.B.020(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if in established stable remission without systemic steroids. Referral to the medical assessor (MED.B.020(d)(1); AMC1 MED.B.020(d)). Summary: refer to the official text.",
+          "summary": "Apte si rémission établie et stable, sans corticoïdes systémiques. Renvoi à l'AMS (MED.B.020(d)(1) ; AMC1 MED.B.020(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if in established stable remission without systemic steroids. Referral to the AMS (MED.B.020(d)(1); AMC1 MED.B.020(d)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -3606,7 +3607,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; apte si récupération complète, asymptomatique et risque minime de complication ou récidive. Hernie pouvant causer des symptômes incapacitants : inapte. Renvoi à l'évaluateur (MED.B.020 ; AMC1 MED.B.020(f)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; apte si récupération complète, asymptomatique et risque minime de complication ou récidive. Hernie pouvant causer des symptômes incapacitants : inapte. Renvoi à l'AMS (MED.B.020 ; AMC1 MED.B.020(f)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; fit if recovery complete, asymptomatic and minimal risk of complication or recurrence. Hernia that may cause incapacitating symptoms: unfit. Referral (MED.B.020; AMC1 MED.B.020(f)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -3777,7 +3778,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte sauf contrôle glycémique stable démontré. Sans médicament : apte. Antidiabétiques peu hypoglycémiants : apte avec OML. Renvoi à l'évaluateur si médicament (MED.B.025(b), (c) ; AMC1 MED.B.025(g)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte sauf contrôle glycémique stable démontré. Sans médicament : apte. Antidiabétiques peu hypoglycémiants : apte avec OML. Renvoi à l'AMS si médicament (MED.B.025(b), (c) ; AMC1 MED.B.025(g)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit unless stable glycaemic control is shown. No medication: fit. Antidiabetics unlikely to cause hypoglycaemia: fit with OML. Referral if on medication (MED.B.025(b), (c); AMC1 MED.B.025(g)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -3786,8 +3787,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Apte ; antidiabétiques peu hypoglycémiants acceptables, en consultation avec l'évaluateur (MED.B.025(c)(2) ; AMC2 MED.B.025(g)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit; antidiabetics unlikely to cause hypoglycaemia acceptable, in consultation with the medical assessor (MED.B.025(c)(2); AMC2 MED.B.025(g)). Summary: refer to the official text.",
+          "summary": "Apte ; antidiabétiques peu hypoglycémiants acceptables, en consultation avec l'AMS (MED.B.025(c)(2) ; AMC2 MED.B.025(g)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit; antidiabetics unlikely to cause hypoglycaemia acceptable, in consultation with the AMS (MED.B.025(c)(2); AMC2 MED.B.025(g)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -3882,8 +3883,8 @@
         {
           "medicalClass": "lapl",
           "disposition": "fitWithLimitation",
-          "summary": "Type 1 : inapte. Type 2 sous insuline : apte en revalidation avec ORL (TML 12 mois possible), pas de voilure tournante, sous la conduite de l'évaluateur : bilans annuels diabétologique et ophtalmologique, sang tous les 6 mois, glycémies avant et pendant le vol (> 15 mmol/l : ne pas piloter ; < 4,5 : glucides). Cible HbA1c 7,5–8,5 % (AMC5 MED.B.095(d)–(f) ; GM1 MED.B.095). Résumé : se référer au texte officiel.",
-          "summaryEn": "Type 1: unfit. Insulin-treated type 2: fit at revalidation with ORL (TML 12 months possible), no rotary aircraft, under the medical assessor: annual diabetology and eye review, 6-monthly bloods, glucose before and during flight (> 15 mmol/l: do not fly; < 4.5: carbohydrates). HbA1c target 7.5–8.5 % (AMC5 MED.B.095(d)–(f); GM1 MED.B.095). Summary: refer to the official text.",
+          "summary": "Type 1 : inapte. Type 2 sous insuline : apte en revalidation avec ORL (TML 12 mois possible), pas de voilure tournante, sous la conduite de l'AMS : bilans annuels diabétologique et ophtalmologique, sang tous les 6 mois, glycémies avant et pendant le vol (> 15 mmol/l : ne pas piloter ; < 4,5 : glucides). Cible HbA1c 7,5–8,5 % (AMC5 MED.B.095(d)–(f) ; GM1 MED.B.095). Résumé : se référer au texte officiel.",
+          "summaryEn": "Type 1: unfit. Insulin-treated type 2: fit at revalidation with ORL (TML 12 months possible), no rotary aircraft, under the AMS: annual diabetology and eye review, 6-monthly bloods, glucose before and during flight (> 15 mmol/l: do not fly; < 4.5: carbohydrates). HbA1c target 7.5–8.5 % (AMC5 MED.B.095(d)–(f); GM1 MED.B.095). Summary: refer to the official text.",
           "possibleLimitations": [
             "ORL",
             "TML"
@@ -4436,7 +4437,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Bilan obligatoire ; hématocrite < 32 % : inapte. Apte après traitement de la cause (fer, B12) et Hb stabilisée. Non traitable : inapte. Hb à chaque examen ; renvoi à l'évaluateur (MED.B.030 ; AMC1 MED.B.030(b)). Résumé : se référer au texte officiel.",
+          "summary": "Bilan obligatoire ; hématocrite < 32 % : inapte. Apte après traitement de la cause (fer, B12) et Hb stabilisée. Non traitable : inapte. Hb à chaque examen ; renvoi à l'AMS (MED.B.030 ; AMC1 MED.B.030(b)). Résumé : se référer au texte officiel.",
           "summaryEn": "Investigation required; haematocrit < 32 %: unfit. Fit after the cause (iron, B12) is treated and Hb stabilised. Untreatable: unfit. Hb at each examination; referral (MED.B.030; AMC1 MED.B.030(b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -4517,7 +4518,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; apte avec OML si stable et sans pathologie associée. Renvoi à l'évaluateur (AMC1 MED.B.030(c)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; apte avec OML si stable et sans pathologie associée. Renvoi à l'AMS (AMC1 MED.B.030(c)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; fit with OML if stable without associated pathology. Referral (AMC1 MED.B.030(c)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -4601,7 +4602,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; thalassémie mineure ou autre forme sans crise et pleine capacité fonctionnelle : apte, Hb satisfaisante. Drépanocytose homozygote : inapte. Renvoi à l'évaluateur (AMC1 MED.B.030(d)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; thalassémie mineure ou autre forme sans crise et pleine capacité fonctionnelle : apte, Hb satisfaisante. Drépanocytose homozygote : inapte. Renvoi à l'AMS (AMC1 MED.B.030(d)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; minor thalassaemia or other form without crises and full functional capability: fit, satisfactory Hb. Homozygous sickle cell: unfit. Referral (AMC1 MED.B.030(d)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -4685,7 +4686,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Trouble de coagulation : inapte ; apte sans antécédent de saignement significatif. Plaquettes < 75 G/l : inapte, apte une fois > 75 et stables. Trouble hémorragique : apte avec OML sans saignement significatif. Thrombophilie : apte si asymptomatique et risque minime. Renvoi à l'évaluateur (AMC1 MED.B.030(e)–(g)). Résumé : se référer au texte officiel.",
+          "summary": "Trouble de coagulation : inapte ; apte sans antécédent de saignement significatif. Plaquettes < 75 G/l : inapte, apte une fois > 75 et stables. Trouble hémorragique : apte avec OML sans saignement significatif. Thrombophilie : apte si asymptomatique et risque minime. Renvoi à l'AMS (AMC1 MED.B.030(e)–(g)). Résumé : se référer au texte officiel.",
           "summaryEn": "Coagulation disorder: unfit; fit without significant bleeding history. Platelets < 75 G/l: unfit, fit once > 75 and stable. Haemorrhagic disorder: fit with OML without significant bleeding. Thrombotic disorder: fit if asymptomatic with minimal risk. Referral (AMC1 MED.B.030(e)–(g)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -4694,8 +4695,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Apte sans risque de saignement significatif, ou de thrombose significative ; anticoagulation : voir AMC2 MED.B.010(g). En consultation avec l'évaluateur (MED.B.030(d) ; AMC2 MED.B.030(e), (f)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if no likelihood of significant bleeding or clotting; anticoagulation: see AMC2 MED.B.010(g). In consultation with the medical assessor (MED.B.030(d); AMC2 MED.B.030(e), (f)). Summary: refer to the official text.",
+          "summary": "Apte sans risque de saignement significatif, ou de thrombose significative ; anticoagulation : voir AMC2 MED.B.010(g). En consultation avec l'AMS (MED.B.030(d) ; AMC2 MED.B.030(e), (f)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if no likelihood of significant bleeding or clotting; anticoagulation: see AMC2 MED.B.010(g). In consultation with the AMS (MED.B.030(d); AMC2 MED.B.030(e), (f)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -4768,7 +4769,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Hypertrophie ganglionnaire significative : inapte et bilan. Apte après infection aiguë guérie, ou lymphome traité en rémission complète. Renvoi à l'évaluateur (AMC1 MED.B.030(h)). Résumé : se référer au texte officiel.",
+          "summary": "Hypertrophie ganglionnaire significative : inapte et bilan. Apte après infection aiguë guérie, ou lymphome traité en rémission complète. Renvoi à l'AMS (AMC1 MED.B.030(h)). Résumé : se référer au texte officiel.",
           "summaryEn": "Significant lymph node enlargement: unfit and investigate. Fit after recovered acute infection, or lymphoma treated in full remission. Referral (AMC1 MED.B.030(h)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -4848,15 +4849,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Aiguë : inapte, apte en rémission établie. Chronique : inapte, apte après stabilité démontrée. Pas d'atteinte du SNC, pas d'effets secondaires gênants, Hb et plaquettes satisfaisantes ; suivi régulier. Renvoi à l'évaluateur (AMC1 MED.B.030(i)). Résumé : se référer au texte officiel.",
+          "summary": "Aiguë : inapte, apte en rémission établie. Chronique : inapte, apte après stabilité démontrée. Pas d'atteinte du SNC, pas d'effets secondaires gênants, Hb et plaquettes satisfaisantes ; suivi régulier. Renvoi à l'AMS (AMC1 MED.B.030(i)). Résumé : se référer au texte officiel.",
           "summaryEn": "Acute: unfit, fit in established remission. Chronic: unfit, fit after demonstrated stability. No CNS involvement, no relevant side effects, satisfactory Hb and platelets; regular follow-up. Referral (AMC1 MED.B.030(i)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Aiguë : apte en rémission établie ; chronique : après stabilité ; mêmes conditions. En consultation avec l'évaluateur (MED.B.030(d) ; AMC2 MED.B.030(h)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Acute: fit in established remission; chronic: after stability; same conditions. In consultation with the medical assessor (MED.B.030(d); AMC2 MED.B.030(h)). Summary: refer to the official text.",
+          "summary": "Aiguë : apte en rémission établie ; chronique : après stabilité ; mêmes conditions. En consultation avec l'AMS (MED.B.030(d) ; AMC2 MED.B.030(h)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Acute: fit in established remission; chronic: after stability; same conditions. In consultation with the AMS (MED.B.030(d); AMC2 MED.B.030(h)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -4928,7 +4929,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte et bilan ; apte si minime, stable et sans pathologie associée, ou associée à une autre affection acceptable. Renvoi à l'évaluateur (AMC1 MED.B.030(j)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte et bilan ; apte si minime, stable et sans pathologie associée, ou associée à une autre affection acceptable. Renvoi à l'AMS (AMC1 MED.B.030(j)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit and investigate; fit if minimal, stable without associated pathology, or associated with another acceptable condition. Referral (AMC1 MED.B.030(j)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -5096,7 +5097,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Signes de maladie rénale : inapte ; apte si TA satisfaisante et fonction rénale acceptable. Dialyse : inapte. Renvoi à l'évaluateur (MED.B.035(c), (e) ; AMC1 MED.B.035(b)). Résumé : se référer au texte officiel.",
+          "summary": "Signes de maladie rénale : inapte ; apte si TA satisfaisante et fonction rénale acceptable. Dialyse : inapte. Renvoi à l'AMS (MED.B.035(c), (e) ; AMC1 MED.B.035(b)). Résumé : se référer au texte officiel.",
           "summaryEn": "Signs of renal disease: unfit; fit if BP satisfactory and renal function acceptable. Dialysis: unfit. Referral (MED.B.035(c), (e); AMC1 MED.B.035(b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -5177,7 +5178,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Calcul(s) : inapte et bilan ; apte avec OML en attendant le traitement ; sans OML après traitement réussi ; calculs parenchymateux résiduels : OML. Renvoi à l'évaluateur (MED.B.035(c), (e) ; AMC1 MED.B.035(c)). Résumé : se référer au texte officiel.",
+          "summary": "Calcul(s) : inapte et bilan ; apte avec OML en attendant le traitement ; sans OML après traitement réussi ; calculs parenchymateux résiduels : OML. Renvoi à l'AMS (MED.B.035(c), (e) ; AMC1 MED.B.035(c)). Résumé : se référer au texte officiel.",
           "summaryEn": "Calculi: unfit and investigate; fit with OML awaiting treatment; without OML after successful treatment; residual parenchymal calculi: OML. Referral (MED.B.035(c), (e); AMC1 MED.B.035(c)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -5263,7 +5264,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Chirurgie majeure : inapte jusqu'à récupération complète, asymptomatique, risque minime. Néphrectomie compensée sans HTA ni urémie : apte possible. Cystectomie totale : OML si fonction urinaire satisfaisante, sans infection ni récidive. Renvoi à l'évaluateur (MED.B.035(d), (e) ; AMC1 MED.B.035(d)). Résumé : se référer au texte officiel.",
+          "summary": "Chirurgie majeure : inapte jusqu'à récupération complète, asymptomatique, risque minime. Néphrectomie compensée sans HTA ni urémie : apte possible. Cystectomie totale : OML si fonction urinaire satisfaisante, sans infection ni récidive. Renvoi à l'AMS (MED.B.035(d), (e) ; AMC1 MED.B.035(d)). Résumé : se référer au texte officiel.",
           "summaryEn": "Major surgery: unfit until full recovery, asymptomatic, minimal risk. Compensated nephrectomy without hypertension or uraemia: fit possible. Total cystectomy: OML if satisfactory urinary function, no infection or recurrence. Referral (MED.B.035(d), (e); AMC1 MED.B.035(d)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -5343,7 +5344,7 @@
         {
           "medicalClass": "class1",
           "disposition": "fitWithLimitation",
-          "summary": "Apte avec OML si greffe compensée et tolérée avec immunosuppression minimale, après au moins 12 mois. Renvoi à l'évaluateur (AMC1 MED.B.035(d)(4)). Résumé : se référer au texte officiel.",
+          "summary": "Apte avec OML si greffe compensée et tolérée avec immunosuppression minimale, après au moins 12 mois. Renvoi à l'AMS (AMC1 MED.B.035(d)(4)). Résumé : se référer au texte officiel.",
           "summaryEn": "Fit with OML if fully compensated and tolerated with minimal immunosuppression, after at least 12 months. Referral (AMC1 MED.B.035(d)(4)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -5428,7 +5429,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Apte avec OML si le bilan ne montre aucune maladie associée pouvant être incapacitante ; suivi immunologique et neurologique fréquent, cardiologique selon le traitement. Affection définissant le sida : inapte. Renvoi à l'évaluateur (MED.B.040(b) ; AMC1 MED.B.040(d)). Résumé : se référer au texte officiel.",
+          "summary": "Apte avec OML si le bilan ne montre aucune maladie associée pouvant être incapacitante ; suivi immunologique et neurologique fréquent, cardiologique selon le traitement. Affection définissant le sida : inapte. Renvoi à l'AMS (MED.B.040(b) ; AMC1 MED.B.040(d)). Résumé : se référer au texte officiel.",
           "summaryEn": "Fit with OML if investigation shows no HIV-associated disease that may be incapacitating; frequent immunological and neurological review, cardiological depending on medication. AIDS-defining condition: unfit. Referral (MED.B.040(b); AMC1 MED.B.040(d)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -5832,8 +5833,8 @@
         {
           "medicalClass": "class1",
           "disposition": "fitWithLimitation",
-          "summary": "Apte avec OML jusqu'à la fin de la 26e semaine si l'AME l'estime apte après l'évaluation obstétricale ; l'AME pose et lève l'OML et informe l'évaluateur. Conseils écrits sur les complications. Reprise après récupération (MED.B.045(b) ; AMC1 MED.B.045(b)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit with OML until the end of week 26 if the AME finds her fit after obstetric evaluation; the AME imposes and removes the OML and informs the medical assessor. Written advice on complications. Resume after recovery (MED.B.045(b); AMC1 MED.B.045(b)). Summary: refer to the official text.",
+          "summary": "Apte avec OML jusqu'à la fin de la 26e semaine si l'AME l'estime apte après l'évaluation obstétricale ; l'AME pose et lève l'OML et informe l'AMS. Conseils écrits sur les complications. Reprise après récupération (MED.B.045(b) ; AMC1 MED.B.045(b)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit with OML until the end of week 26 if the AME finds her fit after obstetric evaluation; the AME imposes and removes the OML and informs the AMS. Written advice on complications. Resume after recovery (MED.B.045(b); AMC1 MED.B.045(b)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
           ]
@@ -6083,7 +6084,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; après guérison complète et examen du cas, aptitude possible selon la sévérité. Évaluation psychiatrique, SIC si apte. Traitement psychoactif d'entretien stable : OML possible ; tout changement de dose ou de molécule impose une nouvelle période d'inaptitude. Renvoi à l'évaluateur (MED.B.055(d), (f) ; AMC1 MED.B.055(c), (e)(3), (e)(5)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; après guérison complète et examen du cas, aptitude possible selon la sévérité. Évaluation psychiatrique, SIC si apte. Traitement psychoactif d'entretien stable : OML possible ; tout changement de dose ou de molécule impose une nouvelle période d'inaptitude. Renvoi à l'AMS (MED.B.055(d), (f) ; AMC1 MED.B.055(c), (e)(3), (e)(5)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; after full recovery and case review, fit possible depending on severity. Psychiatric evaluation, SIC if fit. Stable maintenance psychoactive medication: OML possible; any change of dose or drug requires a new unfit period. Referral (MED.B.055(d), (f); AMC1 MED.B.055(c), (e)(3), (e)(5)). Summary: refer to the official text.",
           "possibleLimitations": [
             "SIC",
@@ -6093,8 +6094,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Inapte ; aptitude possible après guérison, en consultation avec l'évaluateur. Traitement stable : OSL ou OPL possible (MED.B.055(f)(2) ; AMC2 MED.B.055(c)(4), (c)(7)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit; fit possible after recovery, in consultation with the medical assessor. Stable medication: OSL or OPL possible (MED.B.055(f)(2); AMC2 MED.B.055(c)(4), (c)(7)). Summary: refer to the official text.",
+          "summary": "Inapte ; aptitude possible après guérison, en consultation avec l'AMS. Traitement stable : OSL ou OPL possible (MED.B.055(f)(2) ; AMC2 MED.B.055(c)(4), (c)(7)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit; fit possible after recovery, in consultation with the AMS. Stable medication: OSL or OPL possible (MED.B.055(f)(2); AMC2 MED.B.055(c)(4), (c)(7)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OSL",
             "OPL"
@@ -6174,7 +6175,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Signes ou preuve établie : avis psychiatrique ou psychologique. Évaluation psychiatrique satisfaisante avant aptitude ; SIC si apte. Renvoi à l'évaluateur (MED.B.055(d), (f) ; AMC1 MED.B.055(c), (e)(6)). Résumé : se référer au texte officiel.",
+          "summary": "Signes ou preuve établie : avis psychiatrique ou psychologique. Évaluation psychiatrique satisfaisante avant aptitude ; SIC si apte. Renvoi à l'AMS (MED.B.055(d), (f) ; AMC1 MED.B.055(c), (e)(6)). Résumé : se référer au texte officiel.",
           "summaryEn": "Signs or established evidence: psychiatric or psychological opinion. Satisfactory psychiatric evaluation before a fit assessment; SIC if fit. Referral (MED.B.055(d), (f); AMC1 MED.B.055(c), (e)(6)). Summary: refer to the official text.",
           "possibleLimitations": [
             "SIC"
@@ -6183,8 +6184,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Avis psychiatrique ; décision en consultation avec l'évaluateur (AMC2 MED.B.055(c)(5)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Psychiatric opinion; decision in consultation with the medical assessor (AMC2 MED.B.055(c)(5)). Summary: refer to the official text.",
+          "summary": "Avis psychiatrique ; décision en consultation avec l'AMS (AMC2 MED.B.055(c)(5)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Psychiatric opinion; decision in consultation with the AMS (AMC2 MED.B.055(c)(5)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -6262,7 +6263,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte. Aptitude possible après 2 ans de sobriété documentée ; en revalidation ou renouvellement, plus tôt avec OML. Programme de soutien, tests d'alcool et de drogues, parfois à vie. Dépistage de drogues à l'examen initial ; test positif confirmé : évaluation psychiatrique. Renvoi à l'évaluateur (MED.B.055(b), (c), (f) ; AMC1 MED.B.055(d), (e)(8)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte. Aptitude possible après 2 ans de sobriété documentée ; en revalidation ou renouvellement, plus tôt avec OML. Programme de soutien, tests d'alcool et de drogues, parfois à vie. Dépistage de drogues à l'examen initial ; test positif confirmé : évaluation psychiatrique. Renvoi à l'AMS (MED.B.055(b), (c), (f) ; AMC1 MED.B.055(d), (e)(8)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit. Fit possible after 2 years of documented sobriety; at revalidation or renewal, earlier with OML. Support programme, drug and alcohol testing, possibly indefinitely. Drug screening at initial examination; confirmed positive test: psychiatric evaluation. Referral (MED.B.055(b), (c), (f); AMC1 MED.B.055(d), (e)(8)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -6350,15 +6351,15 @@
         {
           "medicalClass": "class1",
           "disposition": "unfit",
-          "summary": "Schizophrénie, trouble schizotypique ou délirant : inapte, sauf si l'évaluateur conclut à un diagnostic initial erroné, ou épisode unique de délire de cause claire sans séquelle. Psychose fonctionnelle : inapte, sauf cause transitoire identifiée, disparue et risque de récidive minime (MED.B.055(g) ; AMC1 MED.B.055(e)(1), (e)(4)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Schizophrenia, schizotypal or delusional disorder: unfit, unless the assessor concludes the original diagnosis was wrong, or single delirium episode of clear cause without impairment. Functional psychosis: unfit, unless transient cause identified, ceased and minimal recurrence risk (MED.B.055(g); AMC1 MED.B.055(e)(1), (e)(4)). Summary: refer to the official text.",
+          "summary": "Schizophrénie, trouble schizotypique ou délirant : inapte, sauf si l'AMS conclut à un diagnostic initial erroné, ou épisode unique de délire de cause claire sans séquelle. Psychose fonctionnelle : inapte, sauf cause transitoire identifiée, disparue et risque de récidive minime (MED.B.055(g) ; AMC1 MED.B.055(e)(1), (e)(4)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Schizophrenia, schizotypal or delusional disorder: unfit, unless the AMS concludes the original diagnosis was wrong, or single delirium episode of clear cause without impairment. Functional psychosis: unfit, unless transient cause identified, ceased and minimal recurrence risk (MED.B.055(g); AMC1 MED.B.055(e)(1), (e)(4)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "unfit",
-          "summary": "Mêmes règles, en consultation avec l'évaluateur (MED.B.055(g) ; AMC2 MED.B.055(c)(1), (c)(3)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules, in consultation with the medical assessor (MED.B.055(g); AMC2 MED.B.055(c)(1), (c)(3)). Summary: refer to the official text.",
+          "summary": "Mêmes règles, en consultation avec l'AMS (MED.B.055(g) ; AMC2 MED.B.055(c)(1), (c)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules, in consultation with the AMS (MED.B.055(g); AMC2 MED.B.055(c)(1), (c)(3)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -6431,15 +6432,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; aptitude possible après examen du cas et évaluation psychiatrique ou psychologique satisfaisante, parfois neuropsychologique. Renvoi à l'évaluateur (MED.B.055(e), (f) ; AMC1 MED.B.055(e)(9)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; aptitude possible après examen du cas et évaluation psychiatrique ou psychologique satisfaisante, parfois neuropsychologique. Renvoi à l'AMS (MED.B.055(e), (f) ; AMC1 MED.B.055(e)(9)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; fit possible after case review and satisfactory psychiatric or psychological evaluation, sometimes neuropsychological. Referral (MED.B.055(e), (f); AMC1 MED.B.055(e)(9)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Inapte ; aptitude possible après évaluation, en consultation avec l'évaluateur (AMC2 MED.B.055(c)(9)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit; fit possible after evaluation, in consultation with the medical assessor (AMC2 MED.B.055(c)(9)). Summary: refer to the official text.",
+          "summary": "Inapte ; aptitude possible après évaluation, en consultation avec l'AMS (AMC2 MED.B.055(c)(9)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit; fit possible after evaluation, in consultation with the AMS (AMC2 MED.B.055(c)(9)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -6513,7 +6514,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Signes ou preuve établie : avis psychiatrique ou psychologique ; évaluation satisfaisante avant aptitude, SIC si apte. Psychostimulants : traitement psychoactif, apte seulement si stable (OML). Renvoi à l'évaluateur (MED.B.055(d) ; AMC1 MED.B.055(c), (e)(3), (e)(7)). Résumé : se référer au texte officiel.",
+          "summary": "Signes ou preuve établie : avis psychiatrique ou psychologique ; évaluation satisfaisante avant aptitude, SIC si apte. Psychostimulants : traitement psychoactif, apte seulement si stable (OML). Renvoi à l'AMS (MED.B.055(d) ; AMC1 MED.B.055(c), (e)(3), (e)(7)). Résumé : se référer au texte officiel.",
           "summaryEn": "Signs or established evidence: psychiatric or psychological opinion; satisfactory evaluation before a fit assessment, SIC if fit. Stimulants: psychoactive medication, fit only if stable (OML). Referral (MED.B.055(d); AMC1 MED.B.055(c), (e)(3), (e)(7)). Summary: refer to the official text.",
           "possibleLimitations": [
             "SIC",
@@ -6523,8 +6524,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Avis psychiatrique ; décision en consultation avec l'évaluateur ; traitement stable : OSL ou OPL (AMC2 MED.B.055(c)(6), (c)(7)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Psychiatric opinion; decision in consultation with the medical assessor; stable medication: OSL or OPL (AMC2 MED.B.055(c)(6), (c)(7)). Summary: refer to the official text.",
+          "summary": "Avis psychiatrique ; décision en consultation avec l'AMS ; traitement stable : OSL ou OPL (AMC2 MED.B.055(c)(6), (c)(7)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Psychiatric opinion; decision in consultation with the AMS; stable medication: OSL or OPL (AMC2 MED.B.055(c)(6), (c)(7)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OSL",
             "OPL"
@@ -6870,7 +6871,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Apte si évaluation satisfaisante. Renvoi à l'évaluateur si myopie > −6, astigmatisme > 2, anisométropie > 2 ou hypermétropie > +5 dioptries (avec 1,0 corrigé par œil). Lentilles si hypermétropie > +5 ou anisométropie > 3. Contrôle par un spécialiste tous les 5 ans (−3 à −6, +3 à +5, 2 à 3 D) ou 2 ans (au-delà) (MED.B.070(c) ; AMC1 MED.B.070(d)). Résumé : se référer au texte officiel.",
+          "summary": "Apte si évaluation satisfaisante. Renvoi à l'AMS si myopie > −6, astigmatisme > 2, anisométropie > 2 ou hypermétropie > +5 dioptries (avec 1,0 corrigé par œil). Lentilles si hypermétropie > +5 ou anisométropie > 3. Contrôle par un spécialiste tous les 5 ans (−3 à −6, +3 à +5, 2 à 3 D) ou 2 ans (au-delà) (MED.B.070(c) ; AMC1 MED.B.070(d)). Résumé : se référer au texte officiel.",
           "summaryEn": "Fit if satisfactory evaluation. Referral if myopia > −6, astigmatism > 2, anisometropia > 2 or hypermetropia > +5 dioptres (with 1.0 corrected each eye). Contact lenses if hypermetropia > +5 or anisometropia > 3. Specialist review every 5 years (−3 to −6, +3 to +5, 2 to 3 D) or 2 years (beyond) (MED.B.070(c); AMC1 MED.B.070(d)). Summary: refer to the official text.",
           "possibleLimitations": [
             "VDL"
@@ -6956,7 +6957,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Examen initial : inapte. Revalidation : renvoi à l'évaluateur ; apte avec OML si champ acceptable, période d'adaptation, œil sain à 1,0 et N14/N5, pathologie acceptable et vol de contrôle médical satisfaisant. Défaut de champ sans perte centrale : apte si champ binoculaire normal (MED.B.070(b)(1), (e) ; AMC1 MED.B.070(f)). Résumé : se référer au texte officiel.",
+          "summary": "Examen initial : inapte. Revalidation : renvoi à l'AMS ; apte avec OML si champ acceptable, période d'adaptation, œil sain à 1,0 et N14/N5, pathologie acceptable et vol de contrôle médical satisfaisant. Défaut de champ sans perte centrale : apte si champ binoculaire normal (MED.B.070(b)(1), (e) ; AMC1 MED.B.070(f)). Résumé : se référer au texte officiel.",
           "summaryEn": "Initial: unfit. Revalidation: referral; fit with OML if field acceptable, adaptation period, good eye 1.0 and N14/N5, acceptable pathology and satisfactory medical flight test. Field defect without central loss: fit if binocular field normal (MED.B.070(b)(1), (e); AMC1 MED.B.070(f)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -6965,8 +6966,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Apte en consultation avec l'évaluateur après évaluation ophtalmologique : mêmes conditions, vol de contrôle médical (MED.B.070(b)(2) ; AMC2 MED.B.070(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit in consultation with the medical assessor after ophthalmological evaluation: same conditions, medical flight test (MED.B.070(b)(2); AMC2 MED.B.070(c)). Summary: refer to the official text.",
+          "summary": "Apte en consultation avec l'AMS après évaluation ophtalmologique : mêmes conditions, vol de contrôle médical (MED.B.070(b)(2) ; AMC2 MED.B.070(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit in consultation with the AMS after ophthalmological evaluation: same conditions, medical flight test (MED.B.070(b)(2); AMC2 MED.B.070(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -7368,7 +7369,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Kératocône : apte si exigences remplies avec correction et suivi ophtalmologique périodique ; renvoi à l'évaluateur. Tout cas anormal ou douteux : ophtalmologue ; examens requis inscrits en limitation (MED.B.070(c)(4) ; AMC1 MED.B.070(a), (g)). Résumé : se référer au texte officiel.",
+          "summary": "Kératocône : apte si exigences remplies avec correction et suivi ophtalmologique périodique ; renvoi à l'AMS. Tout cas anormal ou douteux : ophtalmologue ; examens requis inscrits en limitation (MED.B.070(c)(4) ; AMC1 MED.B.070(a), (g)). Résumé : se référer au texte officiel.",
           "summaryEn": "Keratoconus: fit if requirements met with correction and periodic ophthalmological review; referral. Any abnormal or doubtful case: ophthalmologist; required examinations recorded as a limitation (MED.B.070(c)(4); AMC1 MED.B.070(a), (g)). Summary: refer to the official text.",
           "possibleLimitations": [
             "SIC"
@@ -7453,7 +7454,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Audiométrie à l'initial, puis tous les 5 ans jusqu'à 40 ans, tous les 2 ans jusqu'à 60 ans, puis chaque année. Initial : ≤ 35 dB à 500, 1000, 2000 Hz et ≤ 50 dB à 3000 Hz par oreille. Au-delà en revalidation : audition fonctionnelle (test de discrimination ou en cockpit). Appareils : optimaux, tolérés, adaptés à l'aviation. Renvoi à l'évaluateur (MED.B.080(a), (c)(1) ; AMC1 MED.B.080(a)). Résumé : se référer au texte officiel.",
+          "summary": "Audiométrie à l'initial, puis tous les 5 ans jusqu'à 40 ans, tous les 2 ans jusqu'à 60 ans, puis chaque année. Initial : ≤ 35 dB à 500, 1000, 2000 Hz et ≤ 50 dB à 3000 Hz par oreille. Au-delà en revalidation : audition fonctionnelle (test de discrimination ou en cockpit). Appareils : optimaux, tolérés, adaptés à l'aviation. Renvoi à l'AMS (MED.B.080(a), (c)(1) ; AMC1 MED.B.080(a)). Résumé : se référer au texte officiel.",
           "summaryEn": "Audiometry at initial, then every 5 years to 40, every 2 years to 60, then yearly. Initial: ≤ 35 dB at 500, 1000, 2000 Hz and ≤ 50 dB at 3000 Hz each ear. Beyond at revalidation: functional hearing (discrimination or flight deck test). Aids: optimal, tolerated, suitable for aviation. Referral (MED.B.080(a), (c)(1); AMC1 MED.B.080(a)). Summary: refer to the official text.",
           "possibleLimitations": [
             "HAL"
@@ -7462,8 +7463,8 @@
         {
           "medicalClass": "class2",
           "disposition": "fitWithLimitation",
-          "summary": "Voix conversationnelle à 2 m, dos tourné ; audiométrie si IR. Hypoacousie : apte si test de discrimination ou en cockpit satisfaisant ; IR : en consultation avec l'évaluateur. Surdité profonde : SSL « radio non obligatoire » (MED.B.080(c)(3) ; AMC2 MED.B.080(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Conversational speech at 2 m, back turned; audiometry if IR. Hearing loss: fit if discrimination or cockpit test satisfactory; IR: in consultation with the medical assessor. Profound deafness: SSL 'radio not mandatory' (MED.B.080(c)(3); AMC2 MED.B.080(a)). Summary: refer to the official text.",
+          "summary": "Voix conversationnelle à 2 m, dos tourné ; audiométrie si IR. Hypoacousie : apte si test de discrimination ou en cockpit satisfaisant ; IR : en consultation avec l'AMS. Surdité profonde : SSL « radio non obligatoire » (MED.B.080(c)(3) ; AMC2 MED.B.080(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Conversational speech at 2 m, back turned; audiometry if IR. Hearing loss: fit if discrimination or cockpit test satisfactory; IR: in consultation with the AMS. Profound deafness: SSL 'radio not mandatory' (MED.B.080(c)(3); AMC2 MED.B.080(a)). Summary: refer to the official text.",
           "possibleLimitations": [
             "HAL",
             "SSL"
@@ -7545,15 +7546,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; apte après récupération complète. Nystagmus spontané ou positionnel : bilan vestibulaire complet ; réponses caloriques ou rotatoires très anormales : inapte. Renvoi à l'évaluateur (MED.B.080(b)(5), (c)(1) ; AMC1 MED.B.080(d)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; apte après récupération complète. Nystagmus spontané ou positionnel : bilan vestibulaire complet ; réponses caloriques ou rotatoires très anormales : inapte. Renvoi à l'AMS (MED.B.080(b)(5), (c)(1) ; AMC1 MED.B.080(d)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; fit after full recovery. Spontaneous or positional nystagmus: full vestibular evaluation; significantly abnormal caloric or rotational responses: unfit. Referral (MED.B.080(b)(5), (c)(1); AMC1 MED.B.080(d)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Inapte jusqu'à récupération complète ; en consultation avec l'évaluateur (MED.B.080(c)(2) ; AMC2 MED.B.080(d)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Unfit pending full recovery; in consultation with the medical assessor (MED.B.080(c)(2); AMC2 MED.B.080(d)). Summary: refer to the official text.",
+          "summary": "Inapte jusqu'à récupération complète ; en consultation avec l'AMS (MED.B.080(c)(2) ; AMC2 MED.B.080(d)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Unfit pending full recovery; in consultation with the AMS (MED.B.080(c)(2); AMC2 MED.B.080(d)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -7713,15 +7714,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Dysfonction tubaire permanente : apte si bilan ORL satisfaisant ; renvoi à l'évaluateur. Sinusite : inapte jusqu'à guérison. Obstruction nasale ou malformation significative : apte si bilan ORL satisfaisant (MED.B.080(c)(1) ; AMC1 MED.B.080(e), (h), (i)). Résumé : se référer au texte officiel.",
+          "summary": "Dysfonction tubaire permanente : apte si bilan ORL satisfaisant ; renvoi à l'AMS. Sinusite : inapte jusqu'à guérison. Obstruction nasale ou malformation significative : apte si bilan ORL satisfaisant (MED.B.080(c)(1) ; AMC1 MED.B.080(e), (h), (i)). Résumé : se référer au texte officiel.",
           "summaryEn": "Permanent tube dysfunction: fit if ENT evaluation satisfactory; referral. Sinusitis: unfit until recovery. Significant nasal obstruction or malformation: fit if ENT evaluation satisfactory (MED.B.080(c)(1); AMC1 MED.B.080(e), (h), (i)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Mêmes règles ; dysfonction tubaire en consultation avec l'évaluateur (MED.B.080(c)(2) ; AMC2 MED.B.080(e), (h), (i)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules; tube dysfunction in consultation with the medical assessor (MED.B.080(c)(2); AMC2 MED.B.080(e), (h), (i)). Summary: refer to the official text.",
+          "summary": "Mêmes règles ; dysfonction tubaire en consultation avec l'AMS (MED.B.080(c)(2) ; AMC2 MED.B.080(e), (h), (i)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules; tube dysfunction in consultation with the AMS (MED.B.080(c)(2); AMC2 MED.B.080(e), (h), (i)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -7884,7 +7885,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte si l'affection peut compromettre la sécurité. Doute (eczéma, psoriasis sévère, urticaire, éruption médicamenteuse ou bulleuse) : renvoi à l'évaluateur. Revoir les effets systémiques des traitements (photothérapie, immunosuppresseurs, biothérapies) (MED.B.085 ; AMC1 MED.B.085(a), (b)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte si l'affection peut compromettre la sécurité. Doute (eczéma, psoriasis sévère, urticaire, éruption médicamenteuse ou bulleuse) : renvoi à l'AMS. Revoir les effets systémiques des traitements (photothérapie, immunosuppresseurs, biothérapies) (MED.B.085 ; AMC1 MED.B.085(a), (b)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit if likely to jeopardise safety. Doubt (eczema, severe psoriasis, urticaria, drug or bullous eruption): referral. Review systemic effects of treatments (phototherapy, immunosuppressants, biologics) (MED.B.085; AMC1 MED.B.085(a), (b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -7967,7 +7968,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Doute : renvoi à l'évaluateur ; maladie systémique sous-jacente à prendre en compte (AMC1 MED.B.085(a), (c)). Résumé : se référer au texte officiel.",
+          "summary": "Doute : renvoi à l'AMS ; maladie systémique sous-jacente à prendre en compte (AMC1 MED.B.085(a), (c)). Résumé : se référer au texte officiel.",
           "summaryEn": "Doubt: referral; underlying systemic illness to consider (AMC1 MED.B.085(a), (c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -8133,7 +8134,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Évaluation oncologique satisfaisante ; renvoi à l'évaluateur. Apte si absence de maladie résiduelle dangereuse après traitement primaire, délai adapté au type de tumeur, risque d'incapacitation par récidive ou métastase suffisamment bas, pas de séquelle du traitement (attention aux anthracyclines) ; rapports de suivi oncologique ; OML si approprié (MED.B.090(a) ; AMC1 MED.B.090(a), (b)). Résumé : se référer au texte officiel.",
+          "summary": "Évaluation oncologique satisfaisante ; renvoi à l'AMS. Apte si absence de maladie résiduelle dangereuse après traitement primaire, délai adapté au type de tumeur, risque d'incapacitation par récidive ou métastase suffisamment bas, pas de séquelle du traitement (attention aux anthracyclines) ; rapports de suivi oncologique ; OML si approprié (MED.B.090(a) ; AMC1 MED.B.090(a), (b)). Résumé : se référer au texte officiel.",
           "summaryEn": "Satisfactory oncological evaluation; referral. Fit if no residual malignant disease likely to jeopardise safety after primary treatment, time appropriate to tumour type, sufficiently low risk of incapacitation from recurrence or metastasis, no treatment sequelae (attention to anthracyclines); oncology follow-up reports; OML as appropriate (MED.B.090(a); AMC1 MED.B.090(a), (b)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -8142,8 +8143,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "En consultation avec l'évaluateur ; apte si absence de maladie résiduelle dangereuse après traitement primaire, délai adapté au type de tumeur, risque d'incapacitation par récidive ou métastase suffisamment bas, pas de séquelle du traitement ; suivi oncologique organisé (MED.B.090(a) ; AMC2 MED.B.090(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "In consultation with the medical assessor; fit if no residual malignant disease likely to jeopardise safety after primary treatment, time appropriate to tumour type, sufficiently low risk of incapacitation from recurrence or metastasis, no treatment sequelae; oncology follow-up arranged (MED.B.090(a); AMC2 MED.B.090(a)). Summary: refer to the official text.",
+          "summary": "En consultation avec l'AMS ; apte si absence de maladie résiduelle dangereuse après traitement primaire, délai adapté au type de tumeur, risque d'incapacitation par récidive ou métastase suffisamment bas, pas de séquelle du traitement ; suivi oncologique organisé (MED.B.090(a) ; AMC2 MED.B.090(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "In consultation with the AMS; fit if no residual malignant disease likely to jeopardise safety after primary treatment, time appropriate to tumour type, sufficiently low risk of incapacitation from recurrence or metastasis, no treatment sequelae; oncology follow-up arranged (MED.B.090(a); AMC2 MED.B.090(a)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -8466,7 +8467,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte si taille assise, longueur des bras et jambes ou force insuffisantes ; apte possible pour un type d'aéronef donné, démontré si besoin par un vol ou un test au simulateur, avec limitation. En cas de doute : renvoi à l'évaluateur (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte si taille assise, longueur des bras et jambes ou force insuffisantes ; apte possible pour un type d'aéronef donné, démontré si besoin par un vol ou un test au simulateur, avec limitation. En cas de doute : renvoi à l'AMS (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit if sitting height, arm and leg length or strength insufficient; fit possible for a given aircraft type, demonstrated if needed by a medical flight or simulator test, with limitation. If in doubt: referral (MED.B.050(a), (c)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OAL"
@@ -8475,8 +8476,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Mêmes règles ; limitation au type d'aéronef ; en cas de doute, en consultation avec l'évaluateur (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules; limitation to aircraft type; if in doubt, in consultation with the medical assessor (MED.B.050(a), (c)). Summary: refer to the official text.",
+          "summary": "Mêmes règles ; limitation au type d'aéronef ; en cas de doute, en consultation avec l'AMS (MED.B.050(a), (c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules; limitation to aircraft type; if in doubt, in consultation with the AMS (MED.B.050(a), (c)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OAL"
           ]
@@ -8803,7 +8804,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte si usage fonctionnel insuffisant ; apte pour un type d'aéronef donné si démontré par vol ou test au simulateur, avec limitation. Renvoi à l'évaluateur en cas de doute (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte si usage fonctionnel insuffisant ; apte pour un type d'aéronef donné si démontré par vol ou test au simulateur, avec limitation. Renvoi à l'AMS en cas de doute (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit if functional use insufficient; fit for a given aircraft type if demonstrated by medical flight or simulator test, with limitation. Referral if in doubt (MED.B.050(b), (c)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OAL"
@@ -8812,8 +8813,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Mêmes règles, en consultation avec l'évaluateur en cas de doute ; limitation au type, adaptations possibles (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules, in consultation with the medical assessor if in doubt; type limitation, adaptations possible (MED.B.050(b), (c)). Summary: refer to the official text.",
+          "summary": "Mêmes règles, en consultation avec l'AMS en cas de doute ; limitation au type, adaptations possibles (MED.B.050(b), (c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules, in consultation with the AMS if in doubt; type limitation, adaptations possible (MED.B.050(b), (c)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OAL"
           ]
@@ -8973,7 +8974,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Ishihara à l'examen initial (15 premières planches sans erreur). Échec : renvoi à l'évaluateur et test complémentaire (anomaloscope, lanterne ou CAD < 6 SN deutan, < 12 SN protan). Trichromate normal ou « colour safe » requis ; échec : inapte. HEMS monopilote : test dès 60 ans puis chaque année (MED.B.075 ; AMC1 MED.B.075). Résumé : se référer au texte officiel.",
+          "summary": "Ishihara à l'examen initial (15 premières planches sans erreur). Échec : renvoi à l'AMS et test complémentaire (anomaloscope, lanterne ou CAD < 6 SN deutan, < 12 SN protan). Trichromate normal ou « colour safe » requis ; échec : inapte. HEMS monopilote : test dès 60 ans puis chaque année (MED.B.075 ; AMC1 MED.B.075). Résumé : se référer au texte officiel.",
           "summaryEn": "Ishihara at initial exam (first 15 plates without error). Failure: referral and further testing (anomaloscope, lantern or CAD < 6 SN deutan, < 12 SN protan). Normal trichromat or colour safe required; failure: unfit. Single-pilot HEMS: test from 60 then yearly (MED.B.075; AMC1 MED.B.075). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -9060,7 +9061,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Épilepsie : inapte, sauf épilepsie bénigne de l'enfance à très faible risque et plus de 10 ans sans récidive ni traitement. Toute crise convulsive après 5 ans : inapte. Crise symptomatique aiguë à très faible risque : aptitude possible après bilan neurologique. Crise unique non fébrile, 10 ans sans récidive hors traitement, sans prédisposition : apte avec OML. Renvoi à l'évaluateur (MED.B.065 ; AMC1 MED.B.065(a)). Résumé : se référer au texte officiel.",
+          "summary": "Épilepsie : inapte, sauf épilepsie bénigne de l'enfance à très faible risque et plus de 10 ans sans récidive ni traitement. Toute crise convulsive après 5 ans : inapte. Crise symptomatique aiguë à très faible risque : aptitude possible après bilan neurologique. Crise unique non fébrile, 10 ans sans récidive hors traitement, sans prédisposition : apte avec OML. Renvoi à l'AMS (MED.B.065 ; AMC1 MED.B.065(a)). Résumé : se référer au texte officiel.",
           "summaryEn": "Epilepsy: unfit, except benign childhood epilepsy at very low risk and over 10 years without recurrence or treatment. Any convulsive episode after age 5: unfit. Acute symptomatic seizure at very low risk: fit possible after neurological evaluation. Single afebrile seizure, 10 years without recurrence off treatment, no predisposition: fit with OML. Referral (MED.B.065; AMC1 MED.B.065(a)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -9069,8 +9070,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Apte si crise unique non fébrile à très faible risque, 10 ans sans récidive hors traitement et sans prédisposition ; en consultation avec l'évaluateur (MED.B.065 ; AMC2 MED.B.065(a)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Fit if single afebrile seizure at very low risk, 10 years without recurrence off treatment and no predisposition; in consultation with the medical assessor (MED.B.065; AMC2 MED.B.065(a)). Summary: refer to the official text.",
+          "summary": "Apte si crise unique non fébrile à très faible risque, 10 ans sans récidive hors traitement et sans prédisposition ; en consultation avec l'AMS (MED.B.065 ; AMC2 MED.B.065(a)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Fit if single afebrile seizure at very low risk, 10 years without recurrence off treatment and no predisposition; in consultation with the AMS (MED.B.065; AMC2 MED.B.065(a)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -9144,15 +9145,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Épisodes récurrents de cause incertaine : inapte. Épisode unique expliqué : aptitude possible ; récidive : inapte. Renvoi à l'évaluateur. Syncope cardiaque ou vasovagale : voir Cardiovasculaire (MED.B.065(a)(2), (b)(7) ; AMC1 MED.B.065(e)). Résumé : se référer au texte officiel.",
+          "summary": "Épisodes récurrents de cause incertaine : inapte. Épisode unique expliqué : aptitude possible ; récidive : inapte. Renvoi à l'AMS. Syncope cardiaque ou vasovagale : voir Cardiovasculaire (MED.B.065(a)(2), (b)(7) ; AMC1 MED.B.065(e)). Résumé : se référer au texte officiel.",
           "summaryEn": "Recurrent episodes of uncertain cause: unfit. Single explained episode: fit possible; recurrence: unfit. Referral. Cardiac or vasovagal syncope: see Cardiovascular (MED.B.065(a)(2), (b)(7); AMC1 MED.B.065(e)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Mêmes règles, en consultation avec l'évaluateur (MED.B.065). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same rules, in consultation with the medical assessor (MED.B.065). Summary: refer to the official text.",
+          "summary": "Mêmes règles, en consultation avec l'AMS (MED.B.065). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same rules, in consultation with the AMS (MED.B.065). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -9227,7 +9228,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Migraine ou céphalées périodiques sévères à risque : inapte ; aptitude possible après évaluation (auras, perte de champ visuel, fréquence, sévérité, traitement) ; limitations possibles. Renvoi à l'évaluateur (MED.B.065(b)(6) ; AMC1 MED.B.065(d)). Résumé : se référer au texte officiel.",
+          "summary": "Migraine ou céphalées périodiques sévères à risque : inapte ; aptitude possible après évaluation (auras, perte de champ visuel, fréquence, sévérité, traitement) ; limitations possibles. Renvoi à l'AMS (MED.B.065(b)(6) ; AMC1 MED.B.065(d)). Résumé : se référer au texte officiel.",
           "summaryEn": "Migraine or severe periodic headaches with risk: unfit; fit possible after evaluation (auras, visual field loss, frequency, severity, therapy); limitations may apply. Referral (MED.B.065(b)(6); AMC1 MED.B.065(d)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OML"
@@ -9236,8 +9237,8 @@
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Mêmes critères d'évaluation, en consultation avec l'évaluateur ; limitations possibles (AMC2 MED.B.065(c)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Same evaluation criteria, in consultation with the medical assessor; limitations may apply (AMC2 MED.B.065(c)). Summary: refer to the official text.",
+          "summary": "Mêmes critères d'évaluation, en consultation avec l'AMS ; limitations possibles (AMC2 MED.B.065(c)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Same evaluation criteria, in consultation with the AMS; limitations may apply (AMC2 MED.B.065(c)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OSL",
             "OPL"
@@ -9315,7 +9316,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et fonction locomotrice suffisante (AMC1 MED.B.050). Déficit résiduel : bilan cardiologique et vol de contrôle médical. Renvoi à l'évaluateur (MED.B.065(b)(11) ; AMC1 MED.B.065(h)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et fonction locomotrice suffisante (AMC1 MED.B.050). Déficit résiduel : bilan cardiologique et vol de contrôle médical. Renvoi à l'AMS (MED.B.065(b)(11) ; AMC1 MED.B.065(h)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; fit possible if neurological evaluation satisfactory and musculoskeletal function sufficient (AMC1 MED.B.050). Residual deficit: cardiological evaluation and medical flight test. Referral (MED.B.065(b)(11); AMC1 MED.B.065(h)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -9397,7 +9398,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Perte de connaissance ou lésion pénétrante : bilan par un neurologue ; aptitude si récupération complète et risque d'épilepsie suffisamment bas. Renvoi à l'évaluateur (MED.B.065(b)(8), (9) ; AMC1 MED.B.065(f)). Résumé : se référer au texte officiel.",
+          "summary": "Perte de connaissance ou lésion pénétrante : bilan par un neurologue ; aptitude si récupération complète et risque d'épilepsie suffisamment bas. Renvoi à l'AMS (MED.B.065(b)(8), (9) ; AMC1 MED.B.065(f)). Résumé : se référer au texte officiel.",
           "summaryEn": "Loss of consciousness or penetrating injury: neurologist evaluation; fit if full recovery and sufficiently low epilepsy risk. Referral (MED.B.065(b)(8), (9); AMC1 MED.B.065(f)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -9481,7 +9482,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Maladie à risque pour la sécurité : inapte ; pertes fonctionnelles mineures d'une maladie stable : aptitude possible après bilan complet incluant un vol de contrôle médical (éventuellement au simulateur). Renvoi à l'évaluateur (MED.B.065(b)(4), (5) ; AMC1 MED.B.065(c)). Résumé : se référer au texte officiel.",
+          "summary": "Maladie à risque pour la sécurité : inapte ; pertes fonctionnelles mineures d'une maladie stable : aptitude possible après bilan complet incluant un vol de contrôle médical (éventuellement au simulateur). Renvoi à l'AMS (MED.B.065(b)(4), (5) ; AMC1 MED.B.065(c)). Résumé : se référer au texte officiel.",
           "summaryEn": "Disease hazardous to safety: unfit; minor functional loss from stable disease: fit possible after full evaluation including a medical flight test (possibly in a simulator). Referral (MED.B.065(b)(4), (5); AMC1 MED.B.065(c)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
@@ -9564,7 +9565,7 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et conditions locomotrices remplies (AMC1 MED.B.050). Renvoi à l'évaluateur (MED.B.065(b)(10) ; AMC1 MED.B.065(g)). Résumé : se référer au texte officiel.",
+          "summary": "Inapte ; aptitude possible si bilan neurologique satisfaisant et conditions locomotrices remplies (AMC1 MED.B.050). Renvoi à l'AMS (MED.B.065(b)(10) ; AMC1 MED.B.065(g)). Résumé : se référer au texte officiel.",
           "summaryEn": "Unfit; fit possible if neurological evaluation satisfactory and musculoskeletal conditions met (AMC1 MED.B.050). Referral (MED.B.065(b)(10); AMC1 MED.B.065(g)). Summary: refer to the official text.",
           "possibleLimitations": [
             "OAL"
@@ -9646,15 +9647,15 @@
         {
           "medicalClass": "class1",
           "disposition": "referral",
-          "summary": "EEG si l'anamnèse ou la clinique l'indique ; anomalies paroxystiques épileptiformes et ondes lentes focales : inapte. Renvoi à l'évaluateur (MED.B.065(b)(3) ; AMC1 MED.B.065(b)). Résumé : se référer au texte officiel.",
+          "summary": "EEG si l'anamnèse ou la clinique l'indique ; anomalies paroxystiques épileptiformes et ondes lentes focales : inapte. Renvoi à l'AMS (MED.B.065(b)(3) ; AMC1 MED.B.065(b)). Résumé : se référer au texte officiel.",
           "summaryEn": "EEG when indicated by history or clinical grounds; epileptiform paroxysmal abnormalities and focal slow waves: unfit. Referral (MED.B.065(b)(3); AMC1 MED.B.065(b)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
           "medicalClass": "class2",
           "disposition": "assess",
-          "summary": "Évaluation avant aptitude, en consultation avec l'évaluateur (MED.B.065(b)(3)). Résumé : se référer au texte officiel.",
-          "summaryEn": "Evaluation before a fit assessment, in consultation with the medical assessor (MED.B.065(b)(3)). Summary: refer to the official text.",
+          "summary": "Évaluation avant aptitude, en consultation avec l'AMS (MED.B.065(b)(3)). Résumé : se référer au texte officiel.",
+          "summaryEn": "Evaluation before a fit assessment, in consultation with the AMS (MED.B.065(b)(3)). Summary: refer to the official text.",
           "possibleLimitations": []
         },
         {
@@ -9875,9 +9876,9 @@
         "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
         "reference": "MED.B.030(a) : « an haemoglobin test at each aero-medical examination »"
       },
-      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie. Classe 1 : Hb anormale = renvoi à l'évaluateur (MED.B.030(c)) ; hématocrite < 32 % = inapte (AMC1 MED.B.030(b)).",
+      "why": "Dépister une anémie, une polyglobulie ou une hémoglobinopathie. Classe 1 : Hb anormale = renvoi à l'AMS (MED.B.030(c)) ; hématocrite < 32 % = inapte (AMC1 MED.B.030(b)).",
       "examEn": "Haemoglobin",
-      "whyEn": "Screening for anaemia, polycythaemia or haemoglobinopathy. Class 1: abnormal Hb = referral to the medical assessor (MED.B.030(c)); haematocrit < 32 % = unfit (AMC1 MED.B.030(b))."
+      "whyEn": "Screening for anaemia, polycythaemia or haemoglobinopathy. Class 1: abnormal Hb = referral to the AMS (MED.B.030(c)); haematocrit < 32 % = unfit (AMC1 MED.B.030(b))."
     },
     {
       "id": "hb_c2",
