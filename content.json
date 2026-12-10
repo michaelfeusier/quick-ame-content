@@ -10266,6 +10266,54 @@
       "whyEn": "Class 1: comprehensive ENT examination at the initial examination, then when clinically indicated (single-pilot HEMS: at the first revalidation after age 60)."
     },
     {
+      "id": "sante_mentale_c1",
+      "exam": "Évaluation complète de la santé mentale",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.055(a), AMC1 MED.B.055(a), GM1 MED.B.055"
+      },
+      "why": "MED.B.055(a) : « Comprehensive mental health assessment shall form part of the initial class 1 aero-medical examination. » Contenu à documenter : AMC1 MED.B.055(a)(3) ; symptômes et aspects à examiner : GM1 MED.B.055. Aux revalidations et renouvellements : revue selon AMC1 MED.B.055(b).",
+      "examEn": "Comprehensive mental health assessment",
+      "whyEn": "MED.B.055(a): “Comprehensive mental health assessment shall form part of the initial class 1 aero-medical examination.” Content to document: AMC1 MED.B.055(a)(3); symptoms and aspects to consider: GM1 MED.B.055. At revalidation and renewal: review according to AMC1 MED.B.055(b)."
+    },
+    {
+      "id": "drogues_alcool_c1",
+      "exam": "Dépistage des drogues et de l'alcool",
+      "classes": [
+        "class1"
+      ],
+      "atInitial": true,
+      "intervals": [
+        {
+          "everyYears": -1
+        }
+      ],
+      "firstExamAfterAges": [],
+      "source": {
+        "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026, Règl. (UE) 2024/2076)",
+        "asOf": "2026-12-10",
+        "verified": true,
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew",
+        "reference": "MED.B.055(b), GM2 MED.B.055"
+      },
+      "why": "MED.B.055(b) : « Drugs and alcohol screening shall form part of the initial class 1 aero-medical examination. » Tests : GM2 MED.B.055(a), information sur la consommation à moyen terme, tests acceptés au niveau national par l'autorité compétente.",
+      "examEn": "Drugs and alcohol screening",
+      "whyEn": "MED.B.055(b): “Drugs and alcohol screening shall form part of the initial class 1 aero-medical examination.” Tests: GM2 MED.B.055(a), information on medium-term consumption, tests accepted at national level by the competent authority."
+    },
+    {
       "id": "lipides_c3",
       "exam": "Lipides sériques (cholestérol)",
       "classes": [
