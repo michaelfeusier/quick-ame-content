@@ -13515,7 +13515,8 @@
     "faaGeneralRule": "Délai général FAA : ne pas voler avant 5 demi-vies maximales après la dernière dose (à défaut 5 intervalles de dose). Tout médicament dont la notice met en garde contre la somnolence ou la conduite = pas de vol.",
     "easaPubTimes": {
       "aircrew": "2026-11-19T11:02:00Z",
-      "atco": "2026-11-26T11:44:49Z"
+      "atco": "2026-11-26T11:44:49Z",
+      "ara": "2026-11-19T11:02:00Z"
     },
     "classes": [
       {
@@ -14705,12 +14706,13 @@
   "drivingIndex": {
     "source": "AIPS (Refdata), informations professionnelles suisses",
     "sourceURL": "https://www.swissmedicinfo.ch/",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "entries": [
       {
         "id": "a/turkey/turkey/",
         "label": "a/turkey/turkey/",
         "names": [
+          "a/h",
           "a/turkey/turkey/",
           "influenzavirus-oberflächenantigene",
           "inaktiviert",
@@ -14720,24 +14722,23 @@
           "die von der weltgesundheitsorganisation",
           "inactivés",
           "des types a/h",
-          "a/h",
           "der typen a/h",
           "influenzaviren der folgenden stämme*"
         ],
         "atc": "J07BB02",
         "products": [
+          "FLUARIX",
           "Celldemic",
           "Incellipan",
           "Flucelvax",
           "Vaxigrip",
           "Efluelda",
           "Influvac",
-          "Foclivia",
-          "FLUARIX"
+          "Foclivia"
         ],
-        "fr": "Celldemic n’a aucun effet ou un effet négligeable sur l’aptitude à conduire des véhicules et à utiliser des machines. Cependant, certains effets indésirables mentionnés à la rubrique «Effets indésirables» peuvent avoir une influence sur l’aptitude à conduire ou à utiliser des machines.",
-        "de": "Celldemic hat einen vernachlässigbaren Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen. Allerdings können einige der in Abschnitt «Unerwünschte Wirkungen» genannten Nebenwirkungen Auswirkungen auf die Verkehrstüchtigkeit oder die Fähigkeit zum Bedienen von Maschinen haben.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/a3b214cb88f845f288e0f83545af5b6b-fr.html"
+        "fr": "Les effets de Fluarix sur l'aptitude à la conduite et l'utilisation de machines n'ont pas été étudiés. Certains des effets mentionnés sous «Effets indésirables» (p.ex. épuisement ou vertige) peuvent temporairement altérer l'aptitude à la conduite et à l'utilisation de machines.",
+        "de": "Zu den Auswirkungen auf die Fahrtüchtigkeit und die Fähigkeit zum Bedienen von Maschinen wurden keine Studien mit Fluarix durchgeführt. Einige der unter «Unerwünschte Wirkungen» aufgeführten Effekte (z.B. Erschöpfung oder Schwindelgefühl) könnten vorübergehend die Fahrtüchtigkeit und die Fähigkeit zum Bedienen von Maschinen beeinträchtigen.",
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/d1de13fd981a4aea88924e10f9e07cdb-fr.html"
       },
       {
         "id": "abacavir + lamivudine",
@@ -18112,23 +18113,23 @@
         "id": "azacitidinum",
         "label": "azacitidin",
         "names": [
-          "azacitidinum",
-          "azacitidin"
+          "azacitidin",
+          "azacitidinum"
         ],
         "atc": "L01BC07",
         "products": [
+          "Azacitidine Stada",
+          "Azacitidine Spirig HC",
           "Vidaza",
           "Azacitidin Accord",
           "Onureg",
-          "Azacitidine Stada",
           "Azacitidin Viatris",
           "Azacitidin Ideogen",
-          "Azacitidine Spirig HC",
           "Azacitidine Sandoz"
         ],
-        "fr": "Des réactions indésirables telles que des vertiges pouvant survenir, Vidaza peut avoir une influence sur l'aptitude à la conduite et à l'utilisation de machines. Il faudra renoncer dans ce cas à conduire un véhicule ou à utiliser des machines.",
-        "de": "Es können unerwünschte Reaktionen wie Schwindel auftreten, so dass Vidaza einen Einfluss auf die Fahrtüchtigkeit und die Fähigkeit, Maschinen zu bedienen, haben kann. In diesem Falle sollte vom Lenken von Fahrzeugen und Bedienen von Maschinen abgesehen werden.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/c04f2d9ca37548f1a0fc1b72b37cf566-fr.html"
+        "fr": "Des réactions indésirables telles que des vertiges pouvant survenir, Azacitidine Stada peut avoir une influence sur l'aptitude à la conduite et à l'utilisation de machines. Il faudra renoncer dans ce cas à conduire un véhicule ou à utiliser des machines.",
+        "de": "Es können unerwünschte Reaktionen wie Schwindel auftreten, so dass Azacitidin Stada einen Einfluss auf die Fahrtüchtigkeit und die Fähigkeit, Maschinen zu bedienen, haben kann. In diesem Falle sollte vom Lenken von Fahrzeugen und Bedienen von Maschinen abgesehen werden.",
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/84e36078ccc84b859d5e5c7bb4ae4a92-fr.html"
       },
       {
         "id": "azathioprinum",
@@ -27078,14 +27079,14 @@
         ],
         "atc": "A02BC05",
         "products": [
+          "Esomeprazol Zentiva",
           "Esoméprazole Spirig HC",
           "Esomeprazol-Mepha",
           "Esoméprazole MUT Sandoz",
           "Esomep",
           "Nexium",
           "Ésoméprazole axapharm",
-          "Esomeprazol Labatec",
-          "Esomeprazol Zentiva"
+          "Esomeprazol Labatec"
         ],
         "fr": "Esoméprazole Spirig HC n'a pas d'effet sur l'aptitude à la conduite automobile ou à l'utilisation de machines.",
         "de": "Esomeprazol Spirig HC hat keinen Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen.",
@@ -30734,12 +30735,12 @@
         ],
         "atc": "P01BA02",
         "products": [
-          "Plaquenil",
-          "Hydroxychloroquine Zentiva"
+          "Hydroxychloroquine Zentiva",
+          "Plaquenil"
         ],
-        "fr": "Plaquenil a une certaine influence sur l'aptitude à la conduite ou l'utilisation de machines. La prudence est requise pour les conducteurs de véhicules et lors de la manipulation de machines car on observe parfois sous Plaquenil des troubles ophtalmiques réversibles tels que troubles de l'accommodation, scintillements, troubles dans la perception des couleurs",
-        "de": "Plaquenil hat einen gewissen Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen. Beim Lenken von Fahrzeugen oder Bedienen von Maschinen ist Vorsicht geboten, da unter Plaquenil manchmal reversible Veränderungen am Auge (Akkommodationsschwäche, Flimmern, Beeinträchtigung des Farbsehens) beobachtet wurden.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/db7dc4e5c80e40938d0ead78720aa577-fr.html"
+        "fr": "Hydroxychloroquine Zentiva a une certaine influence sur l'aptitude à la conduite ou l'utilisation de machines. La prudence est requise pour les conducteurs de véhicules et lors de la manipulation de machines car on observe parfois sous Hydroxychloroquine Zentiva des troubles ophtalmiques réversibles tels que troubles de l'accommodation, scintillements, troubles dans la perception des couleurs",
+        "de": "Hydroxychloroquine Zentiva hat einen gewissen Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen. Beim Lenken von Fahrzeugen oder Bedienen von Maschinen ist Vorsicht geboten, da unter Hydroxychloroquine Zentiva manchmal reversible Veränderungen am Auge (Akkommodationsschwäche, Flimmern, Beeinträchtigung des Farbsehens) beobachtet wurden.",
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/6609344bd69840e5ad159e791c6f49c1-fr.html"
       },
       {
         "id": "hydroxyde de magnésium",
@@ -31045,10 +31046,9 @@
         "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/64dd757efae6431589c030c7455f1652-fr.html"
       },
       {
-        "id": "imatinibum",
+        "id": "imatinib",
         "label": "imatinib",
         "names": [
-          "imatinib als imatinib-mesilat",
           "imatinib",
           "imatinibum"
         ],
@@ -32213,10 +32213,10 @@
         "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/0e513904537043adbbbceb7b2f3a803b-fr.html"
       },
       {
-        "id": "ixazomib als ixazomibzitrat",
-        "label": "ixazomib als ixazomibzitrat",
+        "id": "ixazomib",
+        "label": "ixazomib",
         "names": [
-          "ixazomib als ixazomibzitrat"
+          "ixazomib"
         ],
         "atc": "L01XG03",
         "products": [
@@ -37332,14 +37332,14 @@
         "id": "omeprazolum",
         "label": "oméprazole",
         "names": [
-          "oméprazole",
+          "omeprazolum",
           "omeprazol",
-          "omeprazolum"
+          "oméprazole"
         ],
         "atc": "A02BC01",
         "products": [
-          "Omeprazol-Mepha",
           "Omeprazol Zentiva",
+          "Omeprazol-Mepha",
           "Oméprazole MUT Sandoz",
           "Oméprazole Sandoz",
           "Omed",
@@ -37349,7 +37349,7 @@
         ],
         "fr": "En raison de possibles effets secondaires (céphalées, vertige) Omeprazol Zentiva a une influence importante sur l'aptitude à la conduite ou l'utilisation de machines.",
         "de": "Aufgrund der möglichen Nebenwirkungen (Kopfschmerzen und Schwindel) kann Omeprazol Zentiva einen ausgeprägten Einfluss auf die Fahrtüchtigkeit und das Bedienen von Maschinen haben.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/2cb7121cd4ea460bb1ba6370cb79abc1-fr.html"
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/56a9bd04880a487bab873bd704e66a3d-fr.html"
       },
       {
         "id": "onasemnogène abéparvovec",
@@ -37830,18 +37830,18 @@
         ],
         "atc": "A02BC02",
         "products": [
+          "Pantoprazole axapharm",
+          "Pantoprazol-Mepha",
           "Pantoprazol-Mepha gastro",
           "Pantoprazole Streuli",
           "Pantoprazole Spirig HC",
           "Acido-X",
           "Pantoprazole-Acino IV",
-          "Pantoprazole NOBEL",
-          "Pantacido",
-          "Pantoprazole-Acino 20/40"
+          "Pantoprazole NOBEL"
         ],
         "fr": "L'apparition d'effets indésirables tels que vertiges et troubles visuels est possible (voir rubrique «Effets indésirables»). Les patients concernés doivent renoncer à conduire un véhicule ou à utiliser des machines.",
         "de": "Unerwünschte Wirkungen wie Schwindel und Sehstörungen können auftreten (siehe Rubrik «Unerwünschte Wirkungen»). Betroffene Patienten dürfen kein Fahrzeug führen oder Maschinen bedienen.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/f8016b4f934841d99bba3a7cbd066b04-fr.html"
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/148671908e11495e813a0f4c992ad5a6-fr.html"
       },
       {
         "id": "paracetamolum + pheniramini maleas + phenylephrini hydrochloridum + acidum ascorbicum",
@@ -38928,18 +38928,18 @@
         "id": "posaconazole",
         "label": "posaconazole",
         "names": [
-          "posaconazol",
-          "posaconazolum"
+          "posaconazolum",
+          "posaconazol"
         ],
         "atc": "J02AC04",
         "products": [
+          "Posaconazol Viatris",
           "Posaconazol Accord",
           "Noxafil",
           "Posaconazol Zentiva",
           "Posaconazole Sandoz",
           "Posaconazole Devatis suspension buvable",
-          "Posaconazole Devatis",
-          "Posaconazol Viatris"
+          "Posaconazole Devatis"
         ],
         "fr": "Aucune étude sur l'effet du posaconazole sur l'aptitude à la conduite et l'utilisation de machines n'a été effectuée. Des effets indésirables tels que la torpeur ou des vertiges (voir «Effets indésirables») ont été toutefois rapportés sous utilisation de posaconazole. Ils peuvent entraver l'aptitude à la conduite et à l'utilisation de machines.",
         "de": "Es wurden keine Studien zu den Auswirkungen von Posaconazol auf die Verkehrstüchtigkeit und das Bedienen von Maschinen durchgeführt. Unter der Anwendung von Posaconazol wurde jedoch über unerwünschte Wirkungen wie Benommenheit und Schwindel berichtet (siehe «Unerwünschte Wirkungen»), welche die Fahrtüchtigkeit sowie die Fähigkeit zum Bedienen von Maschinen beeinträchtigen können.",
@@ -39768,6 +39768,26 @@
         "names": [
           "périndopril arginine",
           "amlodipine",
+          "perindopril-arginin",
+          "amlodipin"
+        ],
+        "atc": "C09BX01",
+        "products": [
+          "COVERAM PLUS",
+          "Perindopril-Amlodipin-Indapamid-Mepha",
+          "Périndopril Amlodipine Indapamide Spirig HC",
+          "Perindopril Amlodipin Indapamid Zentiva"
+        ],
+        "fr": "Aucune étude sur les effets de Coveram plus sur l'aptitude à conduire des véhicules et à utiliser des machines n'a été menée. Le périndopril et l'indapamide n'ont aucun effet sur l'aptitude à conduire des véhicules et à utiliser des machines mais des réactions individuelles en relation avec une baisse de la pression artérielle peuvent survenir chez certains patients. L'amlodipine peut avoir une influence mineure ou modérée sur l'aptitude à conduire des véhicules et à utiliser des machines. Si les patients traités présentent des sensations vertigineuses, des maux de tête, une fatigue, ou des nausées, leur aptitude à réagir peut être altérée. Par conséquent, l'aptitude à conduire des véhicules ou à utiliser des machines peut être diminuée. Des précautions sont recommandées, en particulier au début du traitement.",
+        "de": "Es wurden keine Studien zur Auswirkung von Coveram plus auf die Fahrtüchtigkeit und die Fähigkeit zum Bedienen von Maschinen durchgeführt. Perindopril und Indapamid haben keinen Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen, aber individuelle Reaktionen aufgrund von niedrigem Blutdruck können bei manchen Patienten auftreten. Amlodipin kann einen geringen oder mässigen Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen, haben. Falls die behandelten Patienten an Schwindel, Kopfschmerzen, Müdigkeit oder Übelkeit leiden, kann Ihre Reaktionsfähigkeit beeinträchtigt sein. Dadurch kann die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen, beeinträchtigt sein. Es wird deshalb Vorsicht empfohlen, besonders zu Therapiebeginn.",
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/7554083bf55649aaa67a437daa8da8dd-fr.html"
+      },
+      {
+        "id": "périndopril arginine + amlodipine",
+        "label": "périndopril arginine + amlodipine",
+        "names": [
+          "périndopril arginine",
+          "amlodipine",
           "perindopril arginin",
           "amlodipin",
           "périndopril tert-butylamine",
@@ -39789,6 +39809,8 @@
         "id": "périndopril arginine + classe + dérivé de structure dipeptide",
         "label": "périndopril arginine + classe + dérivé de structure dipeptide",
         "names": [
+          "perindoprilum",
+          "perindopril",
           "tosilate de périndopril",
           "perindopril-tosilat",
           "périndopril arginine",
@@ -39796,41 +39818,18 @@
           "dérivé de structure dipeptide",
           "klasse",
           "dipeptidderivat",
-          "perindopril-arginin",
-          "perindoprilum",
-          "perindopril"
+          "perindopril-arginin"
         ],
         "atc": "C09AA04",
         "products": [
+          "Périndopril Sandoz",
           "Perindopril-Mepha N",
           "COVERSUM N 5 mg/10 mg",
-          "Périndopril Arginine Spirig HC",
-          "Périndopril Sandoz"
+          "Périndopril Arginine Spirig HC"
         ],
-        "fr": "Perindopril-Mepha N n'affecte pas directement la vigilance, mais des sensations de vertiges ou de fatigue en relation avec une baisse de la pression artérielle peuvent survenir chez certains patients. Par conséquence, l'aptitude à conduire des véhicules ou à utiliser des machines peut être diminuée. En raison des effets indésirables possibles, les patients doivent être prudents en cas de conduite et d'utilisation de machines.",
-        "de": "Perindopril-Mepha N hat keine direkten Auswirkungen auf die Wachsamkeit, aber bei gewissen Patienten können im Zusammenhang mit einem Abfall des arteriellen Blutdrucks Schwindelgefühle oder Müdigkeit auftreten. Infolgedessen kann die Verkehrstüchtigkeit oder Fähigkeit zum Bedienen von Maschinen vermindert sein. Aufgrund der möglichen Nebenwirkungen kann die Fähigkeit zur aktiven Teilnahme am Strassenverkehr und zum Bedienen von Maschinen eingeschränkt sein.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/3f767a876eed4fd6af6ab06cd90a17e9-fr.html"
-      },
-      {
-        "id": "périndopril arginine + indapamide",
-        "label": "périndopril arginine + indapamide",
-        "names": [
-          "périndopril arginine",
-          "indapamide",
-          "perindopril-arginin",
-          "amlodipin als amlodipinbesilat",
-          "indapamid"
-        ],
-        "atc": "C09BX01",
-        "products": [
-          "COVERAM PLUS",
-          "Perindopril-Amlodipin-Indapamid-Mepha",
-          "Périndopril Amlodipine Indapamide Spirig HC",
-          "Perindopril Amlodipin Indapamid Zentiva"
-        ],
-        "fr": "Aucune étude sur les effets de Coveram plus sur l'aptitude à conduire des véhicules et à utiliser des machines n'a été menée. Le périndopril et l'indapamide n'ont aucun effet sur l'aptitude à conduire des véhicules et à utiliser des machines mais des réactions individuelles en relation avec une baisse de la pression artérielle peuvent survenir chez certains patients. L'amlodipine peut avoir une influence mineure ou modérée sur l'aptitude à conduire des véhicules et à utiliser des machines. Si les patients traités présentent des sensations vertigineuses, des maux de tête, une fatigue, ou des nausées, leur aptitude à réagir peut être altérée. Par conséquent, l'aptitude à conduire des véhicules ou à utiliser des machines peut être diminuée. Des précautions sont recommandées, en particulier au début du traitement.",
-        "de": "Es wurden keine Studien zur Auswirkung von Coveram plus auf die Fahrtüchtigkeit und die Fähigkeit zum Bedienen von Maschinen durchgeführt. Perindopril und Indapamid haben keinen Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen, aber individuelle Reaktionen aufgrund von niedrigem Blutdruck können bei manchen Patienten auftreten. Amlodipin kann einen geringen oder mässigen Einfluss auf die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen, haben. Falls die behandelten Patienten an Schwindel, Kopfschmerzen, Müdigkeit oder Übelkeit leiden, kann Ihre Reaktionsfähigkeit beeinträchtigt sein. Dadurch kann die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen, beeinträchtigt sein. Es wird deshalb Vorsicht empfohlen, besonders zu Therapiebeginn.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/7554083bf55649aaa67a437daa8da8dd-fr.html"
+        "fr": "Périndopril Sandoz n'affecte pas directement la vigilance, mais des sensations de vertiges ou de fatigue en relation avec une baisse de la pression artérielle peuvent survenir chez certains patients. Par conséquence, l'aptitude à conduire des véhicules ou à utiliser des machines peut être diminuée. En raison des effets indésirables possibles, les patients doivent être prudents en cas de conduite et d'utilisation de machines.",
+        "de": "Perindopril Sandoz hat keine direkten Auswirkungen auf die Wachsamkeit, aber bei gewissen Patienten können im Zusammenhang mit einem Abfall des arteriellen Blutdrucks Schwindelgefühle oder Müdigkeit auftreten. Infolgedessen kann die Verkehrstüchtigkeit oder Fähigkeit zum Bedienen von Maschinen vermindert sein. Aufgrund der möglichen Nebenwirkungen kann die Fähigkeit zur aktiven Teilnahme am Strassenverkehr und zum Bedienen von Maschinen eingeschränkt sein.",
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/a66fc494743f455c9ac5b84b7e48146d-fr.html"
       },
       {
         "id": "quantité de principe actif",
@@ -40420,12 +40419,12 @@
         ],
         "atc": "J04AM02",
         "products": [
-          "Rimactazid",
-          "Rifinah"
+          "Rifinah",
+          "Rimactazid"
         ],
-        "fr": "Des posologies d'isoniazide supérieures à 10 mg/kg peuvent provoquer des effets indésirables sur le système nerveux, par ex. sous forme de neuropathie périphérique, et altérer ainsi l'aptitude du patient à la conduite ou à l'utilisation de machines.",
-        "de": "Isoniazid-Dosierungen über 10 mg/kg können unerwünschte Wirkungen auf das Nervensystem verursachen, z.B. in Form von peripherer Neuropathie, und dadurch die Fähigkeit des Patienten beeinträchtigen, aktiv am Strassenverkehr teilzunehmen oder Maschinen zu bedienen.",
-        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/5d8d82ee8f9f472692475b29cfc63f1b-fr.html"
+        "fr": "Rifinah peut entraver les capacités de concentration et de réactions et ainsi réduire l'aptitude à conduire un véhicule ou à utiliser des machines.",
+        "de": "Rifinah kann die Konzentrationsfähigkeit und das Reaktionsvermögen und somit die Fahrtüchtigkeit oder die Fähigkeit, Maschinen zu bedienen beeinträchtigen.",
+        "url": "https://files.refdata.ch/simis-public-prod/MedicinalDocuments/bcdada29ff964801990105515b35b4b1-fr.html"
       },
       {
         "id": "rifampicinum + isoniazidum + pyrazinamidum",
