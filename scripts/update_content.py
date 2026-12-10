@@ -4,13 +4,15 @@
 - compare chaque paragraphe à la version précédente (empreinte du texte) ;
 - signale « à revoir » les fiches dont un paragraphe source a changé ;
 - incrémente la version si quelque chose a changé et écrit report.md.
-Usage : python update_content.py aircrew=/tmp/med.json atco=/tmp/atco.json
+Usage : python update_content.py aircrew=/tmp/med.json ara=/tmp/ara.json atco=/tmp/atco.json
 """
 import datetime, hashlib, json, re, sys
 
 TITLES = {
     "aircrew": ("EASA Easy Access Rules for Aircrew — Part-MED",
                 "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew"),
+    "ara": ("EASA Easy Access Rules for Aircrew — Part-ARA, sous-partie MED (autorité)",
+            "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-aircrew"),
     "atco": ("EASA Easy Access Rules for ATCOs — ATCO.MED",
              "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification"),
 }
@@ -59,7 +61,8 @@ def main(args):
     flagged = []
     for dx in content["diagnoses"]:
         sections = {"aircrew": dx["partMedSection"], "atco": "ATCO." + dx["partMedSection"]}
-        hits = [c for key, codes in changed_codes.items() for c in codes if belongs(c, sections[key])]
+        hits = [c for key, codes in changed_codes.items() if key in sections
+                for c in codes if belongs(c, sections[key])]
         if hits:
             prev = dx.get("review") or {"codes": []}
             dx["review"] = {"since": today, "codes": sorted(set(prev["codes"]) | set(hits))}
