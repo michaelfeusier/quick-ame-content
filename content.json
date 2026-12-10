@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.26",
+  "version": "2026.12.27",
   "publishedAt": "2026-12-10",
   "changelog": [
     "2026.12.25 : version 1.0 de Quick AME. Contenu de référence EASA (Part-MED, Part-ARA.MED, ATCO.MED) avec ses sources et ses dates, rappels d'examens par classe et par âge, médicaments et liens officiels."
@@ -14,7 +14,7 @@
         "title": "EASA Easy Access Rules for Aircrew",
         "asOf": "2026-12-08",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=52",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.A.045"
       }
     },
@@ -27,7 +27,7 @@
         "title": "Règlement (UE) 2015/340, annexe IV (Part ATCO.MED) ; EASA Easy Access Rules for ATCOs",
         "asOf": "2026-12-08",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=28",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
         "reference": "ATCO.MED.A.045"
       }
     },
@@ -40,7 +40,7 @@
         "title": "EASA Easy Access Rules for Aircrew",
         "asOf": "2026-12-08",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=53",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.B.001"
       }
     },
@@ -53,7 +53,7 @@
         "title": "EASA Easy Access Rules for Aircrew",
         "asOf": "2026-12-08",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.B.010"
       }
     },
@@ -66,7 +66,7 @@
         "title": "EASA Easy Access Rules for Aircrew",
         "asOf": "2026-12-10",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.B.075, AMC1 et AMC2 MED.B.075"
       }
     },
@@ -92,7 +92,7 @@
         "title": "EASA Easy Access Rules for Aircrew",
         "asOf": "2026-12-08",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=55",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.B.095"
       }
     }
@@ -160,14 +160,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -243,14 +243,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -325,14 +325,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -403,14 +403,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -484,14 +484,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -561,14 +561,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -642,14 +642,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -719,14 +719,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -797,14 +797,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -883,14 +883,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1/AMC2 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -972,14 +972,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.015, AMC1 MED.B.015(h), GM1 MED.B.015"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.015"
         },
         {
@@ -1056,14 +1056,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1135,14 +1135,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1227,14 +1227,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1308,14 +1308,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1397,14 +1397,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1477,14 +1477,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1558,14 +1558,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1641,14 +1641,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1725,14 +1725,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1810,14 +1810,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1894,14 +1894,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -1975,14 +1975,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2062,14 +2062,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2144,14 +2144,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2224,14 +2224,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2302,14 +2302,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2391,14 +2391,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2476,14 +2476,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2565,14 +2565,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2658,14 +2658,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2742,14 +2742,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2822,14 +2822,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2909,14 +2909,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -2990,14 +2990,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -3073,14 +3073,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -3152,14 +3152,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.010, AMC1/AMC2 MED.B.010, GM1–GM5 MED.B.010"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.010"
         },
         {
@@ -3229,14 +3229,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.020, AMC1/AMC2 MED.B.020"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.020"
         },
         {
@@ -3306,14 +3306,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.020, AMC1/AMC2 MED.B.020"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.020"
         },
         {
@@ -3388,14 +3388,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.020, AMC1/AMC2 MED.B.020"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.020"
         },
         {
@@ -3471,14 +3471,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.020, AMC1/AMC2 MED.B.020"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.020"
         },
         {
@@ -3553,14 +3553,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.020, AMC1/AMC2 MED.B.020"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.020"
         },
         {
@@ -3638,14 +3638,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.020, AMC1/AMC2 MED.B.020"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.020"
         },
         {
@@ -3723,14 +3723,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.020, AMC1/AMC2 MED.B.020"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.020"
         },
         {
@@ -3812,14 +3812,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -3899,14 +3899,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -3978,14 +3978,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -4059,14 +4059,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -4141,14 +4141,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -4222,14 +4222,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -4302,14 +4302,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -4384,14 +4384,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.025, AMC1/AMC2 MED.B.025"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.025"
         },
         {
@@ -4468,14 +4468,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.030, AMC1/AMC2 MED.B.030"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.030"
         },
         {
@@ -4551,14 +4551,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.030, AMC1/AMC2 MED.B.030"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.030"
         },
         {
@@ -4633,14 +4633,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.030, AMC1/AMC2 MED.B.030"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.030"
         },
         {
@@ -4719,14 +4719,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.030, AMC1/AMC2 MED.B.030"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.030"
         },
         {
@@ -4800,14 +4800,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.030, AMC1/AMC2 MED.B.030"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.030"
         },
         {
@@ -4880,14 +4880,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.030, AMC1/AMC2 MED.B.030"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.030"
         },
         {
@@ -4960,14 +4960,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.030, AMC1/AMC2 MED.B.030"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.030"
         },
         {
@@ -5043,14 +5043,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.035, AMC1/AMC2 MED.B.035"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.035"
         },
         {
@@ -5128,14 +5128,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.035, AMC1/AMC2 MED.B.035"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.035"
         },
         {
@@ -5213,14 +5213,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.035, AMC1/AMC2 MED.B.035"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.035"
         },
         {
@@ -5297,14 +5297,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.035, AMC1/AMC2 MED.B.035"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.035"
         },
         {
@@ -5379,14 +5379,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.035, AMC1/AMC2 MED.B.035"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.035"
         },
         {
@@ -5463,14 +5463,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.040, AMC1/AMC2 MED.B.040"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.040"
         },
         {
@@ -5541,14 +5541,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.040, AMC1/AMC2 MED.B.040"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.040"
         },
         {
@@ -5623,14 +5623,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.040, AMC1/AMC2 MED.B.040"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.040"
         },
         {
@@ -5701,14 +5701,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.040, AMC1/AMC2 MED.B.040"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.040"
         },
         {
@@ -5783,14 +5783,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.040, AMC1/AMC2 MED.B.040"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.040"
         },
         {
@@ -5866,14 +5866,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.045, AMC1/AMC2 MED.B.045"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.045"
         },
         {
@@ -5948,14 +5948,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.045, AMC1/AMC2 MED.B.045"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.045"
         },
         {
@@ -6031,14 +6031,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.045, AMC1/AMC2 MED.B.045"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.045"
         },
         {
@@ -6122,14 +6122,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6208,14 +6208,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6300,14 +6300,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6381,14 +6381,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6463,14 +6463,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6550,14 +6550,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6635,14 +6635,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6715,14 +6715,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.055, AMC1/AMC2 MED.B.055"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.055"
         },
         {
@@ -6818,14 +6818,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -6905,14 +6905,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -6990,14 +6990,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -7073,14 +7073,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -7155,14 +7155,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -7236,14 +7236,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -7319,14 +7319,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -7402,14 +7402,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.070, AMC1/AMC2 MED.B.070"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.070"
         },
         {
@@ -7495,14 +7495,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.080, AMC1/AMC2 MED.B.080"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.080"
         },
         {
@@ -7577,14 +7577,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.080, AMC1/AMC2 MED.B.080"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.080"
         },
         {
@@ -7661,14 +7661,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.080, AMC1/AMC2 MED.B.080"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.080"
         },
         {
@@ -7745,14 +7745,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.080, AMC1/AMC2 MED.B.080"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.080"
         },
         {
@@ -7832,14 +7832,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.080, AMC1/AMC2 MED.B.080"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.080"
         },
         {
@@ -7917,14 +7917,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.085, AMC1/AMC2 MED.B.085"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.085"
         },
         {
@@ -7998,14 +7998,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.085, AMC1/AMC2 MED.B.085"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.085"
         },
         {
@@ -8079,14 +8079,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.090"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.090"
         },
         {
@@ -8168,14 +8168,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.090, AMC1/AMC2 MED.B.090"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.090"
         },
         {
@@ -8249,14 +8249,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.090, AMC1/AMC2 MED.B.090"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.090"
         },
         {
@@ -8331,14 +8331,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.090, AMC1/AMC2 MED.B.090"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.090"
         },
         {
@@ -8416,14 +8416,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.090, AMC1/AMC2 MED.B.090"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.090"
         },
         {
@@ -8502,14 +8502,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.050"
         },
         {
@@ -8583,14 +8583,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.050"
         },
         {
@@ -8670,14 +8670,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.050"
         },
         {
@@ -8755,14 +8755,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.050"
         },
         {
@@ -8839,14 +8839,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.050"
         },
         {
@@ -8922,14 +8922,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.050, AMC1/AMC2 MED.B.050"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.050"
         },
         {
@@ -9009,14 +9009,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.075, AMC1/AMC2 MED.B.075"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.075"
         },
         {
@@ -9094,14 +9094,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9176,14 +9176,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9264,14 +9264,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9348,14 +9348,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9429,14 +9429,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9514,14 +9514,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9599,14 +9599,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9678,14 +9678,14 @@
           "title": "EASA Easy Access Rules for Aircrew, révision octobre 2026 (Part-MED : Règl. (UE) 2019/27 ; AMC/GM : ED Decision 2019/002/R)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
           "reference": "MED.B.065, AMC1/AMC2 MED.B.065"
         },
         {
-          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (date de révision non affichée, consulté le 2026-12-08)",
+          "title": "EASA Easy Access Rules for ATCOs, Part ATCO.MED subpart B, classe 3 (révision novembre 2026)",
           "asOf": "2026-12-08",
           "verified": true,
-          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-traffic-controllers?page=30",
+          "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-atco-revision-november-2026",
           "reference": "ATCO.MED.B.065"
         },
         {
@@ -9747,7 +9747,7 @@
         "title": "EASA Easy Access Rules for Aircrew",
         "asOf": "2026-12-08",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.B.010(a)(4)"
       },
       "examEn": "Serum lipids (cholesterol)"
@@ -9781,7 +9781,7 @@
         "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
         "asOf": "2026-12-09",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.B.010(a)(1)(i)"
       },
       "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 1 : à l'initial, puis tous les 5 ans jusqu'à 30 ans, tous les 2 ans jusqu'à 40 ans, chaque année jusqu'à 50 ans, puis à chaque revalidation ou renouvellement ; et chaque fois que c'est cliniquement indiqué.",
@@ -9812,7 +9812,7 @@
         "title": "EASA Easy Access Rules for Aircrew (XML 19.11.2026)",
         "asOf": "2026-12-09",
         "verified": true,
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=54",
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
         "reference": "MED.B.010(a)(1)(ii)"
       },
       "why": "Dépistage des troubles du rythme, de la conduction et des signes d'ischémie silencieuse. Classe 2 : à l'initial, au premier examen après 40 ans, au premier examen après 50 ans, puis tous les 2 ans ; et chaque fois que c'est cliniquement indiqué.",
@@ -9841,7 +9841,7 @@
         "asOf": "2026-12-08",
         "verified": true,
         "reference": "ATCO.MED.B.080(a)(3)",
-        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers"
+        "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification"
       },
       "examEn": "Pure-tone audiometry"
     },
@@ -10966,7 +10966,7 @@
       "id": "easa_ear",
       "title": "EASA — Easy Access Rules Aircrew",
       "description": "Texte officiel Part-MED, AMC et GM.",
-      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=52",
+      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no-11782011",
       "shortTitle": "EASA Part-MED",
       "icon": "book"
     },
@@ -12416,7 +12416,7 @@
     },
     "atco": {
       "title": "EASA Easy Access Rules for ATCOs — ATCO.MED",
-      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers",
+      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-air-traffic-controllers-licensing-and-certification",
       "pubTime": "2026-11-26T11:44:49Z",
       "paragraphs": [
         {
