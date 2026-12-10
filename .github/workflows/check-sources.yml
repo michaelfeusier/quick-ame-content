@@ -14,19 +14,40 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install cryptography
-      - name: Télécharger les XML EASA
+      - name: Télécharger les XML EASA (avec sources de secours)
+        # Un échec ne bloque pas la suite : fetch_easa.py écrit une ALERTE dans report.md
+        # et le texte officiel précédent reste dans l'app.
         run: |
           mkdir -p /tmp/easa
-          python scripts/fetch_easa.py ear-aircrew /tmp/easa/aircrew.zip
-          python scripts/fetch_easa.py ear-atco /tmp/easa/atco.zip
-      - name: Extraire Part-MED et ATCO.MED
+          python scripts/fetch_easa.py ear-aircrew /tmp/easa/aircrew.zip || true
+          python scripts/fetch_easa.py ear-atco /tmp/easa/atco.zip || true
+      - name: Extraire Part-MED, Part-ARA.MED et ATCO.MED
         run: |
-          python scripts/easa_xml.py /tmp/easa/aircrew.zip /tmp/easa/med.json MED.
-          python scripts/easa_xml.py /tmp/easa/atco.zip /tmp/easa/atco.json ATCO.MED.
+          args=""
+          if [ -f /tmp/easa/aircrew.zip ]; then
+            python scripts/easa_xml.py /tmp/easa/aircrew.zip /tmp/easa/med.json MED. && args="$args aircrew=/tmp/easa/med.json"
+            python scripts/easa_xml.py /tmp/easa/aircrew.zip /tmp/easa/ara.json ARA.MED. && args="$args ara=/tmp/easa/ara.json"
+          fi
+          if [ -f /tmp/easa/atco.zip ]; then
+            python scripts/easa_xml.py /tmp/easa/atco.zip /tmp/easa/atco.json ATCO.MED. && args="$args atco=/tmp/easa/atco.json"
+          fi
+          echo "ARGS=$args" >> "$GITHUB_ENV"
       - name: Intégrer dans content.json
         run: |
-          python scripts/update_content.py aircrew=/tmp/easa/med.json atco=/tmp/easa/atco.json
+          [ -f report.md ] && mv report.md /tmp/report-fetch.md || touch /tmp/report-fetch.md
+          if [ -n "$ARGS" ]; then python scripts/update_content.py $ARGS; else : > report.md; fi
+          cat /tmp/report-fetch.md >> report.md
           python scripts/medication_index.py
+      - name: Liste OFAC des experts médicaux (une fois par mois)
+        # Lundi du 1 au 7 du mois, ou lancement manuel. En cas de problème : ALERTE dans report.md,
+        # la liste précédente reste dans l'app.
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%d)" -le 07 ]; then
+            pip install pdfplumber
+            python scripts/ofac_experts.py || true
+          else
+            echo "Liste des experts : pas cette semaine (mensuel)."
+          fi
       - name: Cache des notices AIPS déjà lues
         uses: actions/cache@v4
         with:
@@ -39,7 +60,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%d)" -le 07 ]; then
             python scripts/aips_driving.py --cache /tmp/aips-cache.json \
-              || echo "- Index AIPS : échec, l'index précédent est conservé." >> report.md
+              || printf '\n## ⚠️ ALERTE : index AIPS non mis à jour\nL'"'"'index précédent est conservé.\n' >> report.md
           else
             echo "Index AIPS : pas cette semaine (mensuel)."
           fi
@@ -63,5 +84,11 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           if [ -s /tmp/report.md ] && grep -q '[^[:space:]]' /tmp/report.md; then
-            gh issue create --title "Quick AME : sources officielles mises à jour ($(date +%Y-%m-%d))" --body-file /tmp/report.md
+            if grep -q "ALERTE" /tmp/report.md; then
+              title="⚠️ ALERTE Quick AME : une source officielle est introuvable ou a changé de place ($(date +%Y-%m-%d))"
+            else
+              title="Quick AME : sources officielles mises à jour ($(date +%Y-%m-%d))"
+            fi
+            gh issue create --title "$title" --assignee "${{ github.repository_owner }}" --body-file /tmp/report.md \
+              || gh issue create --title "$title" --body-file /tmp/report.md
           fi

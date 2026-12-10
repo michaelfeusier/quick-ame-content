@@ -5,13 +5,13 @@ Format (flat OPC Word) : er:document/er:toc contient un er:topic par paragraphe
 ParentIR, sdt-id). Le texte est dans le bloc w:sdt du corps dont w:id == sdt-id.
 
 Usage : python easa_xml.py <fichier.xml|.zip> <sortie.json> <préfixe>[,<préfixe>...]
-  ex. préfixes « MED. » ou « ATCO.MED. »
+  ex. préfixes « MED. », « ATCO.MED. » ou « ARA.MED. »
 """
 import hashlib, json, re, sys, zipfile
 import xml.etree.ElementTree as ET
 
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
-CODE_RE = re.compile(r"^((?:(?:AMC|GM)\d*\s+)?(?:ATCO\.)?MED\.[A-Z](?:\.\d{3})?(?:\s*\([a-z0-9]+\))*)\s*(.*)$")
+CODE_RE = re.compile(r"^((?:(?:AMC|GM)\d*\s+)?(?:ATCO\.|ARA\.)?MED\.(?:[A-Z](?:\.\d{3})?|\d{3})(?:\s*;?\s*\([a-z0-9]+\))*)\s*(.*)$")
 
 def local(tag):
     return tag.rsplit("}", 1)[-1]

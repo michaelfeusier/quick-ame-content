@@ -9,9 +9,13 @@
       "affects": [
         "MED.A",
         "MED.B",
-        "AMC/GM Part-MED"
+        "AMC/GM Part-MED",
+        "ARA.MED (autorité)"
       ],
-      "xmlUrl": "https://www.easa.europa.eu/en/downloads/136679/en"
+      "xmlUrl": "https://www.easa.europa.eu/en/downloads/136679/en",
+      "fallbackPages": [
+        "https://www.easa.europa.eu/en/document-library/easy-access-rules"
+      ]
     },
     {
       "id": "ear-atco",
@@ -23,7 +27,10 @@
         "ATCO.MED",
         "classe 3"
       ],
-      "xmlUrl": "https://www.easa.europa.eu/en/downloads/136675/en"
+      "xmlUrl": "https://www.easa.europa.eu/en/downloads/136675/en",
+      "fallbackPages": [
+        "https://www.easa.europa.eu/en/document-library/easy-access-rules"
+      ]
     },
     {
       "id": "eurlex-2015-340",
@@ -73,6 +80,34 @@
       "lastSeen": "2017-01-01",
       "affects": [
         "Bibliothèque : bases légales suisses (PDF FR et DE)"
+      ]
+    },
+    {
+      "id": "ofac-aemc-ame",
+      "title": "OFAC — AeMC/AME : liste des experts médicaux",
+      "url": "https://www.bazl.admin.ch/fr/aemc-ame-fr",
+      "kind": "bazl-page",
+      "fallbackPages": [
+        "https://www.bazl.admin.ch/de/aemc-ame-de",
+        "https://www.bazl.admin.ch/en/aemc-ame-en",
+        "https://www.bazl.admin.ch/en/faq-medical-certificate"
+      ],
+      "lastSeen": "Liste Medizinische Fachexperten, 10.11.2026.pdf",
+      "affects": [
+        "Annuaire des experts (mis à jour chaque mois par ofac_experts.py)"
+      ]
+    },
+    {
+      "id": "ofac-transfer",
+      "title": "OFAC — Changement d'autorité compétente (transfert d'un certificat EASA)",
+      "url": "https://www.bazl.admin.ch/en/change-competent-authority",
+      "kind": "bazl-page",
+      "fallbackPages": [
+        "https://www.bazl.admin.ch/de/wechsel-zustaendigen-behoerde"
+      ],
+      "lastSeen": "Soli Form_ISS01REV01_20250108.pdf | Transfer of Foreign EASA Medical Certificate to Switzerland_ISS02REV03_20260106.pdf",
+      "affects": [
+        "Bibliothèque : transfert d'un certificat EASA étranger (app)"
       ]
     }
   ]
